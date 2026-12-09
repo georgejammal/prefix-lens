@@ -44,7 +44,7 @@ Same-layer pairs alone improve over current-token J++ by **17.16 pp on Qwen** an
 
 ## Algorithm
 
-1. At every visible token, capture block outputs from seven zero-indexed layers. Qwen uses 8, 16, 24, 32, 40, 48 and 56. OLMo uses 4, 8, 12, 16, 20, 24 and 28. The current position is the benchmark's designated readout token.
+1. Select seven layers at evenly spaced intervals across the model’s depth. At each visible token, capture the output of each selected layer. The current position is the benchmark's designated readout token.
 2. For each state, use its layer's frozen J++ map to transport it to the final representation. RMS-normalize the transported vector, apply the model's final norm gain and vocabulary head, and mask excluded tokens. Cache that score vector once per state.
 3. Rank the supplied target at every singleton. Score every pair with one current state and one earlier state. Sum the cached vocabulary scores with equal coefficients; a mean gives the same mathematical ranking. The implementation sums in FP32.
 4. For each target, keep up to four best-ranked parent tuples with distinct top-ten vocabulary sets. Extend each parent by one unused earlier state, deduplicate and repeat through six states. An earlier token may contribute multiple layers. Equal vocabulary scores favor smaller token IDs. Report the best rank over singletons and all visited tuples. No new weights are fitted.
