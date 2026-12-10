@@ -2,15 +2,15 @@
 
 import argparse
 import json
-from pathlib import Path
 import sys
+from pathlib import Path
 
 import numpy as np
 import torch
 from huggingface_hub import hf_hub_download
 from torch.nn import functional as F
 
-from search import evaluate
+from search import evaluate, search_prefix
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "third_party/jpp_lens/src"))
@@ -101,7 +101,6 @@ def main(args):
                 )
         scores = project(states.to("cuda", torch.float32), maps, head, gain, excluded)
         coords = [(p, layer) for p in range(len(ids)) for layer in layers]
-        arrays = evaluate(scores, coords, len(ids) - 1, case["labels"])
         meta = dict(
             case,
             layers=layers,
@@ -109,6 +108,16 @@ def main(args):
             revision=revision,
             cutoff_position=len(ids) - 1,
         )
+        if args.prefix_only:
+            winners = {
+                target: search_prefix(scores, coords, forms, early_stop=args.early_stop)
+                for target, forms in case["labels"].items()
+            }
+            result = {"meta": meta, "early_stop": args.early_stop, "winners": winners}
+            (out / f"{index:03}.json").write_text(json.dumps(result) + "\n")
+            continue
+        # The ablation tables need the ranks of later rounds even after a hit.
+        arrays = evaluate(scores, coords, len(ids) - 1, case["labels"])
         np.savez_compressed(out / f"{index:03}.npz", meta=json.dumps(meta), **arrays)
 
 
@@ -123,4 +132,18 @@ if __name__ == "__main__":
         "--captures", type=Path, help="Optional original frozen capture directory."
     )
     parser.add_argument("--item", type=int, help="Run one zero-based manifest index.")
-    main(parser.parse_args())
+    parser.add_argument(
+        "--prefix-only",
+        action="store_true",
+        help="Save one winning readout per target and stop after a rank-1 round.",
+    )
+    parser.add_argument(
+        "--no-early-stop",
+        dest="early_stop",
+        action="store_false",
+        help="Always search through six states in --prefix-only mode.",
+    )
+    args = parser.parse_args()
+    if not args.early_stop and not args.prefix_only:
+        parser.error("--no-early-stop requires --prefix-only")
+    main(args)

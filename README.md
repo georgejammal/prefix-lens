@@ -46,8 +46,22 @@ Same-layer pairs alone improve over current-token J++ by **17.16 pp on Qwen** an
 
 1. Select seven layers at evenly spaced intervals across the model’s depth. At each visible token, capture the output of each selected layer. The current position is the benchmark's designated readout token.
 2. For each state, use its layer's frozen J++ map to transport it to the final representation. RMS-normalize the transported vector, apply the model's final norm gain and vocabulary head, and mask excluded tokens (same as J++). Cache that score vector once per state.
-3. Rank the supplied target at every singleton. Score every pair with one current state and one earlier state. Sum the cached vocabulary scores with equal coefficients; a mean gives the same mathematical ranking. The implementation sums in FP32.
-4. For each target, keep up to four best-ranked parent tuples with distinct top-ten vocabulary sets. Extend each parent by one unused earlier state, deduplicate and repeat through six states. An earlier token may contribute multiple layers. Equal vocabulary scores favor smaller token IDs. Report the best rank over singletons and all visited tuples. No new weights are fitted.
+3. Rank the supplied target at every single state. If the search continues, score every pair with one current state and one earlier state. Sum the cached vocabulary scores with equal coefficients. A mean gives the same mathematical ranking. The implementation sums in FP32.
+4. For each target, keep up to four best-ranked parent tuples with distinct top-ten vocabulary sets. Extend each parent by one unused earlier state, deduplicate and repeat through six states. An earlier token may contribute multiple layers. Equal vocabulary scores favor smaller token IDs.
+5. In prefix-only mode, finish each round and stop as soon as the target reaches rank 1. The first minimum in candidate order wins within a round. Ties across rounds favor fewer states, so a larger mixture cannot replace a rank-1 winner. Each target stops independently.
+
+For one winning readout per target, run `python readout.py qwen --prefix-only --output winners` or substitute `olmo`. Each prompt's JSON records the winning rank, zero-based (token position, layer) pairs, equal weights and number of readouts scored. Add `--no-early-stop` for a full six-round comparison. The reproduction commands below collect all rounds for the ablation tables.
+
+### Rank-1 stopping latency
+
+The benchmark timed one target at a time on an NVIDIA RTX A5000. Each pair used the same saved hidden states and GPU, with four repetitions per version after warmup and alternating execution order. Times below are milliseconds per query, averaged across repetitions before computing the mean and median over targets. The first two columns of timings include projecting the seven layers and building the score cache. The last two start with the cache ready. Model inference and file I/O are outside the timer.
+
+| Model | Mean, full → early | Median, full → early | Cached mean, full → early | Cached median, full → early |
+|---|---:|---:|---:|---:|
+| Qwen3.6-27B | 32.32 → 25.62 | 22.86 → 20.03 | 9.30 → 3.02 | 7.25 → 0.54 |
+| OLMo-3-7B-Instruct | 16.51 → 12.27 | 14.44 → 9.66 | 7.71 → 3.50 | 7.21 → 1.49 |
+
+Early stopping skipped at least one round for 434 of 526 Qwen targets and 207 of 286 OLMo targets. Both versions selected identical ranks, positions, layers and weights for all 812 queries. The ranks and positions also matched the original candidate archives.
 
 ## Benchmark and reproduction
 

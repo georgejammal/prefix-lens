@@ -24,7 +24,7 @@ class Ranker:
         ]
         self.vocab = torch.arange(cache.shape[1], device=cache.device)
         self.top_sets = {}
-        self.memo = [dict() for _ in labels]
+        self.memo = [{} for _ in labels]
         self.scan = None
         if cache.is_cuda:
             from fused_ranks import scan
@@ -105,6 +105,42 @@ def extensions(parents, past):
 
 def pack(groups, size):
     return np.asarray(groups, dtype=np.int16).reshape(-1, size)
+
+
+def search_prefix(cache, coords, forms, *, early_stop=True):
+    """Return the winning readout for one target in a position-major prefix cache."""
+    if not coords or len(coords) != len(cache) or not len(forms):
+        raise ValueError("Expected one coordinate per score row and a nonempty target")
+    last = coords[-1][0]
+    past = [i for i, (pos, _) in enumerate(coords) if pos < last]
+    now = [i for i, (pos, _) in enumerate(coords) if pos == last]
+    ranker = Ranker(cache, {"target": forms})
+    groups = [(i,) for i in range(len(coords))]
+    best_rank = float("inf")
+    candidates = 0
+    for size in range(1, 7):
+        ranks = ranker.ranks(groups, [0])[:, 0]
+        candidates += len(groups)
+        # The first minimum wins within a round. Earlier rounds win equal ranks.
+        index = int(ranks.argmin())
+        if ranks[index] < best_rank:
+            best_rank = int(ranks[index])
+            best_group = groups[index]
+        # A later, larger mixture cannot beat a completed rank-one round.
+        if size == 6 or (early_stop and best_rank == 1):
+            break
+        if size == 1:
+            groups = [(a, b) for a in past for b in now]
+        else:
+            groups = extensions(ranker.beam(groups, ranks), past)
+        if not groups:
+            break
+    return {
+        "rank": best_rank,
+        "sites": [coords[i] for i in best_group],
+        "weights": [1 / len(best_group)] * len(best_group),
+        "candidates": candidates,
+    }
 
 
 def evaluate(cache, coords, last, labels, modes=("current", "near", "far", "prefix")):
