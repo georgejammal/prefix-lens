@@ -1,4 +1,6 @@
 __pycache__/
 .venv/
 .ruff_cache/
-candidates/
+.pytest_cache/
+.DS_Store
+runs/
