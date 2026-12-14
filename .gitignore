@@ -4,3 +4,14 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 runs/
+
+# Generated during collection or fitting. The small score tables are tracked.
+/versions/cache/
+/versions/hf/
+/versions/results/
+/versions/artifacts/
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.pyc

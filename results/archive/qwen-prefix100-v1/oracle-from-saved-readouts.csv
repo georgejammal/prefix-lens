@@ -1,0 +1,7 @@
+pool,source,mean_recipes_checked,min_checked,max_checked,hits,targets,macro_recall10
+200,This run,177.81,165,190,437,526,80.401501
+200,This run plus matching projections from the earlier run,181.53,169,191,437,526,80.401501
+1000,This run,401.48,374,431,451,526,83.133208
+1000,This run plus matching projections from the earlier run,498.66,416,612,452,526,83.440901
+10000,This run,723.75,618,855,458,526,84.761726
+10000,This run plus matching projections from the earlier run,1426.74,1061,1857,465,526,86.787992

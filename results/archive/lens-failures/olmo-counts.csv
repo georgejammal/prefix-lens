@@ -1,0 +1,7 @@
+task,prompts,targets,seven_layer_shared_misses,all_layer_shared_misses,missed_and_visible,heads31,memory31,folded_heads31,primary62,memory62,head_group62,sampled62,sampled1000
+multihop,12,13,2,1,0,1,1,1,0,1,1,0,1
+multilingual,20,78,43,32,0,7,6,3,1,6,7,7,24
+typo,77,77,4,1,0,0,1,0,1,1,0,1,1
+association,77,77,71,67,0,7,7,5,4,7,7,7,25
+poetry,41,41,37,36,0,3,8,3,2,8,3,5,20
+all,227,286,157,137,0,18,23,12,8,23,18,20,71

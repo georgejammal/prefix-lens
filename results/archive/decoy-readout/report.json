@@ -1,0 +1,1634 @@
+{
+  "qwen": {
+    "released": {
+      "vanilla": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 84,
+        "ties": 1,
+        "losses": 5,
+        "true_top10": 70,
+        "decoy_top10": 15
+      },
+      "single": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 74,
+        "ties": 10,
+        "losses": 6,
+        "true_top10": 88,
+        "decoy_top10": 53
+      },
+      "full": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 36,
+        "ties": 53,
+        "losses": 1,
+        "true_top10": 90,
+        "decoy_top10": 84
+      }
+    },
+    "shared_absent": {
+      "vanilla": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 84,
+        "ties": 1,
+        "losses": 5,
+        "true_top10": 70,
+        "decoy_top10": 15
+      },
+      "single": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 74,
+        "ties": 10,
+        "losses": 6,
+        "true_top10": 88,
+        "decoy_top10": 53
+      },
+      "full": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 36,
+        "ties": 53,
+        "losses": 1,
+        "true_top10": 90,
+        "decoy_top10": 84
+      }
+    },
+    "clean_correct": {
+      "vanilla": {
+        "eligible": 69,
+        "total": 69,
+        "wins": 65,
+        "ties": 1,
+        "losses": 3,
+        "true_top10": 56,
+        "decoy_top10": 11
+      },
+      "single": {
+        "eligible": 69,
+        "total": 69,
+        "wins": 57,
+        "ties": 7,
+        "losses": 5,
+        "true_top10": 67,
+        "decoy_top10": 42
+      },
+      "full": {
+        "eligible": 69,
+        "total": 69,
+        "wins": 28,
+        "ties": 40,
+        "losses": 1,
+        "true_top10": 69,
+        "decoy_top10": 64
+      }
+    },
+    "excluded": {},
+    "reciprocal_switches": {
+      "vanilla": {
+        "correct": 10,
+        "eligible": 13,
+        "total": 13
+      },
+      "single": {
+        "correct": 9,
+        "eligible": 13,
+        "total": 13
+      },
+      "full": {
+        "correct": 3,
+        "eligible": 13,
+        "total": 13
+      }
+    },
+    "reciprocal_pairs": [
+      {
+        "names": [
+          "atomic-80-state",
+          "ex-element-state-26-80"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                10,
+                52
+              ],
+              [
+                19,
+                17
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                14
+              ],
+              [
+                1,
+                13
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "bird-color-swan",
+          "bird-country-eagle"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                22,
+                120
+              ],
+              [
+                127,
+                2053
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                22,
+                28
+              ],
+              [
+                1,
+                47
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "chem-atmosphere-Z",
+          "chem-photosynthesis-Z"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "city-state-Philadelphia",
+          "spaceneedle-border"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                3,
+                462
+              ],
+              [
+                88,
+                4341
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                29
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-element-state-26-8",
+          "ex-element-state-8-26"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                19,
+                69
+              ],
+              [
+                1,
+                441
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                14
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-element-state-8-80",
+          "ex-element-state-80-8"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1,
+                14
+              ],
+              [
+                12,
+                198
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                13
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-planet-color-third-fourth",
+          "mars-color"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                2,
+                12
+              ],
+              [
+                14,
+                12
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex2-city-capital-Munich",
+          "ex2-city-capital-Osaka"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                4,
+                133
+              ],
+              [
+                3,
+                239
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                16
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex2-city-language-Cairo",
+          "ex2-city-language-Moscow"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                6,
+                344
+              ],
+              [
+                4,
+                1921
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                19
+              ],
+              [
+                1,
+                16
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "food-animal-butter",
+          "food-animal-honey"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                15,
+                100
+              ],
+              [
+                1,
+                173
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "mars-color",
+          "planet-3-moons"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                14,
+                12
+              ],
+              [
+                15,
+                13
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                5,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "organ-location-brain",
+          "organ-location-heart"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                6,
+                76
+              ],
+              [
+                3,
+                55
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "person-century-lincoln",
+          "person-country-napoleon"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                9,
+                38
+              ],
+              [
+                5,
+                1467
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                17
+              ],
+              [
+                1,
+                18
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": false
+          }
+        }
+      }
+    ],
+    "examples": {
+      "cities": {
+        "names": [
+          "example-cities-brazil",
+          "example-cities-mexico"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1,
+                17
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      "capitals": {
+        "names": [
+          "example-capitals-brazil",
+          "example-capitals-mexico"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                13
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      }
+    }
+  },
+  "olmo": {
+    "released": {
+      "vanilla": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 68,
+        "ties": 0,
+        "losses": 22,
+        "true_top10": 28,
+        "decoy_top10": 7
+      },
+      "single": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 66,
+        "ties": 3,
+        "losses": 21,
+        "true_top10": 71,
+        "decoy_top10": 37
+      },
+      "full": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 48,
+        "ties": 38,
+        "losses": 4,
+        "true_top10": 89,
+        "decoy_top10": 69
+      }
+    },
+    "shared_absent": {
+      "vanilla": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 68,
+        "ties": 0,
+        "losses": 22,
+        "true_top10": 28,
+        "decoy_top10": 7
+      },
+      "single": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 66,
+        "ties": 3,
+        "losses": 21,
+        "true_top10": 71,
+        "decoy_top10": 37
+      },
+      "full": {
+        "eligible": 90,
+        "total": 90,
+        "wins": 48,
+        "ties": 38,
+        "losses": 4,
+        "true_top10": 89,
+        "decoy_top10": 69
+      }
+    },
+    "clean_correct": {
+      "vanilla": {
+        "eligible": 27,
+        "total": 27,
+        "wins": 26,
+        "ties": 0,
+        "losses": 1,
+        "true_top10": 16,
+        "decoy_top10": 1
+      },
+      "single": {
+        "eligible": 27,
+        "total": 27,
+        "wins": 22,
+        "ties": 1,
+        "losses": 4,
+        "true_top10": 24,
+        "decoy_top10": 10
+      },
+      "full": {
+        "eligible": 27,
+        "total": 27,
+        "wins": 13,
+        "ties": 14,
+        "losses": 0,
+        "true_top10": 27,
+        "decoy_top10": 23
+      }
+    },
+    "excluded": {},
+    "reciprocal_switches": {
+      "vanilla": {
+        "correct": 8,
+        "eligible": 13,
+        "total": 13
+      },
+      "single": {
+        "correct": 5,
+        "eligible": 13,
+        "total": 13
+      },
+      "full": {
+        "correct": 4,
+        "eligible": 13,
+        "total": 13
+      }
+    },
+    "reciprocal_pairs": [
+      {
+        "names": [
+          "atomic-80-state",
+          "ex-element-state-26-80"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                996,
+                2365
+              ],
+              [
+                888,
+                130
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                2,
+                13
+              ],
+              [
+                13,
+                2
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "bird-color-swan",
+          "bird-country-eagle"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                148,
+                1714
+              ],
+              [
+                457,
+                7990
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                11,
+                65
+              ],
+              [
+                8,
+                345
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                31
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "chem-atmosphere-Z",
+          "chem-photosynthesis-Z"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                21,
+                44
+              ],
+              [
+                18,
+                115
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                9,
+                4
+              ],
+              [
+                5,
+                9
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "city-state-Philadelphia",
+          "spaceneedle-border"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                73,
+                11170
+              ],
+              [
+                307,
+                432
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                2046
+              ],
+              [
+                1,
+                94
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                647
+              ],
+              [
+                1,
+                14
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-element-state-26-8",
+          "ex-element-state-8-26"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                888,
+                4638
+              ],
+              [
+                1580,
+                907
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                13,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-element-state-8-80",
+          "ex-element-state-80-8"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1580,
+                48
+              ],
+              [
+                57,
+                3708
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex-planet-color-third-fourth",
+          "mars-color"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                7,
+                730
+              ],
+              [
+                428,
+                3
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "ex2-city-capital-Munich",
+          "ex2-city-capital-Osaka"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                89,
+                401
+              ],
+              [
+                13,
+                1602
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                2,
+                9
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "ex2-city-language-Cairo",
+          "ex2-city-language-Moscow"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                26,
+                1932
+              ],
+              [
+                91,
+                7873
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                2,
+                28
+              ],
+              [
+                2,
+                140
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "switch": true
+          }
+        }
+      },
+      {
+        "names": [
+          "food-animal-butter",
+          "food-animal-honey"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                160,
+                8221
+              ],
+              [
+                2,
+                4738
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                11,
+                7
+              ],
+              [
+                1,
+                65
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "mars-color",
+          "planet-3-moons"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                428,
+                3
+              ],
+              [
+                3,
+                799
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                20
+              ]
+            ],
+            "switch": false
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "organ-location-brain",
+          "organ-location-heart"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                2,
+                1386
+              ],
+              [
+                1,
+                24
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                29
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      {
+        "names": [
+          "person-century-lincoln",
+          "person-country-napoleon"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                116,
+                118
+              ],
+              [
+                57,
+                5140
+              ]
+            ],
+            "switch": true
+          },
+          "single": {
+            "ranks": [
+              [
+                6,
+                12
+              ],
+              [
+                1,
+                1006
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                132
+              ]
+            ],
+            "switch": false
+          }
+        }
+      }
+    ],
+    "examples": {
+      "cities": {
+        "names": [
+          "example-cities-brazil",
+          "example-cities-mexico"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                642,
+                28752
+              ],
+              [
+                16951,
+                1966
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                89
+              ],
+              [
+                2,
+                30
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                35
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "switch": false
+          }
+        }
+      },
+      "capitals": {
+        "names": [
+          "example-capitals-brazil",
+          "example-capitals-mexico"
+        ],
+        "methods": {
+          "vanilla": {
+            "ranks": [
+              [
+                1651,
+                7359
+              ],
+              [
+                10068,
+                3871
+              ]
+            ],
+            "switch": false
+          },
+          "single": {
+            "ranks": [
+              [
+                1,
+                163
+              ],
+              [
+                1,
+                17
+              ]
+            ],
+            "switch": true
+          },
+          "full": {
+            "ranks": [
+              [
+                1,
+                51
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "switch": true
+          }
+        }
+      }
+    }
+  }
+}

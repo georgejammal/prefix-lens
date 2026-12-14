@@ -1,0 +1,13 @@
+model,lens,first_position,method,scale,top1_hits,top1_trials,top1_pct,top5_hits,top5_trials,top5_pct,gained_vs_seven,lost_vs_seven,changed_from_batched_top1
+olmo,jpp,0,selected,4.0,3,25,12.0,12,19,63.158,2,2,1
+olmo,jpp,1,selected,4.0,3,25,12.0,12,19,63.158,2,2,0
+olmo,jpp,0,union,1.0,6,25,24.0,10,19,52.632,2,1,
+olmo,jpp,1,union,1.0,7,25,28.0,10,19,52.632,2,0,
+olmo,jpp,0,vanilla,1.0,5,25,20.0,9,19,47.368,0,0,0
+olmo,jpp,1,vanilla,1.0,5,25,20.0,9,19,47.368,0,0,0
+olmo,logit,0,selected,4.0,3,25,12.0,4,19,21.053,1,1,0
+olmo,logit,1,selected,4.0,3,25,12.0,4,19,21.053,1,1,0
+olmo,logit,0,union,4.0,2,25,8.0,7,19,36.842,0,1,
+olmo,logit,1,union,4.0,2,25,8.0,7,19,36.842,0,1,
+olmo,logit,0,vanilla,4.0,3,25,12.0,7,19,36.842,0,0,0
+olmo,logit,1,vanilla,4.0,3,25,12.0,7,19,36.842,0,0,0

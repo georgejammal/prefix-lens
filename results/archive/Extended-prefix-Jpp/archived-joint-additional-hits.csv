@@ -1,0 +1,10 @@
+model,task,item,target,logit_row4_rank,logit_row5_rank
+qwen,association,wright,Wright,21,6
+qwen,association,boss,boss,10,10
+qwen,poetry,couplet-fun-won,won,21,10
+qwen,poetry,couplet-ahead-head,led,21,6
+olmo,multilingual,de-place-up-down,place,21,7
+olmo,association,shame,shame,21,9
+olmo,association,king-h,king,21,5
+olmo,poetry,couplet-gun-run,run,21,5
+olmo,poetry,couplet-regret-met,met,7,7

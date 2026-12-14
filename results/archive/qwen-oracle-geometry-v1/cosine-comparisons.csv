@@ -1,0 +1,9 @@
+basis,comparison,targets,prompts,mean_hit_cosine,mean_control_cosine,delta,low,high
+residual,all pairs,488,302,0.5844,0.57566,0.00874,0.00411,0.01339
+residual,neither endpoint hits,486,300,0.53532,0.5543,-0.01898,-0.02412,-0.01388
+jpp,all pairs,488,302,0.43466,0.40728,0.02738,0.01869,0.0359
+jpp,neither endpoint hits,486,300,0.33667,0.36895,-0.03228,-0.04083,-0.02367
+residual,26 pair-only targets,26,26,0.47485,0.55136,-0.07651,-0.11913,-0.03665
+jpp,26 pair-only targets,26,26,0.235,0.38434,-0.14934,-0.22774,-0.07781
+residual,same-target readouts with disjoint contributors,475,293,0.72183,0.65217,0.06966,0.06569,0.0742
+jpp,same-target readouts with disjoint contributors,475,293,0.57718,0.42483,0.15235,0.14737,0.15745

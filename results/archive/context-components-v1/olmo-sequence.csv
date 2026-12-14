@@ -1,0 +1,13 @@
+name,first_bridge_at_city,first_bridge_at_final,first_answer_at_depth_patch,answer_when_frozen_mlp,fixed8_word,fixed8_removed_word
+athens,4,26,19, not, English, Greek
+berlin,10,-1,21, not, Spanish, German
+cairo,4,26,21, Arabic,,
+cancun,6,-1,21, Spanish, Portuguese, Spanish
+london,4,23,18, English, Greek, English
+madrid,6,-1,21, not, German, Spanish
+moscow,4,-1,18, Russian,,
+paris,4,18,21, not, Italian, French
+paulo,4,26,18, not, Spanish, Portuguese
+rio,4,23,18, Spanish, Spanish, Portuguese
+rome,4,25,20, Latin, French, Italian
+tijuana,6,-1,21, Spanish, Portuguese, Spanish

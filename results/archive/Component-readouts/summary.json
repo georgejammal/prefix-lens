@@ -1,0 +1,147 @@
+{
+  "model": "Qwen/Qwen3.6-27B",
+  "fit_items": 80,
+  "held_out_items": 329,
+  "baseline_layer_hit_agreement": {
+    "5": 0.9996680548011346,
+    "10": 0.9993662864385298
+  },
+  "scores": {
+    "5": {
+      "fit_selected": "J++",
+      "fit_recall_pct": {
+        "J++": 62.98611111111111,
+        "block input": 59.70138888888889,
+        "mixer write": 48.49671052631579,
+        "pre-MLP residual": 59.16666666666666,
+        "MLP write": 46.49890350877193,
+        "sum of writes": 59.7141812865497,
+        "double MLP write": 62.298611111111114,
+        "double mixer write": 61.076388888888886,
+        "subtract mixer write": 58.076388888888886,
+        "shuffled MLP boost": 61.701388888888886,
+        "shuffled mixer boost": 64.2361111111111
+      },
+      "held_out": {
+        "all": {
+          "items": 329,
+          "targets": 526,
+          "tasks": 5,
+          "recall_pct": {
+            "J++": 63.91391535293973,
+            "block input": 63.279299968324366,
+            "mixer write": 60.13388237778481,
+            "pre-MLP residual": 63.58089471504105,
+            "MLP write": 49.21391616513567,
+            "sum of writes": 63.184788788447335,
+            "double MLP write": 65.23838356765185,
+            "double mixer write": 65.02320240734875,
+            "subtract mixer write": 63.846732535756935,
+            "shuffled MLP boost": 64.05462829853073,
+            "shuffled mixer boost": 64.45331497770522,
+            "Logit": 37.44551789673741,
+            "Tuned": 37.69992812065983
+          },
+          "delta_pp": 0.0,
+          "paired_ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "absent_from_prefix_and_greedy_next": {
+          "items": 328,
+          "targets": 518,
+          "tasks": 5,
+          "recall_pct": {
+            "J++": 63.70878714781153,
+            "block input": 62.99083842986282,
+            "mixer write": 59.90311314701559,
+            "pre-MLP residual": 63.28602292016926,
+            "MLP write": 49.367762318981825,
+            "sum of writes": 63.62709648075502,
+            "double MLP write": 65.09735792662622,
+            "double mixer write": 64.90140753555387,
+            "subtract mixer write": 63.55827099729539,
+            "shuffled MLP boost": 63.926423170325606,
+            "shuffled mixer boost": 64.31228933667958,
+            "Logit": 37.381415332634845,
+            "Tuned": 37.7191588898906
+          },
+          "delta_pp": 0.0,
+          "paired_ci95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "10": {
+      "fit_selected": "double mixer write",
+      "fit_recall_pct": {
+        "J++": 68.95833333333333,
+        "block input": 68.61111111111111,
+        "mixer write": 62.788377192982445,
+        "pre-MLP residual": 69.86111111111111,
+        "MLP write": 51.90862573099415,
+        "sum of writes": 66.06140350877193,
+        "double MLP write": 70.20833333333333,
+        "double mixer write": 70.52083333333333,
+        "subtract mixer write": 67.39583333333333,
+        "shuffled MLP boost": 70.20833333333333,
+        "shuffled mixer boost": 67.39583333333333
+      },
+      "held_out": {
+        "all": {
+          "items": 329,
+          "targets": 526,
+          "tasks": 5,
+          "recall_pct": {
+            "J++": 72.0610852562072,
+            "block input": 70.56014716990326,
+            "mixer write": 68.56549548012963,
+            "pre-MLP residual": 70.07328037815842,
+            "MLP write": 54.28228681887218,
+            "sum of writes": 68.97229599668624,
+            "double MLP write": 71.7533929485149,
+            "double mixer write": 72.52262371774567,
+            "subtract mixer write": 70.4063010160571,
+            "shuffled MLP boost": 72.84344923369314,
+            "shuffled mixer boost": 70.98416217928413,
+            "Logit": 43.80309933968471,
+            "Tuned": 45.56460612558173
+          },
+          "delta_pp": 0.461538461538467,
+          "paired_ci95_pp": [
+            -0.949343339587242,
+            1.9118198874296437
+          ]
+        },
+        "absent_from_prefix_and_greedy_next": {
+          "items": 328,
+          "targets": 518,
+          "tasks": 5,
+          "recall_pct": {
+            "J++": 71.98416217928413,
+            "block input": 70.45758306733916,
+            "mixer write": 68.450110864745,
+            "pre-MLP residual": 69.93225473713278,
+            "MLP write": 54.641261177846545,
+            "sum of writes": 69.38255240694265,
+            "double MLP write": 71.67646987159182,
+            "double mixer write": 72.44570064082258,
+            "subtract mixer write": 70.30373691349301,
+            "shuffled MLP boost": 72.76652615677006,
+            "shuffled mixer boost": 70.88159807672002,
+            "Logit": 43.854381390966765,
+            "Tuned": 45.35947792045353
+          },
+          "delta_pp": 0.4615384615384528,
+          "paired_ci95_pp": [
+            -0.9099437148217638,
+            1.9230769230769231
+          ]
+        }
+      }
+    }
+  }
+}

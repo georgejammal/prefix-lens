@@ -1,0 +1,43 @@
+model,prompts,first_blocks,readouts,baseline,baseline_recall10,prefix_recall10,difference_pp,low95_pp,high95_pp
+qwen,329,5,5,J++,19.2662,11.6294,-7.6369,-10.4061,-5.0205
+qwen,329,5,5,"Self contribution (same sampled layers, repeats possible)",8.0899,11.6294,3.5395,1.5674,5.5884
+qwen,329,8,5,J++ (expectation over 5 layers),24.7525,19.2114,-5.5411,-9.1406,-1.7588
+qwen,329,8,5,Self contribution (all layer pairs),12.8132,19.2114,6.3982,3.2403,9.6463
+qwen,329,8,8,J++,27.2682,21.8694,-5.3988,-9.3103,-1.4131
+qwen,329,8,8,"Self contribution (same sampled layers, repeats possible)",15.6793,21.8694,6.1901,3.0353,9.5658
+qwen,329,16,5,J++ (expectation over 5 layers),27.1246,20.4952,-6.6294,-9.9582,-3.3821
+qwen,329,16,5,Self contribution (all layer pairs),15.8943,20.4952,4.601,1.3823,7.8897
+qwen,329,16,16,J++,33.1335,27.7126,-5.4209,-9.3052,-1.6565
+qwen,329,16,16,"Self contribution (same sampled layers, repeats possible)",21.5659,27.7126,6.1467,2.7195,9.6704
+qwen,329,32,5,J++ (expectation over 5 layers),35.402,27.2705,-8.1315,-11.5682,-4.7732
+qwen,329,32,5,Self contribution (all layer pairs),22.4647,27.2705,4.8057,1.3624,8.3379
+qwen,329,32,32,J++,45.3895,47.4836,2.0941,-1.9139,6.2331
+qwen,329,32,32,"Self contribution (same sampled layers, repeats possible)",35.3133,47.4836,12.1704,8.1451,16.3414
+qwen,329,48,5,J++ (expectation over 5 layers),45.929,37.8691,-8.0599,-11.4388,-4.8568
+qwen,329,48,5,Self contribution (all layer pairs),35.1136,37.8691,2.7555,-0.9321,6.4593
+qwen,329,48,48,J++,59.8389,63.4479,3.609,0.4077,6.9498
+qwen,329,48,48,"Self contribution (same sampled layers, repeats possible)",55.189,63.4479,8.2589,4.349,12.2169
+qwen,329,63,5,J++ (expectation over 5 layers),52.167,41.4741,-10.6929,-14.3969,-7.1244
+qwen,329,63,5,Self contribution (all layer pairs),39.8858,41.4741,1.5883,-2.2852,5.5002
+qwen,329,63,63,J++,72.0611,72.5523,0.4912,-2.6417,3.5438
+qwen,329,63,63,"Self contribution (same sampled layers, repeats possible)",68.7646,72.5523,3.7876,0.5259,7.106
+qwen,329,63,945,Self contribution (all layer pairs),82.7669,87.546,4.7791,2.2326,7.4024
+olmo,227,5,5,J++,8.1631,3.9215,-4.2416,-9.4919,0.9762
+olmo,227,5,5,"Self contribution (same sampled layers, repeats possible)",3.2251,3.9215,0.6964,-4.2725,5.7652
+olmo,227,8,5,J++ (expectation over 5 layers),10.0217,3.3449,-6.6767,-9.9926,-3.7401
+olmo,227,8,5,Self contribution (all layer pairs),8.1504,3.3449,-4.8055,-9.1559,-1.1337
+olmo,227,8,8,J++,12.569,5.3912,-7.1778,-11.7621,-3.4405
+olmo,227,8,8,"Self contribution (same sampled layers, repeats possible)",9.9686,5.3912,-4.5774,-9.2095,-0.6048
+olmo,227,16,5,J++ (expectation over 5 layers),15.771,11.3677,-4.4033,-6.8614,-1.9436
+olmo,227,16,5,Self contribution (all layer pairs),11.2576,11.3677,0.1101,-4.5122,4.0511
+olmo,227,16,16,J++,21.4445,18.6999,-2.7446,-5.7294,0.0833
+olmo,227,16,16,"Self contribution (same sampled layers, repeats possible)",18.6385,18.6999,0.0614,-3.3626,3.2738
+olmo,227,24,5,J++ (expectation over 5 layers),26.1337,17.9183,-8.2155,-12.4172,-4.0121
+olmo,227,24,5,Self contribution (all layer pairs),18.4719,17.9183,-0.5536,-3.6705,2.6771
+olmo,227,24,24,J++,41.2426,33.2134,-8.0292,-15.6696,-0.2716
+olmo,227,24,24,"Self contribution (same sampled layers, repeats possible)",31.9854,33.2134,1.2281,-5.0274,7.6303
+olmo,227,31,5,J++ (expectation over 5 layers),32.845,22.9943,-9.8507,-14.8992,-4.7453
+olmo,227,31,5,Self contribution (all layer pairs),24.161,22.9943,-1.1667,-6.6906,4.6028
+olmo,227,31,31,J++,50.0097,44.9366,-5.0731,-11.3324,0.6156
+olmo,227,31,31,"Self contribution (same sampled layers, repeats possible)",45.4141,44.9366,-0.4776,-5.6608,4.1307
+olmo,227,31,961,Self contribution (all layer pairs),67.5532,79.286,11.7328,7.7645,15.7401

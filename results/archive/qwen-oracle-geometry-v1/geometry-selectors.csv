@@ -1,0 +1,49 @@
+selector,task,recall10
+fixed geometry,macro,77.93809
+fixed geometry,association,58.53659
+fixed geometry,multihop,100.0
+fixed geometry,multilingual,92.69231
+fixed geometry,poetry,38.46154
+fixed geometry,typo,100.0
+fixed singles,macro,78.96435
+fixed singles,association,60.97561
+fixed singles,multihop,100.0
+fixed singles,multilingual,92.30769
+fixed singles,poetry,41.53846
+fixed singles,typo,100.0
+fitted geometry,macro,81.13133
+fitted geometry,association,62.19512
+fitted geometry,multihop,100.0
+fitted geometry,multilingual,91.15385
+fitted geometry,poetry,52.30769
+fitted geometry,typo,100.0
+prompt-conditioned geometry,macro,81.27205
+prompt-conditioned geometry,association,60.97561
+prompt-conditioned geometry,multihop,100.0
+prompt-conditioned geometry,multilingual,93.07692
+prompt-conditioned geometry,poetry,52.30769
+prompt-conditioned geometry,typo,100.0
+near-near,macro,77.36208
+near-near,association,55.8689
+near-near,multihop,99.60938
+near-near,multilingual,89.35096
+near-near,poetry,43.07692
+near-near,typo,98.90422
+near-far,macro,77.37533
+near-far,association,60.86128
+near-far,multihop,99.6875
+near-far,multilingual,90.08413
+near-far,poetry,36.73077
+near-far,typo,99.51299
+far-near,macro,77.94994
+far-near,association,60.89939
+far-near,multihop,99.29688
+far-near,multilingual,89.21875
+far-near,poetry,41.10577
+far-near,typo,99.2289
+far-far,macro,78.0373
+far-far,association,60.1372
+far-far,multihop,100.0
+far-far,multilingual,90.625
+far-far,poetry,39.95192
+far-far,typo,99.4724

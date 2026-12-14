@@ -1,0 +1,13 @@
+model,fit_only,hits,targets,fit_recall10
+olmo,J++-all,33,66,56.30263157894737
+olmo,J++-31,33,66,56.30263157894737
+olmo,fixed_pair-16heads,45,66,73.90789473684211
+olmo,fixed_pair-32heads,51,66,80.22368421052632
+olmo,fixed_mix-16heads,46,66,73.81578947368422
+olmo,fixed_mix-32heads,46,66,73.81578947368422
+olmo,fixed_mix-64heads,46,66,73.81578947368422
+olmo,fixed_plus-16heads,51,66,80.22368421052632
+olmo,bank-mapped_pair,51,66,80.22368421052632
+olmo,bank-mapped_mix,46,66,73.81578947368422
+olmo,bank-native_pair,51,66,80.22368421052632
+olmo,bank-native_mix,47,66,75.81578947368422

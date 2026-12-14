@@ -1,0 +1,11 @@
+task,split,n,targets_per_prompt,possible_8_cells,published_Jpp_10,possible_Jpp_10,nearest_Jpp_10,common_n_if_single_target
+multihop,held-out,40,"{1: 37, 2: 3}",0,67.3,False,67.5,[]
+multihop,all,49,"{1: 46, 2: 3}",8,67.3,True,67.34693877551021,[]
+multilingual,held-out,65,"{4: 64, 3: 1}",5,74.6,True,74.61538461538461,[]
+multilingual,all,81,"{4: 79, 3: 2}",8,74.6,True,74.58847736625515,[]
+typo,held-out,77,{1: 77},0,91.7,False,92.20779220779221,[96]
+typo,all,96,{1: 96},8,91.7,True,91.66666666666667,[96]
+association,held-out,82,{1: 82},1,37.3,False,37.80487804878049,[102]
+association,all,102,{1: 102},8,37.3,True,37.254901960784316,[102]
+poetry,held-out,65,{1: 65},3,4.9,False,4.615384615384615,[81]
+poetry,all,81,{1: 81},8,4.9,True,4.938271604938271,[81]

@@ -1,0 +1,3 @@
+cohort,method,cutoff,lo,hi
+fresh,all_views_plus_hybrid,10,95.0,100.0
+released,all_views_plus_hybrid,10,90.10694183864916,94.94559099437147

@@ -1,0 +1,122 @@
+{
+  "qwen": {
+    "hardware": {
+      "gpu": "NVIDIA RTX A5000",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "model": "qwen",
+      "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+      "layers": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "repeats": 4
+    },
+    "prompts": 329,
+    "queries": 526,
+    "same_winners": 526,
+    "same_as_archived": 526,
+    "stopped_before_six": 434,
+    "total_ms": {
+      "mean": {
+        "full": 32.31693812642585,
+        "early": 25.622350724334602,
+        "reduction_pct": 20.7154136196369,
+        "paired_saving_ms": 6.694587402091255
+      },
+      "median": {
+        "full": 22.855973375,
+        "early": 20.033077749999997,
+        "reduction_pct": 12.35080028614185,
+        "paired_saving_ms": 6.624118249999999
+      }
+    },
+    "search_ms": {
+      "mean": {
+        "full": 9.298201826996198,
+        "early": 3.0221691230988594,
+        "reduction_pct": 67.49727335102193,
+        "paired_saving_ms": 6.2760327038973385
+      },
+      "median": {
+        "full": 7.251678249999999,
+        "early": 0.541925875,
+        "reduction_pct": 92.5268902408901,
+        "paired_saving_ms": 6.183781625
+      }
+    },
+    "full_candidates": {
+      "mean": 2017.4239543726235,
+      "median": 1304.0
+    },
+    "early_candidates": {
+      "mean": 777.7471482889733,
+      "median": 105.0
+    }
+  },
+  "olmo": {
+    "hardware": {
+      "gpu": "NVIDIA RTX A5000",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "model": "olmo",
+      "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "layers": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "repeats": 4
+    },
+    "prompts": 227,
+    "queries": 286,
+    "same_winners": 286,
+    "same_as_archived": 286,
+    "stopped_before_six": 207,
+    "total_ms": {
+      "mean": {
+        "full": 16.513800482517482,
+        "early": 12.266040865384616,
+        "reduction_pct": 25.72248357747693,
+        "paired_saving_ms": 4.247759617132867
+      },
+      "median": {
+        "full": 14.4370715,
+        "early": 9.663139625,
+        "reduction_pct": 33.0671762275334,
+        "paired_saving_ms": 4.474305500000002
+      }
+    },
+    "search_ms": {
+      "mean": {
+        "full": 7.7055923024475526,
+        "early": 3.499038119755245,
+        "reduction_pct": 54.59092588322076,
+        "paired_saving_ms": 4.206554182692308
+      },
+      "median": {
+        "full": 7.2117045,
+        "early": 1.493247,
+        "reduction_pct": 79.29411833221953,
+        "paired_saving_ms": 4.517312
+      }
+    },
+    "full_candidates": {
+      "mean": 2551.0384615384614,
+      "median": 1971.5
+    },
+    "early_candidates": {
+      "mean": 1396.0804195804196,
+      "median": 774.5
+    }
+  }
+}
