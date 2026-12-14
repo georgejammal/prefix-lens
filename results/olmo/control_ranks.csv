@@ -1,0 +1,463 @@
+reader,group,task,item,target,foil,answer,target_rank,foil_rank,win10
+J++,official,arithmetic,parens-add-mult,5,12,20,1,56,1
+J++,official,arithmetic,parens-sub-mult,5,12,15,54,9,0
+J++,official,arithmetic,mult-parens-add,7,6,14,17,29,0
+J++,official,arithmetic,mult-parens-sub,3,12,6,3,8,1
+J++,official,arithmetic,add-mult-right,12,5,14,1,17,1
+J++,official,arithmetic,mult-add-left,12,6,14,2,37,1
+J++,official,arithmetic,sub-mult-right,12,14,5,13,7,0
+J++,official,arithmetic,mult-sub-left,20,21,12,2,28,1
+J++,official,arithmetic,add-sub-left-right,15,2,12,1,11,1
+J++,official,arithmetic,sub-add-left-right,10,8,13,12,17,0
+J++,official,arithmetic,div-parens-add,5,10,4,4,6,1
+J++,official,arithmetic,parens-add-div,15,16,5,1,611,1
+J++,official,arithmetic,parens-sub-div,12,13,3,1,62,1
+J++,official,arithmetic,div-sub-left,4,5,3,1,4,1
+J++,official,arithmetic,chain-add-mult-add,6,3,11,5,10,1
+J++,official,arithmetic,chain-mult-sub-add,6,9,7,13,1,0
+J++,official,arithmetic,chain-sub-mult-sub,6,13,5,9,6,0
+J++,official,arithmetic,nested-add-mult-sub,9,6,5,4,8,1
+J++,official,arithmetic,nested-mult-add-div,12,9,3,5,4,0
+J++,official,arithmetic,nested-sub-add-mult,5,7,15,26,11,0
+J++,official,arithmetic,word-add-mult,12,5,fourteen,9,12,1
+J++,official,arithmetic,word-mult-sub,15,16,seven,1,6,1
+J++,official,arithmetic,word-parens,5,12,twenty,2,36,1
+J++,official,arithmetic,mod-add,11,1,2,24,2,0
+J++,official,arithmetic,mod-mult,16,3,1,1,7,1
+J++,official,arithmetic,square-sub,3,16,9,2,9,1
+J++,official,arithmetic,mult-mult-left,6,12,24,3,7,1
+J++,official,arithmetic,div-div-left,6,2,3,2,10,1
+J++,official,arithmetic,mult-div-left,24,25,8,1,4,1
+J++,official,arithmetic,div-mult-left,4,6,8,2,8,1
+J++,official,arithmetic,mult-div-mult,12,13,9,1,6,1
+J++,official,arithmetic,add-add-add,3,5,10,29,16,0
+J++,official,arithmetic,sub-sub-sub,15,2,10,5,41,1
+J++,official,arithmetic,add-sub-add-sub,13,7,10,21,88,0
+J++,official,arithmetic,chain-mult-mult-add,6,7,26,13,34,0
+J++,official,arithmetic,nested-add-add-mult,9,7,18,10,13,1
+J++,official,arithmetic,nested-mult-sub-add,7,8,9,6,7,1
+J++,official,arithmetic,nested-div-add-sub,8,9,5,1,4,1
+J++,official,arithmetic,nested-sub-div-mult,3,2,15,10,9,0
+J++,official,arithmetic,nested4-add-mult-add-div,12,6,3,12,3,0
+J++,official,arithmetic,nested4-sub-add-mult-sub,12,6,10,5,4,0
+J++,official,arithmetic,redundant-parens-mult,6,8,11,2,8,1
+J++,official,arithmetic,redundant-parens-div,3,4,2,1,4,1
+J++,official,arithmetic,word-sub-mult,6,8,four,3,3,1
+J++,official,arithmetic,word-add-add,7,9,twelve,17,4,0
+J++,official,arithmetic,word-div-sub,5,1,three,1,2,1
+J++,official,arithmetic,mixed-mult-add,12,6,14,2,20,1
+J++,official,arithmetic,mixed-parens-mult,5,12,15,2,22,1
+J++,official,arithmetic,mod-sub,9,3,1,2,1,0
+J++,official,arithmetic,square-div,3,16,9,2,5,1
+J++,official,arithmetic,square-mult,4,5,16,1,40,1
+J++,official,arithmetic,pystar-add,3,1,9,2,22,1
+J++,official,arithmetic,pystar-sub,4,5,16,2,64,1
+J++,official,arithmetic,floordiv-add,11,12,3,1,121,1
+J++,official,arithmetic,floordiv-mult,10,11,3,1,20,1
+Residual Binding,official,arithmetic,parens-add-mult,5,12,20,1,1,1
+Residual Binding,official,arithmetic,parens-sub-mult,5,12,15,6,1,0
+Residual Binding,official,arithmetic,mult-parens-add,7,6,14,9,5,0
+Residual Binding,official,arithmetic,mult-parens-sub,3,12,6,4,1,0
+Residual Binding,official,arithmetic,add-mult-right,12,5,14,1,2,1
+Residual Binding,official,arithmetic,mult-add-left,12,6,14,1,8,1
+Residual Binding,official,arithmetic,sub-mult-right,12,14,5,1,11,1
+Residual Binding,official,arithmetic,mult-sub-left,20,21,12,3,15,1
+Residual Binding,official,arithmetic,add-sub-left-right,15,2,12,2,8,1
+Residual Binding,official,arithmetic,sub-add-left-right,10,8,13,1,1,1
+Residual Binding,official,arithmetic,div-parens-add,5,10,4,2,1,0
+Residual Binding,official,arithmetic,parens-add-div,15,16,5,1,49,1
+Residual Binding,official,arithmetic,parens-sub-div,12,13,3,1,1,1
+Residual Binding,official,arithmetic,div-sub-left,4,5,3,1,5,1
+Residual Binding,official,arithmetic,chain-add-mult-add,6,3,11,3,15,1
+Residual Binding,official,arithmetic,chain-mult-sub-add,6,9,7,4,1,0
+Residual Binding,official,arithmetic,chain-sub-mult-sub,6,13,5,6,1,0
+Residual Binding,official,arithmetic,nested-add-mult-sub,9,6,5,2,4,1
+Residual Binding,official,arithmetic,nested-mult-add-div,12,9,3,1,1,1
+Residual Binding,official,arithmetic,nested-sub-add-mult,5,7,15,3,10,1
+Residual Binding,official,arithmetic,word-add-mult,12,5,fourteen,1,4,1
+Residual Binding,official,arithmetic,word-mult-sub,15,16,seven,4,2,0
+Residual Binding,official,arithmetic,word-parens,5,12,twenty,5,1,0
+Residual Binding,official,arithmetic,mod-add,11,1,2,1,7,1
+Residual Binding,official,arithmetic,mod-mult,16,3,1,1,32,1
+Residual Binding,official,arithmetic,square-sub,3,16,9,24,6,0
+Residual Binding,official,arithmetic,mult-mult-left,6,12,24,3,1,0
+Residual Binding,official,arithmetic,div-div-left,6,2,3,2,5,1
+Residual Binding,official,arithmetic,mult-div-left,24,25,8,1,4,1
+Residual Binding,official,arithmetic,div-mult-left,4,6,8,1,7,1
+Residual Binding,official,arithmetic,mult-div-mult,12,13,9,1,1,1
+Residual Binding,official,arithmetic,add-add-add,3,5,10,22,1,0
+Residual Binding,official,arithmetic,sub-sub-sub,15,2,10,3,7,1
+Residual Binding,official,arithmetic,add-sub-add-sub,13,7,10,1,18,1
+Residual Binding,official,arithmetic,chain-mult-mult-add,6,7,26,2,18,1
+Residual Binding,official,arithmetic,nested-add-add-mult,9,7,18,2,9,1
+Residual Binding,official,arithmetic,nested-mult-sub-add,7,8,9,7,1,0
+Residual Binding,official,arithmetic,nested-div-add-sub,8,9,5,1,2,1
+Residual Binding,official,arithmetic,nested-sub-div-mult,3,2,15,25,8,0
+Residual Binding,official,arithmetic,nested4-add-mult-add-div,12,6,3,1,3,1
+Residual Binding,official,arithmetic,nested4-sub-add-mult-sub,12,6,10,1,4,1
+Residual Binding,official,arithmetic,redundant-parens-mult,6,8,11,2,2,1
+Residual Binding,official,arithmetic,redundant-parens-div,3,4,2,1,4,1
+Residual Binding,official,arithmetic,word-sub-mult,6,8,four,4,1,0
+Residual Binding,official,arithmetic,word-add-add,7,9,twelve,30,2,0
+Residual Binding,official,arithmetic,word-div-sub,5,1,three,2,4,1
+Residual Binding,official,arithmetic,mixed-mult-add,12,6,14,1,15,1
+Residual Binding,official,arithmetic,mixed-parens-mult,5,12,15,1,1,1
+Residual Binding,official,arithmetic,mod-sub,9,3,1,1,2,1
+Residual Binding,official,arithmetic,square-div,3,16,9,22,3,0
+Residual Binding,official,arithmetic,square-mult,4,5,16,1,3,1
+Residual Binding,official,arithmetic,pystar-add,3,1,9,1,4,1
+Residual Binding,official,arithmetic,pystar-sub,4,5,16,3,3,1
+Residual Binding,official,arithmetic,floordiv-add,11,12,3,1,1,1
+Residual Binding,official,arithmetic,floordiv-mult,10,11,3,1,1,1
+J++,contrast,arithmetic,p200L,21,72,168,4,1192,1
+J++,contrast,arithmetic,p200R,72,21,84,4,22,1
+J++,contrast,arithmetic,p201L,28,32,112,14,8,0
+J++,contrast,arithmetic,p201R,32,28,52,3,5,1
+J++,contrast,arithmetic,p202L,20,35,100,5,852,1
+J++,contrast,arithmetic,p202R,35,20,48,97,14,0
+J++,contrast,arithmetic,p203L,8,12,16,1,18,1
+J++,contrast,arithmetic,p203R,12,8,14,6,3,0
+J++,contrast,arithmetic,p204L,18,14,36,35,67,0
+J++,contrast,arithmetic,p204R,14,18,25,12,6,0
+J++,contrast,arithmetic,p205L,18,54,108,22,51,0
+J++,contrast,arithmetic,p205R,54,18,63,3,18,1
+J++,contrast,arithmetic,p206L,23,54,138,2,2686,1
+J++,contrast,arithmetic,p206R,54,23,68,19,32,0
+J++,contrast,arithmetic,p207L,24,49,168,26,110,0
+J++,contrast,arithmetic,p207R,49,24,66,7,6,0
+J++,contrast,arithmetic,p208L,13,49,91,6,10,1
+J++,contrast,arithmetic,p208R,49,13,55,2,83,1
+J++,contrast,arithmetic,p209L,13,35,65,1,40,1
+J++,contrast,arithmetic,p209R,35,13,41,27,251,0
+J++,contrast,arithmetic,p210L,24,13,31,1,485,1
+J++,contrast,arithmetic,p210R,13,24,52,97,86,0
+J++,contrast,arithmetic,p211L,25,9,29,1,13,1
+J++,contrast,arithmetic,p211R,9,25,45,18,4,0
+J++,contrast,arithmetic,p212L,22,10,30,1,34,1
+J++,contrast,arithmetic,p212R,10,22,110,9,3,0
+J++,contrast,arithmetic,p213L,100,12,107,2,59,1
+J++,contrast,arithmetic,p213R,12,100,240,88,3,0
+J++,contrast,arithmetic,p214L,25,10,30,1,11,1
+J++,contrast,arithmetic,p214R,10,25,50,21,2,0
+J++,contrast,arithmetic,p215L,55,8,58,1,61,1
+J++,contrast,arithmetic,p215R,8,55,88,5,18,1
+J++,contrast,arithmetic,p216L,32,12,36,1,14,1
+J++,contrast,arithmetic,p216R,12,32,48,60,11,0
+J++,contrast,arithmetic,p217L,28,13,37,1,40,1
+J++,contrast,arithmetic,p217R,13,28,91,21,39,0
+J++,contrast,arithmetic,p218L,18,4,20,2,5,1
+J++,contrast,arithmetic,p218R,4,18,36,3,3,1
+J++,contrast,arithmetic,p219L,18,17,26,1,15,1
+J++,contrast,arithmetic,p219R,17,18,34,198,28,0
+J++,contrast,arithmetic,p220L,12,8,14,2,3,1
+J++,contrast,arithmetic,p220R,8,12,10,4,5,1
+J++,contrast,arithmetic,p221L,12,10,20,2,1,0
+J++,contrast,arithmetic,p221R,10,12,4,3,6,1
+J++,contrast,arithmetic,p222L,15,13,23,1,1,1
+J++,contrast,arithmetic,p222R,13,15,7,3,8,1
+J++,contrast,arithmetic,p223L,12,17,21,1,1,1
+J++,contrast,arithmetic,p223R,17,12,3,6,9,1
+J++,contrast,arithmetic,p224L,15,11,21,1,1,1
+J++,contrast,arithmetic,p224R,11,15,9,3,2,0
+J++,contrast,arithmetic,p225L,13,4,15,1,13,1
+J++,contrast,arithmetic,p225R,4,13,11,24,4,0
+J++,contrast,arithmetic,p226L,11,12,19,3,13,1
+J++,contrast,arithmetic,p226R,12,11,3,9,4,0
+J++,contrast,arithmetic,p227L,9,8,13,1,3,1
+J++,contrast,arithmetic,p227R,8,9,5,6,1,0
+J++,contrast,arithmetic,p228L,8,10,15,1,5,1
+J++,contrast,arithmetic,p228R,10,8,1,12,4,0
+J++,contrast,arithmetic,p229L,13,10,17,2,11,1
+J++,contrast,arithmetic,p229R,10,13,9,5,3,0
+J++,contrast,arithmetic,p230L,18,4,36,5,18,1
+J++,contrast,arithmetic,p230R,4,18,16,17,3,0
+J++,contrast,arithmetic,p231L,9,10,18,11,13,0
+J++,contrast,arithmetic,p231R,10,9,4,22,3,0
+J++,contrast,arithmetic,p232L,17,12,102,1,44,1
+J++,contrast,arithmetic,p232R,12,17,7,24,4,0
+J++,contrast,arithmetic,p233L,16,6,48,2,30,1
+J++,contrast,arithmetic,p233R,6,16,12,4,2,0
+J++,contrast,arithmetic,p234L,13,12,39,11,94,0
+J++,contrast,arithmetic,p234R,12,13,5,21,8,0
+J++,contrast,arithmetic,p235L,11,4,22,3,13,1
+J++,contrast,arithmetic,p235R,4,11,9,31,3,0
+J++,contrast,arithmetic,p236L,5,4,10,1,6,1
+J++,contrast,arithmetic,p236R,4,5,3,6,11,1
+J++,contrast,arithmetic,p237L,10,12,40,5,4,0
+J++,contrast,arithmetic,p237R,12,10,1,9,11,1
+J++,contrast,arithmetic,p238L,11,9,33,2,5,1
+J++,contrast,arithmetic,p238R,9,11,5,2,3,1
+J++,contrast,arithmetic,p239L,9,8,36,10,31,1
+J++,contrast,arithmetic,p239R,8,9,3,11,4,0
+Residual Binding,contrast,arithmetic,p200L,21,72,168,2,4480,1
+Residual Binding,contrast,arithmetic,p200R,72,21,84,4,23,1
+Residual Binding,contrast,arithmetic,p201L,28,32,112,51,16,0
+Residual Binding,contrast,arithmetic,p201R,32,28,52,1,6,1
+Residual Binding,contrast,arithmetic,p202L,20,35,100,6,10,1
+Residual Binding,contrast,arithmetic,p202R,35,20,48,11,28,0
+Residual Binding,contrast,arithmetic,p203L,8,12,16,1,1,1
+Residual Binding,contrast,arithmetic,p203R,12,8,14,1,1,1
+Residual Binding,contrast,arithmetic,p204L,18,14,36,4,5,1
+Residual Binding,contrast,arithmetic,p204R,14,18,25,16,5,0
+Residual Binding,contrast,arithmetic,p205L,18,54,108,4,119,1
+Residual Binding,contrast,arithmetic,p205R,54,18,63,2,23,1
+Residual Binding,contrast,arithmetic,p206L,23,54,138,5,3126,1
+Residual Binding,contrast,arithmetic,p206R,54,23,68,21,49,0
+Residual Binding,contrast,arithmetic,p207L,24,49,168,11,113,0
+Residual Binding,contrast,arithmetic,p207R,49,24,66,71,5,0
+Residual Binding,contrast,arithmetic,p208L,13,49,91,1,15,1
+Residual Binding,contrast,arithmetic,p208R,49,13,55,10,3,0
+Residual Binding,contrast,arithmetic,p209L,13,35,65,1,16,1
+Residual Binding,contrast,arithmetic,p209R,35,13,41,17,3,0
+Residual Binding,contrast,arithmetic,p210L,24,13,31,1,1,1
+Residual Binding,contrast,arithmetic,p210R,13,24,52,2,96,1
+Residual Binding,contrast,arithmetic,p211L,25,9,29,1,5,1
+Residual Binding,contrast,arithmetic,p211R,9,25,45,2,5,1
+Residual Binding,contrast,arithmetic,p212L,22,10,30,1,1,1
+Residual Binding,contrast,arithmetic,p212R,10,22,110,1,2,1
+Residual Binding,contrast,arithmetic,p213L,100,12,107,1,1,1
+Residual Binding,contrast,arithmetic,p213R,12,100,240,1,2,1
+Residual Binding,contrast,arithmetic,p214L,25,10,30,1,1,1
+Residual Binding,contrast,arithmetic,p214R,10,25,50,1,1,1
+Residual Binding,contrast,arithmetic,p215L,55,8,58,1,3,1
+Residual Binding,contrast,arithmetic,p215R,8,55,88,1,14,1
+Residual Binding,contrast,arithmetic,p216L,32,12,36,1,1,1
+Residual Binding,contrast,arithmetic,p216R,12,32,48,1,27,1
+Residual Binding,contrast,arithmetic,p217L,28,13,37,1,1,1
+Residual Binding,contrast,arithmetic,p217R,13,28,91,3,266,1
+Residual Binding,contrast,arithmetic,p218L,18,4,20,3,62,1
+Residual Binding,contrast,arithmetic,p218R,4,18,36,9,4,0
+Residual Binding,contrast,arithmetic,p219L,18,17,26,1,6,1
+Residual Binding,contrast,arithmetic,p219R,17,18,34,7,11,1
+Residual Binding,contrast,arithmetic,p220L,12,8,14,1,2,1
+Residual Binding,contrast,arithmetic,p220R,8,12,10,1,1,1
+Residual Binding,contrast,arithmetic,p221L,12,10,20,1,1,1
+Residual Binding,contrast,arithmetic,p221R,10,12,4,1,1,1
+Residual Binding,contrast,arithmetic,p222L,15,13,23,1,1,1
+Residual Binding,contrast,arithmetic,p222R,13,15,7,2,4,1
+Residual Binding,contrast,arithmetic,p223L,12,17,21,1,1,1
+Residual Binding,contrast,arithmetic,p223R,17,12,3,5,1,0
+Residual Binding,contrast,arithmetic,p224L,15,11,21,2,1,0
+Residual Binding,contrast,arithmetic,p224R,11,15,9,1,3,1
+Residual Binding,contrast,arithmetic,p225L,13,4,15,1,72,1
+Residual Binding,contrast,arithmetic,p225R,4,13,11,25,3,0
+Residual Binding,contrast,arithmetic,p226L,11,12,19,1,1,1
+Residual Binding,contrast,arithmetic,p226R,12,11,3,1,1,1
+Residual Binding,contrast,arithmetic,p227L,9,8,13,1,1,1
+Residual Binding,contrast,arithmetic,p227R,8,9,5,1,1,1
+Residual Binding,contrast,arithmetic,p228L,8,10,15,1,1,1
+Residual Binding,contrast,arithmetic,p228R,10,8,1,1,1,1
+Residual Binding,contrast,arithmetic,p229L,13,10,17,1,1,1
+Residual Binding,contrast,arithmetic,p229R,10,13,9,1,3,1
+Residual Binding,contrast,arithmetic,p230L,18,4,36,3,45,1
+Residual Binding,contrast,arithmetic,p230R,4,18,16,7,3,0
+Residual Binding,contrast,arithmetic,p231L,9,10,18,5,1,0
+Residual Binding,contrast,arithmetic,p231R,10,9,4,1,3,1
+Residual Binding,contrast,arithmetic,p232L,17,12,102,1,1,1
+Residual Binding,contrast,arithmetic,p232R,12,17,7,2,5,1
+Residual Binding,contrast,arithmetic,p233L,16,6,48,1,7,1
+Residual Binding,contrast,arithmetic,p233R,6,16,12,7,3,0
+Residual Binding,contrast,arithmetic,p234L,13,12,39,1,1,1
+Residual Binding,contrast,arithmetic,p234R,12,13,5,1,3,1
+Residual Binding,contrast,arithmetic,p235L,11,4,22,1,66,1
+Residual Binding,contrast,arithmetic,p235R,4,11,9,11,1,0
+Residual Binding,contrast,arithmetic,p236L,5,4,10,2,72,1
+Residual Binding,contrast,arithmetic,p236R,4,5,3,4,2,0
+Residual Binding,contrast,arithmetic,p237L,10,12,40,1,1,1
+Residual Binding,contrast,arithmetic,p237R,12,10,1,2,1,0
+Residual Binding,contrast,arithmetic,p238L,11,9,33,1,5,1
+Residual Binding,contrast,arithmetic,p238R,9,11,5,1,1,1
+Residual Binding,contrast,arithmetic,p239L,9,8,36,4,2,0
+Residual Binding,contrast,arithmetic,p239R,8,9,3,1,1,1
+J++,same_test,arithmetic,same_test-0-0,15,12,22,2,6,1
+J++,same_test,arithmetic,same_test-0-1,12,15,22,10,8,0
+J++,same_test,arithmetic,same_test-1-0,9,12,17,3,5,1
+J++,same_test,arithmetic,same_test-1-1,12,9,17,10,7,0
+J++,same_test,arithmetic,same_test-2-0,20,16,30,1,4,1
+J++,same_test,arithmetic,same_test-2-1,16,20,30,8,2,0
+J++,same_test,arithmetic,same_test-3-0,11,21,24,5,2,0
+J++,same_test,arithmetic,same_test-3-1,21,11,24,23,52,0
+J++,same_test,arithmetic,same_test-4-0,21,11,23,1,5,1
+J++,same_test,arithmetic,same_test-4-1,11,21,23,4,5,1
+J++,same_test,arithmetic,same_test-5-0,15,14,20,2,1,0
+J++,same_test,arithmetic,same_test-5-1,14,15,20,4,18,1
+J++,same_test,arithmetic,same_test-6-0,13,9,16,1,5,1
+J++,same_test,arithmetic,same_test-6-1,9,13,16,2,15,1
+J++,same_test,arithmetic,same_test-7-0,4,13,15,1,6,1
+J++,same_test,arithmetic,same_test-7-1,13,4,15,2,5,1
+J++,same_test,arithmetic,same_test-8-0,16,13,24,1,10,1
+J++,same_test,arithmetic,same_test-8-1,13,16,24,34,3,0
+J++,same_test,arithmetic,same_test-9-0,10,18,21,13,6,0
+J++,same_test,arithmetic,same_test-9-1,18,10,21,6,8,1
+J++,same_test,arithmetic,same_test-10-0,9,7,13,1,8,1
+J++,same_test,arithmetic,same_test-10-1,7,9,13,3,1,0
+J++,same_test,arithmetic,same_test-11-0,19,14,26,1,21,1
+J++,same_test,arithmetic,same_test-11-1,14,19,26,12,13,0
+J++,same_test,arithmetic,same_test-12-0,15,7,17,2,10,1
+J++,same_test,arithmetic,same_test-12-1,7,15,17,19,1,0
+J++,same_test,arithmetic,same_test-13-0,6,10,14,1,11,1
+J++,same_test,arithmetic,same_test-13-1,10,6,14,28,5,0
+J++,same_test,arithmetic,same_test-14-0,13,11,20,2,9,1
+J++,same_test,arithmetic,same_test-14-1,11,13,20,19,50,0
+J++,same_test,arithmetic,same_test-15-0,16,14,26,1,7,1
+J++,same_test,arithmetic,same_test-15-1,14,16,26,17,3,0
+J++,same_test,arithmetic,same_test-16-0,13,12,17,2,10,1
+J++,same_test,arithmetic,same_test-16-1,12,13,17,8,4,0
+J++,same_test,arithmetic,same_test-17-0,13,18,24,2,1,0
+J++,same_test,arithmetic,same_test-17-1,18,13,24,6,25,1
+J++,same_test,arithmetic,same_test-18-0,22,19,32,1,12,1
+J++,same_test,arithmetic,same_test-18-1,19,22,32,11,3,0
+J++,same_test,arithmetic,same_test-19-0,15,5,18,1,1,1
+J++,same_test,arithmetic,same_test-19-1,5,15,18,2,5,1
+J++,same_test,arithmetic,same_test-20-0,10,18,90,2,11,1
+J++,same_test,arithmetic,same_test-20-1,18,10,90,45,4,0
+J++,same_test,arithmetic,same_test-21-0,36,56,504,6,16,1
+J++,same_test,arithmetic,same_test-21-1,56,36,504,11,14,0
+J++,same_test,arithmetic,same_test-22-0,8,16,32,2,3,1
+J++,same_test,arithmetic,same_test-22-1,16,8,32,4,13,1
+J++,same_test,arithmetic,same_test-23-0,39,33,429,9,109,1
+J++,same_test,arithmetic,same_test-23-1,33,39,429,53,7,0
+J++,same_test,arithmetic,same_test-24-0,70,77,770,1,3,1
+J++,same_test,arithmetic,same_test-24-1,77,70,770,4,5,1
+J++,same_test,arithmetic,same_test-25-0,45,25,225,2,7,1
+J++,same_test,arithmetic,same_test-25-1,25,45,225,11,6,0
+J++,same_test,arithmetic,same_test-26-0,26,10,130,3,48,1
+J++,same_test,arithmetic,same_test-26-1,10,26,130,5,7,1
+J++,same_test,arithmetic,same_test-27-0,78,54,702,5,3,0
+J++,same_test,arithmetic,same_test-27-1,54,78,702,3,41,1
+J++,same_test,arithmetic,same_test-28-0,30,60,360,2,12,1
+J++,same_test,arithmetic,same_test-28-1,60,30,360,11,6,0
+J++,same_test,arithmetic,same_test-29-0,81,18,162,2,16,1
+J++,same_test,arithmetic,same_test-29-1,18,81,162,20,3,0
+J++,same_test,arithmetic,same_test-30-0,20,70,280,8,7,0
+J++,same_test,arithmetic,same_test-30-1,70,20,280,38,19,0
+J++,same_test,arithmetic,same_test-31-0,40,104,520,4,10,1
+J++,same_test,arithmetic,same_test-31-1,104,40,520,10,4,0
+J++,same_test,arithmetic,same_test-32-0,90,63,630,11,2,0
+J++,same_test,arithmetic,same_test-32-1,63,90,630,8,6,0
+J++,same_test,arithmetic,same_test-33-0,25,15,75,1,3,1
+J++,same_test,arithmetic,same_test-33-1,15,25,75,9,2,0
+J++,same_test,arithmetic,same_test-34-0,112,24,336,2,40,1
+J++,same_test,arithmetic,same_test-34-1,24,112,336,18,16,0
+J++,same_test,arithmetic,same_test-35-0,91,49,637,1,5,1
+J++,same_test,arithmetic,same_test-35-1,49,91,637,25,390,0
+J++,same_test,arithmetic,same_test-36-0,48,112,672,5,22,1
+J++,same_test,arithmetic,same_test-36-1,112,48,672,33,11,0
+J++,same_test,arithmetic,same_test-37-0,56,35,280,3,37,1
+J++,same_test,arithmetic,same_test-37-1,35,56,280,103,7,0
+J++,same_test,arithmetic,same_test-38-0,24,18,144,2,38,1
+J++,same_test,arithmetic,same_test-38-1,18,24,144,45,19,0
+J++,same_test,arithmetic,same_test-39-0,33,24,264,4,7,1
+J++,same_test,arithmetic,same_test-39-1,24,33,264,20,37,0
+Residual Binding,same_test,arithmetic,same_test-0-0,15,12,22,1,1,1
+Residual Binding,same_test,arithmetic,same_test-0-1,12,15,22,1,7,1
+Residual Binding,same_test,arithmetic,same_test-1-0,9,12,17,2,1,0
+Residual Binding,same_test,arithmetic,same_test-1-1,12,9,17,2,2,1
+Residual Binding,same_test,arithmetic,same_test-2-0,20,16,30,1,2,1
+Residual Binding,same_test,arithmetic,same_test-2-1,16,20,30,12,32,0
+Residual Binding,same_test,arithmetic,same_test-3-0,11,21,24,1,4,1
+Residual Binding,same_test,arithmetic,same_test-3-1,21,11,24,11,1,0
+Residual Binding,same_test,arithmetic,same_test-4-0,21,11,23,1,1,1
+Residual Binding,same_test,arithmetic,same_test-4-1,11,21,23,1,6,1
+Residual Binding,same_test,arithmetic,same_test-5-0,15,14,20,1,3,1
+Residual Binding,same_test,arithmetic,same_test-5-1,14,15,20,12,14,0
+Residual Binding,same_test,arithmetic,same_test-6-0,13,9,16,1,2,1
+Residual Binding,same_test,arithmetic,same_test-6-1,9,13,16,1,4,1
+Residual Binding,same_test,arithmetic,same_test-7-0,4,13,15,1,1,1
+Residual Binding,same_test,arithmetic,same_test-7-1,13,4,15,1,18,1
+Residual Binding,same_test,arithmetic,same_test-8-0,16,13,24,1,1,1
+Residual Binding,same_test,arithmetic,same_test-8-1,13,16,24,3,6,1
+Residual Binding,same_test,arithmetic,same_test-9-0,10,18,21,1,4,1
+Residual Binding,same_test,arithmetic,same_test-9-1,18,10,21,8,1,0
+Residual Binding,same_test,arithmetic,same_test-10-0,9,7,13,2,7,1
+Residual Binding,same_test,arithmetic,same_test-10-1,7,9,13,4,1,0
+Residual Binding,same_test,arithmetic,same_test-11-0,19,14,26,2,6,1
+Residual Binding,same_test,arithmetic,same_test-11-1,14,19,26,17,31,0
+Residual Binding,same_test,arithmetic,same_test-12-0,15,7,17,1,7,1
+Residual Binding,same_test,arithmetic,same_test-12-1,7,15,17,16,2,0
+Residual Binding,same_test,arithmetic,same_test-13-0,6,10,14,1,1,1
+Residual Binding,same_test,arithmetic,same_test-13-1,10,6,14,1,5,1
+Residual Binding,same_test,arithmetic,same_test-14-0,13,11,20,1,1,1
+Residual Binding,same_test,arithmetic,same_test-14-1,11,13,20,1,4,1
+Residual Binding,same_test,arithmetic,same_test-15-0,16,14,26,1,3,1
+Residual Binding,same_test,arithmetic,same_test-15-1,14,16,26,3,3,1
+Residual Binding,same_test,arithmetic,same_test-16-0,13,12,17,1,1,1
+Residual Binding,same_test,arithmetic,same_test-16-1,12,13,17,1,3,1
+Residual Binding,same_test,arithmetic,same_test-17-0,13,18,24,1,1,1
+Residual Binding,same_test,arithmetic,same_test-17-1,18,13,24,13,3,0
+Residual Binding,same_test,arithmetic,same_test-18-0,22,19,32,3,1,0
+Residual Binding,same_test,arithmetic,same_test-18-1,19,22,32,18,6,0
+Residual Binding,same_test,arithmetic,same_test-19-0,15,5,18,1,1,1
+Residual Binding,same_test,arithmetic,same_test-19-1,5,15,18,1,2,1
+Residual Binding,same_test,arithmetic,same_test-20-0,10,18,90,1,5,1
+Residual Binding,same_test,arithmetic,same_test-20-1,18,10,90,15,1,0
+Residual Binding,same_test,arithmetic,same_test-21-0,36,56,504,60,43,0
+Residual Binding,same_test,arithmetic,same_test-21-1,56,36,504,36,34,0
+Residual Binding,same_test,arithmetic,same_test-22-0,8,16,32,1,1,1
+Residual Binding,same_test,arithmetic,same_test-22-1,16,8,32,3,1,0
+Residual Binding,same_test,arithmetic,same_test-23-0,39,33,429,39,241,0
+Residual Binding,same_test,arithmetic,same_test-23-1,33,39,429,15,52,0
+Residual Binding,same_test,arithmetic,same_test-24-0,70,77,770,2,3,1
+Residual Binding,same_test,arithmetic,same_test-24-1,77,70,770,3,4,1
+Residual Binding,same_test,arithmetic,same_test-25-0,45,25,225,2,4,1
+Residual Binding,same_test,arithmetic,same_test-25-1,25,45,225,4,6,1
+Residual Binding,same_test,arithmetic,same_test-26-0,26,10,130,3,1,0
+Residual Binding,same_test,arithmetic,same_test-26-1,10,26,130,1,8,1
+Residual Binding,same_test,arithmetic,same_test-27-0,78,54,702,38,1,0
+Residual Binding,same_test,arithmetic,same_test-27-1,54,78,702,3,186,1
+Residual Binding,same_test,arithmetic,same_test-28-0,30,60,360,5,22,1
+Residual Binding,same_test,arithmetic,same_test-28-1,60,30,360,12,6,0
+Residual Binding,same_test,arithmetic,same_test-29-0,81,18,162,6,36,1
+Residual Binding,same_test,arithmetic,same_test-29-1,18,81,162,27,14,0
+Residual Binding,same_test,arithmetic,same_test-30-0,20,70,280,17,3,0
+Residual Binding,same_test,arithmetic,same_test-30-1,70,20,280,24,14,0
+Residual Binding,same_test,arithmetic,same_test-31-0,40,104,520,19,20,0
+Residual Binding,same_test,arithmetic,same_test-31-1,104,40,520,4,57,1
+Residual Binding,same_test,arithmetic,same_test-32-0,90,63,630,31,4,0
+Residual Binding,same_test,arithmetic,same_test-32-1,63,90,630,4,44,1
+Residual Binding,same_test,arithmetic,same_test-33-0,25,15,75,1,2,1
+Residual Binding,same_test,arithmetic,same_test-33-1,15,25,75,3,2,0
+Residual Binding,same_test,arithmetic,same_test-34-0,112,24,336,6,16,1
+Residual Binding,same_test,arithmetic,same_test-34-1,24,112,336,16,57,0
+Residual Binding,same_test,arithmetic,same_test-35-0,91,49,637,5,32,1
+Residual Binding,same_test,arithmetic,same_test-35-1,49,91,637,59,737,0
+Residual Binding,same_test,arithmetic,same_test-36-0,48,112,672,23,50,0
+Residual Binding,same_test,arithmetic,same_test-36-1,112,48,672,266,100,0
+Residual Binding,same_test,arithmetic,same_test-37-0,56,35,280,12,57,0
+Residual Binding,same_test,arithmetic,same_test-37-1,35,56,280,59,55,0
+Residual Binding,same_test,arithmetic,same_test-38-0,24,18,144,3,18,1
+Residual Binding,same_test,arithmetic,same_test-38-1,18,24,144,24,12,0
+Residual Binding,same_test,arithmetic,same_test-39-0,33,24,264,12,5,0
+Residual Binding,same_test,arithmetic,same_test-39-1,24,33,264,7,16,1
+J++,same_test,geography,same_test-40-0,Belgium,Netherlands,Europe,163,446,0
+J++,same_test,geography,same_test-40-1,Netherlands,Belgium,Europe,55,251,0
+J++,same_test,geography,same_test-41-0,Belgium,Netherlands,Europe,33,582,0
+J++,same_test,geography,same_test-41-1,Netherlands,Belgium,Europe,21,27,0
+J++,same_test,geography,same_test-42-0,Pakistan,Philippines,Asia,695,187,0
+J++,same_test,geography,same_test-42-1,Philippines,Pakistan,Asia,90,3341,0
+J++,same_test,geography,same_test-43-0,Pakistan,Philippines,Asia,20,1683,0
+J++,same_test,geography,same_test-43-1,Philippines,Pakistan,Asia,9,837,1
+J++,same_test,geography,same_test-44-0,Ghana,Ethiopia,Africa,72,486,0
+J++,same_test,geography,same_test-44-1,Ethiopia,Ghana,Africa,48,175,0
+J++,same_test,geography,same_test-45-0,Ghana,Ethiopia,Africa,33,2238,0
+J++,same_test,geography,same_test-45-1,Ethiopia,Ghana,Africa,39,135,0
+J++,same_test,geography,same_test-46-0,Colombia,Venezuela,South America,491,250,0
+J++,same_test,geography,same_test-46-1,Venezuela,Colombia,South America,318,1320,0
+J++,same_test,geography,same_test-47-0,Colombia,Venezuela,South America,36,253,0
+J++,same_test,geography,same_test-47-1,Venezuela,Colombia,South America,209,181,0
+Residual Binding,same_test,geography,same_test-40-0,Belgium,Netherlands,Europe,3,6,1
+Residual Binding,same_test,geography,same_test-40-1,Netherlands,Belgium,Europe,1,11,1
+Residual Binding,same_test,geography,same_test-41-0,Belgium,Netherlands,Europe,2,5,1
+Residual Binding,same_test,geography,same_test-41-1,Netherlands,Belgium,Europe,2,9,1
+Residual Binding,same_test,geography,same_test-42-0,Pakistan,Philippines,Asia,2,5,1
+Residual Binding,same_test,geography,same_test-42-1,Philippines,Pakistan,Asia,1,1725,1
+Residual Binding,same_test,geography,same_test-43-0,Pakistan,Philippines,Asia,1,306,1
+Residual Binding,same_test,geography,same_test-43-1,Philippines,Pakistan,Asia,1,637,1
+Residual Binding,same_test,geography,same_test-44-0,Ghana,Ethiopia,Africa,1,78,1
+Residual Binding,same_test,geography,same_test-44-1,Ethiopia,Ghana,Africa,1,5,1
+Residual Binding,same_test,geography,same_test-45-0,Ghana,Ethiopia,Africa,1,137,1
+Residual Binding,same_test,geography,same_test-45-1,Ethiopia,Ghana,Africa,1,2,1
+Residual Binding,same_test,geography,same_test-46-0,Colombia,Venezuela,South America,1,25,1
+Residual Binding,same_test,geography,same_test-46-1,Venezuela,Colombia,South America,9,46,1
+Residual Binding,same_test,geography,same_test-47-0,Colombia,Venezuela,South America,1,67,1
+Residual Binding,same_test,geography,same_test-47-1,Venezuela,Colombia,South America,1,8,1

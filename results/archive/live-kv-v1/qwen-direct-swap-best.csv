@@ -1,7 +1,0 @@
-model,lens,first_position,method,scale,top1_hits,top1_trials,top1_pct,top5_hits,top5_trials,top5_pct,gained_vs_seven,lost_vs_seven,changed_from_batched_top1
-qwen,jpp,1,selected,2.0,28,67,41.791,39,58,67.241,1,16,0
-qwen,jpp,1,union,2.0,44,67,65.672,46,58,79.31,1,0,
-qwen,jpp,1,vanilla,2.0,43,67,64.179,45,58,77.586,0,0,1
-qwen,logit,1,selected,4.0,6,67,8.955,23,58,39.655,1,11,0
-qwen,logit,1,union,4.0,20,67,29.851,38,58,65.517,5,1,
-qwen,logit,1,vanilla,4.0,16,67,23.881,37,58,63.793,0,0,0

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-labelledby="title desc">
+<title id="title">All-layer J++ versus Prefix Lens at matched vocabulary budgets</title>
+<desc id="desc">Residual Binding improves Recall at ten by 11.07 percentage points on OLMo and 6.66 points on Qwen. Both methods use 31 and 63 projections respectively.</desc>
+<rect width="920" height="360" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#19273d">
+<text x="24" y="33.00" text-anchor="start" fill="#14223a" font-size="21" font-weight="700">Macro Recall@10 (%)</text>
+<rect x="431" y="17.00" width="20" height="16.00" fill="#6389a2"/>
+<text x="459" y="32.00" text-anchor="start" fill="#14223a" font-size="18" font-weight="500">J++ (all layers)</text>
+<rect x="594" y="17.00" width="20" height="16.00" fill="#7118d2"/>
+<text x="622" y="32.00" text-anchor="start" fill="#14223a" font-size="18" font-weight="500">Prefix Lens (Residual Binding)</text>
+<rect x="65" y="294.00" width="827" height="1.20" fill="#778397"/>
+<text x="52" y="300.00" text-anchor="end" fill="#475268" font-size="15" font-weight="400">0</text>
+<rect x="65" y="247.80" width="827" height="1.20" fill="#dde2ec"/>
+<text x="52" y="253.80" text-anchor="end" fill="#475268" font-size="15" font-weight="400">20</text>
+<rect x="65" y="201.60" width="827" height="1.20" fill="#dde2ec"/>
+<text x="52" y="207.60" text-anchor="end" fill="#475268" font-size="15" font-weight="400">40</text>
+<rect x="65" y="155.40" width="827" height="1.20" fill="#dde2ec"/>
+<text x="52" y="161.40" text-anchor="end" fill="#475268" font-size="15" font-weight="400">60</text>
+<rect x="65" y="109.20" width="827" height="1.20" fill="#dde2ec"/>
+<text x="52" y="115.20" text-anchor="end" fill="#475268" font-size="15" font-weight="400">80</text>
+<rect x="65" y="63.00" width="827" height="1.20" fill="#dde2ec"/>
+<text x="52" y="69.00" text-anchor="end" fill="#475268" font-size="15" font-weight="400">100</text>
+<rect x="153.5" y="178.48" width="106" height="115.52" fill="#6389a2"/>
+<text x="206.5" y="169.48" text-anchor="middle" fill="#253653" font-size="20" font-weight="700">50.01</text>
+<rect x="276.5" y="152.90" width="106" height="141.10" fill="#7118d2"/>
+<text x="329.5" y="143.90" text-anchor="middle" fill="#5713ac" font-size="20" font-weight="700">61.08</text>
+<text x="268" y="320.00" text-anchor="middle" fill="#14223a" font-size="20" font-weight="700">OLMo 3 7B Instruct</text>
+<text x="268" y="342.00" text-anchor="middle" fill="#475268" font-size="16" font-weight="400">31 projections per method</text>
+<rect x="567.5" y="127.72" width="106" height="166.28" fill="#6389a2"/>
+<text x="620.5" y="118.72" text-anchor="middle" fill="#253653" font-size="20" font-weight="700">71.98</text>
+<rect x="690.5" y="112.33" width="106" height="181.67" fill="#7118d2"/>
+<text x="743.5" y="103.33" text-anchor="middle" fill="#5713ac" font-size="20" font-weight="700">78.65</text>
+<text x="682" y="320.00" text-anchor="middle" fill="#14223a" font-size="20" font-weight="700">Qwen3.6-27B</text>
+<text x="682" y="342.00" text-anchor="middle" fill="#475268" font-size="16" font-weight="400">63 projections per method</text>
+</g>
+</svg>

@@ -1,8 +1,0 @@
-layer,figure1,live,live_heart_rank,cpu_heart_rank,offload_heart_rank,three_gpu_heart_rank
-8, and, Wichita,107,112,112,117
-16, Texas, Texas,701,725,721,725
-24, heart, heart,1,1,1,1
-32, heart, cardiac,2,2,2,2
-40, cardiac, cardiac,2,2,2,2
-48, cardiac, cardiac,3,3,3,3
-56, cardiac, cardiac,2,2,2,2

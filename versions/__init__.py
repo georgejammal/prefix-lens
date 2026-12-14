@@ -1,1 +1,1 @@
-"""Independent research implementations. Importing this package starts no jobs."""
+"""Prefix Lens research code."""
