@@ -37,7 +37,7 @@ def edge_scores(e, index, token):
     if e.kind == "qwen":
         gain = 1 + gain
     u = e.m._lm_head.weight[token].float() * gain
-    mod = e.binding
+    mod = e.interaction
     d = u / 2 + ((u @ mod.out.weight) * mod.left(e.h[index])) @ mod.right.weight
     w = transfer(d @ e.maps[j], W.device)
     if scale is not None:

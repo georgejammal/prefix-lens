@@ -47,13 +47,18 @@ def audit():
         for part in ["test", "official", "extra"]:
             runs = {}
             if m != "gemma" and part == "test":
-                path = HERE.parents[1] / "prefix-lens/results" / m / "target_ranks.csv"
+                path = (
+                    HERE.parents[1]
+                    / "prefix-lens/results/format-audit-v1/reference"
+                    / m
+                    / "target_ranks.csv"
+                )
                 if path.exists():
                     with path.open() as fp:
                         runs["archive"] = {
                             (r["task"], r["item"], r["target"]): {
                                 "J++": int(r["jpp_rank"]),
-                                "Prefix": int(r["residual_binding_rank"]),
+                                "Prefix": int(r["prefix_lens_rank"]),
                             }
                             for r in csv.DictReader(fp)
                         }

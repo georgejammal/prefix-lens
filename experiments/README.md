@@ -1,6 +1,6 @@
 # Reproduce the Slurm studies
 
-The [main reader](../versions/residual_binding/reader.py) has a fixed inference head bank. The experiments in this directory test what can be read from its outputs and how attention changes with the task. Some downstream diagnostics fit additional classifiers on labeled development examples. Each study specifies what information those classifiers receive.
+The [main reader](../lens/reader.py) has a fixed inference head bank. The experiments in this directory test what can be read from its outputs and how attention changes with the task. Some downstream diagnostics fit additional classifiers on labeled development examples. Each study specifies what information those classifiers receive.
 
 | Study | Implementation and protocol | Tables and figures |
 | --- | --- | --- |
@@ -32,6 +32,18 @@ git archive a96df873e793d34155b909cd172a73faedd2a19d records | tar -xf - -C runs
 python experiments/replay.py all --offline --out runs/offline
 ```
 
+## Rebuild the main benchmark
+
+Run `python experiments/benchmark.py runs/all/outputs --out runs/benchmark` after the complete CPU replay. It validates the three fitted parameter hashes and exports the visible prefixes, accepted forms, per-target ranks, task scores, paired intervals and controls. Compare `runs/benchmark/results/recall.csv` with [the published scores](../results/recall.csv). The [figure script](figure.py) reads that published CSV to draw the three-model chart.
+
+Only the native BF16 measurements with one trailing ASCII space removed feed the headline table. Auxiliary studies that use untrimmed inputs keep their original eligibility checks. The reference files under [the prompt audit](../results/format-audit-v1/reference) are used only to verify those measurements. The supervised role probes and causal controls test distinct questions about the same frozen reader.
+
+To compare the standalone reader with the paired collector locally, install the GPU environment dependencies and run the following from the repository root. These small CPU fixtures require no model downloads.
+
+```sh
+PYTHONPATH="$PWD:$PWD/third_party/jpp_lens/src" python experiments/implicit/test_reader.py
+```
+
 ## Collect fresh measurements on Slurm
 
 These commands describe a new experiment. The replay above does not submit jobs. Stage the experiment code on a shared filesystem once, from the checkout on your cluster.
@@ -40,11 +52,21 @@ These commands describe a new experiment. The replay above does not submit jobs.
 python experiments/replay.py prepare --out runs/gpu
 ```
 
-The staged code is under `runs/gpu/work`. It links to the repository’s fitted OLMo and Qwen readers and the [vendored J++ helpers](../third_party/jpp_lens/README.md). The [batch driver](slurm.sbatch) expects to be submitted from the checkout root. Set `STUDY_PYTHON` to an absolute Python executable in your GPU environment and set `HF_HOME` to your populated model cache. Use the account, time limit, memory and GPU options appropriate to your site. Only the driver invokes srun.
+The staged code is under `runs/gpu/work`. It links to the repository’s fitted OLMo, Qwen and Gemma readers and the [vendored J++ helpers](../third_party/jpp_lens/README.md). The [batch driver](slurm.sbatch) expects to be submitted from the checkout root. Set `STUDY_PYTHON` to an absolute Python executable in your GPU environment and set `HF_HOME` to your populated model cache. Use the account, time limit, memory and GPU options appropriate to your site. Only the driver invokes srun.
 
 The original native runs used the root [requirements](../requirements.txt) plus pandas. The V100 jobs used PyTorch 2.7.1+cu118 and the [Volta fallback](implicit/volta.py) for unsupported BF16 operations. It accumulates those operations in FP32 and rounds the outputs back to BF16. The attention collector uses this specific runtime. Keep the two environments separate. The loader pins the model and map revisions. Do not mix fresh measurements with the replay directories or reuse one output directory across incompatible checkpoints. Completed batches are reused.
 
-For Gemma, provide an absolute path in `IP_GEMMA_READY` to a local JSON object containing `model`, `lens` and `revision`. The first two fields are paths to the [Gemma 4 31B snapshot](https://huggingface.co/google/gemma-4-31B/tree/5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89) and the [frozen J++ maps](https://huggingface.co/koayon/jpp-lenses/blob/237dab6ea0e611d964bf407f13ba1655f1a6ae43/gemma-4-31b/lens.pt). Use revision `5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89` and keep the map commit in the lens path. Model checkpoints and the two hardware-specific Gemma reader fits are external to the CPU replay. See the [calibration steps](implicit/README.md) before collecting fresh Gemma outputs.
+For Gemma, provide an absolute path in `IP_GEMMA_READY` to a local JSON object containing `model`, `lens` and `revision`. The first two fields are paths to the [Gemma 4 31B snapshot](https://huggingface.co/google/gemma-4-31B/tree/5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89) and the [frozen J++ maps](https://huggingface.co/koayon/jpp-lenses/blob/237dab6ea0e611d964bf407f13ba1655f1a6ae43/gemma-4-31b/lens.pt). Use revision `5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89` and keep the map commit in the lens path. The [published Gemma weights](../weights/gemma.safetensors) match the native BF16 benchmark. CPU replay needs no model downloads. The auxiliary V100 experiments require their own [calibration steps](implicit/README.md).
+
+For example, point `IP_GEMMA_READY` at a JSON file like this after replacing the two local paths.
+
+```json
+{
+  "model": "/path/to/snapshots/5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+  "lens": "/path/to/snapshots/237dab6ea0e611d964bf407f13ba1655f1a6ae43/gemma-4-31b/lens.pt",
+  "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89"
+}
+```
 
 | Driver arguments | Purpose |
 | --- | --- |

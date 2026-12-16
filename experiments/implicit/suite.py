@@ -63,7 +63,10 @@ def cohort(e, part):
         if part == "test":
             return read(e.dest / "split.json")[part]
         return gemma_controls(e, part)
-    return read(HERE / "frozen" / "benchmark" / e.kind / (part + ".json"))
+    # The auxiliary analyses used the untrimmed prompt set. The main CLI
+    # reads test.json, the five-task evaluation on normalized prompts.
+    file = "format_reference" if part == "test" else part
+    return read(HERE / "frozen" / "benchmark" / e.kind / (file + ".json"))
 
 
 def evaluate(e, part):

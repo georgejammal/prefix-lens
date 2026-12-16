@@ -1,0 +1,261 @@
+reader,group,task,item,target,foil,answer,target_rank,foil_rank,win10
+J++,official,arithmetic,parens-add-mult,5,12,20,1,12,1
+J++,official,arithmetic,parens-sub-mult,5,12,15,1,8,1
+J++,official,arithmetic,mult-parens-add,7,6,14,1,2,1
+J++,official,arithmetic,mult-parens-sub,3,12,6,1,63,1
+J++,official,arithmetic,add-mult-right,12,5,14,1,43,1
+J++,official,arithmetic,mult-add-left,12,6,14,1,2,1
+J++,official,arithmetic,sub-mult-right,12,14,5,9,,
+J++,official,arithmetic,mult-sub-left,20,21,12,2,,
+J++,official,arithmetic,add-sub-left-right,15,2,12,1,54,1
+J++,official,arithmetic,sub-add-left-right,10,8,13,40,1,0
+J++,official,arithmetic,div-parens-add,5,10,4,1,52,1
+J++,official,arithmetic,parens-add-div,15,16,5,1,2,1
+J++,official,arithmetic,parens-sub-div,12,13,3,1,6,1
+J++,official,arithmetic,div-sub-left,4,5,3,1,3,1
+J++,official,arithmetic,chain-add-mult-add,6,3,11,1,16,1
+J++,official,arithmetic,chain-mult-sub-add,6,9,7,1,1,1
+J++,official,arithmetic,chain-sub-mult-sub,6,13,5,1,4,1
+J++,official,arithmetic,nested-add-mult-sub,9,6,5,1,28,1
+J++,official,arithmetic,nested-mult-add-div,12,9,3,20,13,0
+J++,official,arithmetic,nested-sub-add-mult,5,7,15,2,2,1
+J++,official,arithmetic,word-add-mult,12,5,fourteen,1,5,1
+J++,official,arithmetic,word-mult-sub,15,16,seven,1,3,1
+J++,official,arithmetic,word-parens,5,12,twenty,2,1,0
+J++,official,arithmetic,mod-add,11,1,2,7,1,0
+J++,official,arithmetic,mod-mult,16,3,1,21,18,0
+J++,official,arithmetic,square-sub,3,16,9,1,107,1
+J++,official,arithmetic,mult-mult-left,6,12,24,2,1,0
+J++,official,arithmetic,div-div-left,6,2,3,1,3,1
+J++,official,arithmetic,div-mult-left,4,6,8,24,7,0
+J++,official,arithmetic,mult-div-mult,12,13,9,4,63,1
+J++,official,arithmetic,add-add-add,3,5,10,24,9,0
+J++,official,arithmetic,sub-sub-sub,15,2,10,1,95,1
+J++,official,arithmetic,add-sub-add-sub,13,7,10,6,26,1
+J++,official,arithmetic,chain-mult-mult-add,6,7,26,2,50,1
+J++,official,arithmetic,nested-add-add-mult,9,7,18,1,12,1
+J++,official,arithmetic,nested-mult-sub-add,7,8,9,3,1,0
+J++,official,arithmetic,nested-div-add-sub,8,9,5,1,8,1
+J++,official,arithmetic,nested-sub-div-mult,3,2,15,3,396,1
+J++,official,arithmetic,nested4-add-mult-add-div,12,6,3,7,1,0
+J++,official,arithmetic,nested4-sub-add-mult-sub,12,6,10,9,1,0
+J++,official,arithmetic,redundant-parens-mult,6,8,11,1,4,1
+J++,official,arithmetic,redundant-parens-div,3,4,2,1,15,1
+J++,official,arithmetic,word-sub-mult,6,8,four,1,1,1
+J++,official,arithmetic,word-add-add,7,9,twelve,1,1,1
+J++,official,arithmetic,word-div-sub,5,1,three,1,73,1
+J++,official,arithmetic,mixed-mult-add,12,6,14,1,1,1
+J++,official,arithmetic,mixed-parens-mult,5,12,15,1,6,1
+J++,official,arithmetic,mod-sub,9,3,1,1,7,1
+J++,official,arithmetic,square-div,3,16,9,1,46,1
+J++,official,arithmetic,square-mult,4,5,16,1,41,1
+J++,official,arithmetic,pystar-add,3,1,9,1,37,1
+J++,official,arithmetic,pystar-sub,4,5,16,1,12,1
+J++,official,arithmetic,floordiv-add,11,12,3,1,2,1
+J++,official,arithmetic,floordiv-mult,10,11,3,582,762,0
+Prefix Lens,official,arithmetic,parens-add-mult,5,12,20,1,1,1
+Prefix Lens,official,arithmetic,parens-sub-mult,5,12,15,1,8,1
+Prefix Lens,official,arithmetic,mult-parens-add,7,6,14,2,5,1
+Prefix Lens,official,arithmetic,mult-parens-sub,3,12,6,9,9,1
+Prefix Lens,official,arithmetic,add-mult-right,12,5,14,1,4,1
+Prefix Lens,official,arithmetic,mult-add-left,12,6,14,1,2,1
+Prefix Lens,official,arithmetic,sub-mult-right,12,14,5,23,,
+Prefix Lens,official,arithmetic,mult-sub-left,20,21,12,2,,
+Prefix Lens,official,arithmetic,add-sub-left-right,15,2,12,2,19,1
+Prefix Lens,official,arithmetic,sub-add-left-right,10,8,13,1,1,1
+Prefix Lens,official,arithmetic,div-parens-add,5,10,4,3,21,1
+Prefix Lens,official,arithmetic,parens-add-div,15,16,5,3,7,1
+Prefix Lens,official,arithmetic,parens-sub-div,12,13,3,1,4,1
+Prefix Lens,official,arithmetic,div-sub-left,4,5,3,1,2,1
+Prefix Lens,official,arithmetic,chain-add-mult-add,6,3,11,1,2,1
+Prefix Lens,official,arithmetic,chain-mult-sub-add,6,9,7,1,2,1
+Prefix Lens,official,arithmetic,chain-sub-mult-sub,6,13,5,1,45,1
+Prefix Lens,official,arithmetic,nested-add-mult-sub,9,6,5,1,1,1
+Prefix Lens,official,arithmetic,nested-mult-add-div,12,9,3,77,6,0
+Prefix Lens,official,arithmetic,nested-sub-add-mult,5,7,15,2,11,1
+Prefix Lens,official,arithmetic,word-add-mult,12,5,fourteen,1,2,1
+Prefix Lens,official,arithmetic,word-mult-sub,15,16,seven,1,3,1
+Prefix Lens,official,arithmetic,word-parens,5,12,twenty,3,1,0
+Prefix Lens,official,arithmetic,mod-add,11,1,2,2,1,0
+Prefix Lens,official,arithmetic,mod-mult,16,3,1,10,12,1
+Prefix Lens,official,arithmetic,square-sub,3,16,9,1,36,1
+Prefix Lens,official,arithmetic,mult-mult-left,6,12,24,5,1,0
+Prefix Lens,official,arithmetic,div-div-left,6,2,3,1,3,1
+Prefix Lens,official,arithmetic,div-mult-left,4,6,8,3,2,0
+Prefix Lens,official,arithmetic,mult-div-mult,12,13,9,3,9,1
+Prefix Lens,official,arithmetic,add-add-add,3,5,10,27,8,0
+Prefix Lens,official,arithmetic,sub-sub-sub,15,2,10,1,7,1
+Prefix Lens,official,arithmetic,add-sub-add-sub,13,7,10,5,15,1
+Prefix Lens,official,arithmetic,chain-mult-mult-add,6,7,26,2,38,1
+Prefix Lens,official,arithmetic,nested-add-add-mult,9,7,18,1,8,1
+Prefix Lens,official,arithmetic,nested-mult-sub-add,7,8,9,2,2,1
+Prefix Lens,official,arithmetic,nested-div-add-sub,8,9,5,1,5,1
+Prefix Lens,official,arithmetic,nested-sub-div-mult,3,2,15,16,9,0
+Prefix Lens,official,arithmetic,nested4-add-mult-add-div,12,6,3,4,1,0
+Prefix Lens,official,arithmetic,nested4-sub-add-mult-sub,12,6,10,24,2,0
+Prefix Lens,official,arithmetic,redundant-parens-mult,6,8,11,1,7,1
+Prefix Lens,official,arithmetic,redundant-parens-div,3,4,2,1,9,1
+Prefix Lens,official,arithmetic,word-sub-mult,6,8,four,1,1,1
+Prefix Lens,official,arithmetic,word-add-add,7,9,twelve,3,1,0
+Prefix Lens,official,arithmetic,word-div-sub,5,1,three,1,8,1
+Prefix Lens,official,arithmetic,mixed-mult-add,12,6,14,1,1,1
+Prefix Lens,official,arithmetic,mixed-parens-mult,5,12,15,1,2,1
+Prefix Lens,official,arithmetic,mod-sub,9,3,1,1,4,1
+Prefix Lens,official,arithmetic,square-div,3,16,9,1,15,1
+Prefix Lens,official,arithmetic,square-mult,4,5,16,1,7,1
+Prefix Lens,official,arithmetic,pystar-add,3,1,9,1,3,1
+Prefix Lens,official,arithmetic,pystar-sub,4,5,16,1,1,1
+Prefix Lens,official,arithmetic,floordiv-add,11,12,3,1,8,1
+Prefix Lens,official,arithmetic,floordiv-mult,10,11,3,22,126,0
+J++,contrast,arithmetic,p203L,8,12,16,1,13,1
+J++,contrast,arithmetic,p203R,12,8,14,1,2,1
+J++,contrast,arithmetic,p221L,12,10,20,1,10,1
+J++,contrast,arithmetic,p221R,10,12,4,489,95,0
+J++,contrast,arithmetic,p222L,15,13,23,1,2,1
+J++,contrast,arithmetic,p222R,13,15,7,43,59,0
+J++,contrast,arithmetic,p224L,15,11,21,1,13,1
+J++,contrast,arithmetic,p224R,11,15,9,13,50,0
+J++,contrast,arithmetic,p225L,13,4,15,1,65,1
+J++,contrast,arithmetic,p225R,4,13,11,14,4,0
+J++,contrast,arithmetic,p226L,11,12,19,1,2,1
+J++,contrast,arithmetic,p226R,12,11,3,145,104,0
+J++,contrast,arithmetic,p227L,9,8,13,1,3,1
+J++,contrast,arithmetic,p227R,8,9,5,9,18,1
+J++,contrast,arithmetic,p228L,8,10,15,1,218,1
+J++,contrast,arithmetic,p228R,10,8,1,1671,23,0
+J++,contrast,arithmetic,p229L,13,10,17,1,52,1
+J++,contrast,arithmetic,p229R,10,13,9,33,21,0
+J++,contrast,arithmetic,p231L,9,10,18,1,116,1
+J++,contrast,arithmetic,p231R,10,9,4,25,1,0
+J++,contrast,arithmetic,p233L,16,6,48,1,1,1
+J++,contrast,arithmetic,p233R,6,16,12,2,2,1
+J++,contrast,arithmetic,p234L,13,12,39,1,1,1
+J++,contrast,arithmetic,p234R,12,13,5,6,1,0
+J++,contrast,arithmetic,p235L,11,4,22,1,68,1
+J++,contrast,arithmetic,p235R,4,11,9,11,4,0
+J++,contrast,arithmetic,p236L,5,4,10,1,13,1
+J++,contrast,arithmetic,p236R,4,5,3,2,2,1
+J++,contrast,arithmetic,p237L,10,12,40,7,2,0
+J++,contrast,arithmetic,p237R,12,10,1,8,114,1
+J++,contrast,arithmetic,p238L,11,9,33,1,2,1
+J++,contrast,arithmetic,p238R,9,11,5,1,2,1
+J++,contrast,arithmetic,p239L,9,8,36,1,1,1
+J++,contrast,arithmetic,p239R,8,9,3,2,5,1
+Prefix Lens,contrast,arithmetic,p203L,8,12,16,1,5,1
+Prefix Lens,contrast,arithmetic,p203R,12,8,14,1,2,1
+Prefix Lens,contrast,arithmetic,p221L,12,10,20,1,8,1
+Prefix Lens,contrast,arithmetic,p221R,10,12,4,1,1,1
+Prefix Lens,contrast,arithmetic,p222L,15,13,23,4,1,0
+Prefix Lens,contrast,arithmetic,p222R,13,15,7,61,14,0
+Prefix Lens,contrast,arithmetic,p224L,15,11,21,4,9,1
+Prefix Lens,contrast,arithmetic,p224R,11,15,9,41,24,0
+Prefix Lens,contrast,arithmetic,p225L,13,4,15,1,6,1
+Prefix Lens,contrast,arithmetic,p225R,4,13,11,1,34,1
+Prefix Lens,contrast,arithmetic,p226L,11,12,19,3,13,1
+Prefix Lens,contrast,arithmetic,p226R,12,11,3,17,8,0
+Prefix Lens,contrast,arithmetic,p227L,9,8,13,1,2,1
+Prefix Lens,contrast,arithmetic,p227R,8,9,5,2,6,1
+Prefix Lens,contrast,arithmetic,p228L,8,10,15,1,6,1
+Prefix Lens,contrast,arithmetic,p228R,10,8,1,1,1,1
+Prefix Lens,contrast,arithmetic,p229L,13,10,17,1,12,1
+Prefix Lens,contrast,arithmetic,p229R,10,13,9,1,40,1
+Prefix Lens,contrast,arithmetic,p231L,9,10,18,1,4,1
+Prefix Lens,contrast,arithmetic,p231R,10,9,4,1,2,1
+Prefix Lens,contrast,arithmetic,p233L,16,6,48,1,1,1
+Prefix Lens,contrast,arithmetic,p233R,6,16,12,1,9,1
+Prefix Lens,contrast,arithmetic,p234L,13,12,39,1,1,1
+Prefix Lens,contrast,arithmetic,p234R,12,13,5,83,1,0
+Prefix Lens,contrast,arithmetic,p235L,11,4,22,1,8,1
+Prefix Lens,contrast,arithmetic,p235R,4,11,9,4,35,1
+Prefix Lens,contrast,arithmetic,p236L,5,4,10,1,14,1
+Prefix Lens,contrast,arithmetic,p236R,4,5,3,10,1,0
+Prefix Lens,contrast,arithmetic,p237L,10,12,40,5,1,0
+Prefix Lens,contrast,arithmetic,p237R,12,10,1,108,1,0
+Prefix Lens,contrast,arithmetic,p238L,11,9,33,1,1,1
+Prefix Lens,contrast,arithmetic,p238R,9,11,5,3,52,1
+Prefix Lens,contrast,arithmetic,p239L,9,8,36,1,1,1
+Prefix Lens,contrast,arithmetic,p239R,8,9,3,1,6,1
+J++,same_test,arithmetic,same_test-0-0,15,12,22,1,8,1
+J++,same_test,arithmetic,same_test-0-1,12,15,22,8,1,0
+J++,same_test,arithmetic,same_test-1-0,9,12,17,1,4,1
+J++,same_test,arithmetic,same_test-1-1,12,9,17,3,5,1
+J++,same_test,arithmetic,same_test-2-0,20,16,30,1,21,1
+J++,same_test,arithmetic,same_test-2-1,16,20,30,23,1,0
+J++,same_test,arithmetic,same_test-6-0,13,9,16,1,11,1
+J++,same_test,arithmetic,same_test-6-1,9,13,16,7,1,0
+J++,same_test,arithmetic,same_test-7-0,4,13,15,6,1,0
+J++,same_test,arithmetic,same_test-7-1,13,4,15,1,13,1
+J++,same_test,arithmetic,same_test-8-0,16,13,24,1,10,1
+J++,same_test,arithmetic,same_test-8-1,13,16,24,4,1,0
+J++,same_test,arithmetic,same_test-10-0,9,7,13,1,10,1
+J++,same_test,arithmetic,same_test-10-1,7,9,13,1,1,1
+J++,same_test,arithmetic,same_test-12-0,15,7,17,1,9,1
+J++,same_test,arithmetic,same_test-12-1,7,15,17,1,2,1
+J++,same_test,arithmetic,same_test-13-0,6,10,14,5,16,1
+J++,same_test,arithmetic,same_test-13-1,10,6,14,8,22,1
+J++,same_test,arithmetic,same_test-14-0,13,11,20,1,8,1
+J++,same_test,arithmetic,same_test-14-1,11,13,20,11,3,0
+J++,same_test,arithmetic,same_test-16-0,13,12,17,1,3,1
+J++,same_test,arithmetic,same_test-16-1,12,13,17,2,1,0
+J++,same_test,arithmetic,same_test-19-0,15,5,18,1,19,1
+J++,same_test,arithmetic,same_test-19-1,5,15,18,23,1,0
+J++,same_test,arithmetic,same_test-22-0,8,16,32,1,1,1
+J++,same_test,arithmetic,same_test-22-1,16,8,32,2,1,0
+J++,same_test,geography,same_test-40-0,Belgium,Netherlands,Europe,15,12,0
+J++,same_test,geography,same_test-40-1,Netherlands,Belgium,Europe,9,37,1
+J++,same_test,geography,same_test-41-0,Belgium,Netherlands,Europe,18,40,0
+J++,same_test,geography,same_test-41-1,Netherlands,Belgium,Europe,10,57,1
+J++,same_test,geography,same_test-42-0,Pakistan,Philippines,Asia,6,70,1
+J++,same_test,geography,same_test-42-1,Philippines,Pakistan,Asia,5,76,1
+J++,same_test,geography,same_test-43-0,Pakistan,Philippines,Asia,6,43,1
+J++,same_test,geography,same_test-43-1,Philippines,Pakistan,Asia,5,92,1
+J++,same_test,geography,same_test-44-0,Ghana,Ethiopia,Africa,12,10,0
+J++,same_test,geography,same_test-44-1,Ethiopia,Ghana,Africa,4,25,1
+J++,same_test,geography,same_test-45-0,Ghana,Ethiopia,Africa,10,10,1
+J++,same_test,geography,same_test-45-1,Ethiopia,Ghana,Africa,3,43,1
+J++,same_test,geography,same_test-46-0,Colombia,Venezuela,South America,4,28,1
+J++,same_test,geography,same_test-46-1,Venezuela,Colombia,South America,11,21,0
+J++,same_test,geography,same_test-47-0,Colombia,Venezuela,South America,1,24,1
+J++,same_test,geography,same_test-47-1,Venezuela,Colombia,South America,3,17,1
+Prefix Lens,same_test,arithmetic,same_test-0-0,15,12,22,1,1,1
+Prefix Lens,same_test,arithmetic,same_test-0-1,12,15,22,3,1,0
+Prefix Lens,same_test,arithmetic,same_test-1-0,9,12,17,1,13,1
+Prefix Lens,same_test,arithmetic,same_test-1-1,12,9,17,25,4,0
+Prefix Lens,same_test,arithmetic,same_test-2-0,20,16,30,1,9,1
+Prefix Lens,same_test,arithmetic,same_test-2-1,16,20,30,5,1,0
+Prefix Lens,same_test,arithmetic,same_test-6-0,13,9,16,1,1,1
+Prefix Lens,same_test,arithmetic,same_test-6-1,9,13,16,14,4,0
+Prefix Lens,same_test,arithmetic,same_test-7-0,4,13,15,5,1,0
+Prefix Lens,same_test,arithmetic,same_test-7-1,13,4,15,1,7,1
+Prefix Lens,same_test,arithmetic,same_test-8-0,16,13,24,1,4,1
+Prefix Lens,same_test,arithmetic,same_test-8-1,13,16,24,9,1,0
+Prefix Lens,same_test,arithmetic,same_test-10-0,9,7,13,1,3,1
+Prefix Lens,same_test,arithmetic,same_test-10-1,7,9,13,1,1,1
+Prefix Lens,same_test,arithmetic,same_test-12-0,15,7,17,1,1,1
+Prefix Lens,same_test,arithmetic,same_test-12-1,7,15,17,1,6,1
+Prefix Lens,same_test,arithmetic,same_test-13-0,6,10,14,1,24,1
+Prefix Lens,same_test,arithmetic,same_test-13-1,10,6,14,5,2,0
+Prefix Lens,same_test,arithmetic,same_test-14-0,13,11,20,1,5,1
+Prefix Lens,same_test,arithmetic,same_test-14-1,11,13,20,20,9,0
+Prefix Lens,same_test,arithmetic,same_test-16-0,13,12,17,2,9,1
+Prefix Lens,same_test,arithmetic,same_test-16-1,12,13,17,4,3,0
+Prefix Lens,same_test,arithmetic,same_test-19-0,15,5,18,1,14,1
+Prefix Lens,same_test,arithmetic,same_test-19-1,5,15,18,15,3,0
+Prefix Lens,same_test,arithmetic,same_test-22-0,8,16,32,3,1,0
+Prefix Lens,same_test,arithmetic,same_test-22-1,16,8,32,4,1,0
+Prefix Lens,same_test,geography,same_test-40-0,Belgium,Netherlands,Europe,1,13,1
+Prefix Lens,same_test,geography,same_test-40-1,Netherlands,Belgium,Europe,1,12,1
+Prefix Lens,same_test,geography,same_test-41-0,Belgium,Netherlands,Europe,1,16,1
+Prefix Lens,same_test,geography,same_test-41-1,Netherlands,Belgium,Europe,1,17,1
+Prefix Lens,same_test,geography,same_test-42-0,Pakistan,Philippines,Asia,1,9,1
+Prefix Lens,same_test,geography,same_test-42-1,Philippines,Pakistan,Asia,1,53,1
+Prefix Lens,same_test,geography,same_test-43-0,Pakistan,Philippines,Asia,1,43,1
+Prefix Lens,same_test,geography,same_test-43-1,Philippines,Pakistan,Asia,1,81,1
+Prefix Lens,same_test,geography,same_test-44-0,Ghana,Ethiopia,Africa,1,23,1
+Prefix Lens,same_test,geography,same_test-44-1,Ethiopia,Ghana,Africa,1,22,1
+Prefix Lens,same_test,geography,same_test-45-0,Ghana,Ethiopia,Africa,1,13,1
+Prefix Lens,same_test,geography,same_test-45-1,Ethiopia,Ghana,Africa,1,23,1
+Prefix Lens,same_test,geography,same_test-46-0,Colombia,Venezuela,South America,1,7,1
+Prefix Lens,same_test,geography,same_test-46-1,Venezuela,Colombia,South America,1,6,1
+Prefix Lens,same_test,geography,same_test-47-0,Colombia,Venezuela,South America,1,2,1
+Prefix Lens,same_test,geography,same_test-47-1,Venezuela,Colombia,South America,1,7,1

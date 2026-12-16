@@ -1,0 +1,1 @@
+{"model": "gemma", "projections": 59, "rank": 96, "width": 5376, "sha256": "14dc26e8cfa487fb35eeaa5782126bb51ea0f3047f1feae24c01983a33aee7c0", "development": 59, "arithmetic": 40, "head_selection": 60}

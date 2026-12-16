@@ -1,4 +1,4 @@
-"""Residual Binding. Reuse one fixed head order per model for every prompt."""
+"""Prefix Lens. Reuse one fixed head order per model for every prompt."""
 
 from collections import defaultdict
 from contextlib import ExitStack, contextmanager
@@ -26,7 +26,7 @@ def transfer(x, device):
     return x.to(dest)
 
 
-class ResidualBinding(nn.Module):
+class PrefixInteraction(nn.Module):
     """One shared rank-96 interaction. The last dimension is the residual width."""
 
     def __init__(self, width):
@@ -67,14 +67,14 @@ def capture(model, layers):
     # Attention configs can be shared. Give only the selected modules a
     # private observer and restore every config and hook even on exceptions.
     with ExitStack() as stack:
-        name = f"residual_binding_{id(observe)}"
+        name = f"prefix_lens_{id(observe)}"
         ALL_ATTENTION_FUNCTIONS[name] = observe
         stack.callback(ALL_ATTENTION_FUNCTIONS.__delitem__, name)
         for j in layers:
             block = model.layers[j]
             attn = block.self_attn
             if attn.config._attn_implementation != "sdpa":
-                raise ValueError("Residual Binding requires SDPA")
+                raise ValueError("Prefix Lens requires SDPA")
             stack.callback(setattr, attn, "config", attn.config)
             attn.config = copy(attn.config)
             attn.config._attn_implementation = name
@@ -90,45 +90,46 @@ def capture(model, layers):
         yield states, qkv, gates, raw
 
 
-def prefix_writes(block, qkv, raw, gate, length):
-    """One earlier-position contribution per query head, in residual coordinates."""
+def decompose(block, qkv, raw, gate, length):
+    """Return earlier writes and individual per-position contributions to each head.
+    Sum all tokens, including self, to verify agreement with the native attention output.
+    """
     q, k, v = qkv
-    attn = block.self_attn
-    heads, _, dim = q.shape
-    window = getattr(attn, "sliding_window", None)
-    if k.size(1) != length or v.size(1) != length or (window and length > window):
+    a = block.self_attn
+    window = getattr(a, "sliding_window", None)
+    if k.shape[1] != length or v.shape[1] != length or (window and length > window):
         raise ValueError("Pass an unpadded prefix that fits the attention window")
-
-    # The Qwen GQA cache stores one key/value head per query group.
-    groups = attn.num_key_value_groups
-    k, v = k.repeat_interleave(groups, 0), v.repeat_interleave(groups, 0)
-    if k.shape != (heads, length, dim) or k.shape != v.shape:
+    H, _, D = q.shape
+    k, v = [x.repeat_interleave(a.num_key_value_groups, 0) for x in [k, v]]
+    if k.shape != v.shape or k.shape != (H, length, D):
         raise ValueError("Unexpected grouped attention layout")
-    scores = (q.float() @ k.float().transpose(-2, -1)) * attn.scaling
-    probs = scores.softmax(dim=-1)
-    # The current key stays in the denominator. Only the value sum excludes it.
-    past = (probs[:, :, :-1] @ v[:, :-1].float()).squeeze(1)
-    full = (probs @ v.float()).squeeze(1)
-    values = torch.stack((full, past))
+    # Normalize over the full context, including the current key.
+    att = (q.float() @ k.float().transpose(-2, -1) * a.scaling).softmax(-1)
+    val = v.float()
     if gate is not None:
-        values = values * gate
-
-    # Splitting the columns of W_o preserves each head's separate write. These
-    # are residual projections. There is no vocabulary lookup in this step.
-    weight = attn.o_proj.weight.view(-1, heads, dim)
-    full_writes, earlier = (
-        torch.einsum("xhd,ohd->xho", values.to(v.dtype), weight).float().unbind()
-    )
-    agreement = torch.nn.functional.cosine_similarity(
-        full_writes.sum(0), raw.float(), dim=0
-    )
+        val = val * gate[:, None].float()
+    # Slice the head axis of W_o. Only the second sum omits the current value.
+    W = a.o_proj.weight.view(-1, H, D)
+    full, past = torch.einsum(
+        "bhd,nhd->bhn",
+        torch.cat((att @ val, att[:, :, :-1] @ val[:, :-1]), 1)
+        .transpose(0, 1)
+        .to(W.dtype),
+        W,
+    ).float()
+    cosine = torch.nn.functional.cosine_similarity(full.sum(0), raw.float(), dim=0)
+    factor = None
     if gate is None:
-        # OLMo normalizes the sum of the heads. Every isolated head therefore
-        # inherits the same divisor from the observed full attention output.
+        # OLMo and Gemma normalize the sum, so reuse its observed RMS divisor.
         norm = block.post_attention_layernorm
-        divisor = (raw.float().square().mean() + norm.variance_epsilon).rsqrt()
-        earlier = earlier * (norm.weight.float() * divisor)
-    return earlier, agreement
+        eps = getattr(norm, "variance_epsilon", getattr(norm, "eps", None))
+        if eps is None:
+            raise ValueError("Missing attention norm epsilon")
+        factor = norm.weight.float() * (raw.float().square().mean() + eps).rsqrt()
+        if hasattr(block, "layer_scalar"):
+            factor = factor * block.layer_scalar.float()
+        past = past * factor
+    return past, cosine, (att.squeeze(1), val, W, factor)
 
 
 class FeatureBank:
@@ -176,7 +177,7 @@ class FeatureBank:
         c = torch.empty_like(h)
         checks = []
         for j, group in self.groups.items():
-            writes, cosine = prefix_writes(
+            writes, cosine, _ = decompose(
                 self.model.layers[j], qkv[j], raw[j], gates.get(j), length
             )
             checks.append(transfer(cosine, device))
@@ -197,9 +198,9 @@ class FeatureBank:
 class PrefixLens:
     """One list per selected head, matching all eligible J++ block outputs."""
 
-    def __init__(self, features, binding):
+    def __init__(self, features, interaction):
         self.features = features
-        self.binding = binding.eval().requires_grad_(False)
+        self.interaction = interaction.eval().requires_grad_(False)
         self.projections = len(features.model.layers) - 1
         if len(features.order) != self.projections:
             raise ValueError("Head count must match the number of intermediate blocks")
@@ -208,7 +209,7 @@ class PrefixLens:
     def read(self, ids, excluded, cache=None):
         """Return masked logits [projections, vocabulary] and optional decoder output."""
         h, c, output = self.features.extract(ids, cache)
-        vectors = self.binding(h, c)
+        vectors = self.interaction(h, c)
         if (
             not torch.isfinite(vectors).all()
             or (vectors.square().mean(1) <= 1e-14).any()

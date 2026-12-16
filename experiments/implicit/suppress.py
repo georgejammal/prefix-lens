@@ -87,7 +87,7 @@ def observe(e, ids, span, members, clamps=None):
         slots, heads = zip(*picks)
         z = write_span(e.m.layers[j], qkv[j], raw[j], gates.get(j), heads)
         c[:, list(slots)] = rms(transfer(z, e.device) @ e.maps[j].T)
-    z = e.binding(rms(J[:, e.which]), c)
+    z = e.interaction(rms(J[:, e.which]), c)
     return {
         name: torch.cat(
             [scores(e.decode(v), [members]) for v in out.flatten(0, 1).split(128)]

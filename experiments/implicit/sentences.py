@@ -39,7 +39,7 @@ def run_sentence(e, part):
         for i, row in enumerate(rows):
             ids = e.encode(row["prompt"])
             J, h, c, last = e.extract(ids)
-            z = e.binding(h, c)
+            z = e.interaction(h, c)
             for name, v in zip(names, [J, z, c, last[None]]):
                 mats[name].append(normalize(v.float(), dim=-1).bfloat16().cpu())
             if row["split"] != "train":

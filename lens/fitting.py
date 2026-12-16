@@ -4,7 +4,7 @@ from collections import Counter
 import torch
 import torch.nn.functional as F
 
-from .reader import ResidualBinding, rms
+from .reader import PrefixInteraction, rms
 
 
 def contrasts(cases, head, gain):
@@ -48,7 +48,7 @@ def contrasts(cases, head, gain):
 def fit(h, c, cases, head, gain):
     """h and c are normalized, ordered [calibration cases, heads, width]."""
     torch.manual_seed(20261214)
-    model = ResidualBinding(h.size(2)).to(h.device)
+    model = PrefixInteraction(h.size(2)).to(h.device)
     indices, directions, weights = contrasts(cases, head.detach(), gain.detach())
     opt = torch.optim.AdamW(model.parameters(), lr=0.00015, weight_decay=0.01)
     for epoch in range(12):

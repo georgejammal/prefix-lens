@@ -449,7 +449,7 @@ text(
 start("Do the gains survive stronger controls?", "Sensitivity analysis")
 h("Hold concept recovery fixed")
 text(
-    "Restrict test A to events where the original Prefix Lens puts both countries in its top ten, possibly on different lists. Both classifiers see the same subset. We fit them on the full development set, without filtering by success. This descriptive subset favors items where country recovery is easy.",
+    "Restrict test A to events where Prefix Lens puts both countries in its top ten, possibly on different lists. Both classifiers see the same subset. We fit them on the full development set, without filtering by success. This descriptive subset favors items where country recovery is easy.",
     9.9,
     11,
 )
@@ -540,7 +540,7 @@ text(
     9,
 )
 text(
-    "J++ uses all fitted layers. The frozen Prefix Lens combines a mapped current state with one head’s mapped prefix contribution through Residual Binding. The probes compare the best accepted single-token logit for each country. Both use the same vocabulary mask for ranks. Tied decisions count as misses. Equal feature counts do not equalize the information available or the search over heads.",
+    "J++ uses all fitted layers. The frozen Prefix Lens combines a mapped current state with one head’s mapped prefix contribution through a shared rank-96 interaction. The probes compare the best accepted single-token logit for each country. Both use the same vocabulary mask for ranks. Tied decisions count as misses. Equal feature counts do not equalize the information available or the search over heads.",
     9.7,
     10,
 )

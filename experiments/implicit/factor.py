@@ -144,7 +144,7 @@ def run_factor(e):
     texts = [prefixes(r["prompt"]) for r in rows]
     for j, text in enumerate(dict.fromkeys(t for pair in texts for t in pair)):
         J, h, c, _ = e.extract(e.encode(text))
-        z = e.binding(h, c)
+        z = e.interaction(h, c)
         branches[text] = slot_logits(e, list(NOUNS), J, z)
         if (j + 1) % 100 == 0:
             print("DESCRIPTIONS", j + 1)
@@ -157,7 +157,7 @@ def run_factor(e):
     t = time.time()
     for i, r in enumerate(rows):
         J, h, c, _ = e.extract(e.encode(r["prompt"]))
-        z = e.binding(h, c)
+        z = e.interaction(h, c)
         for k, v in [("J++", J), ("Prefix", z)]:
             mats[k].append(normalize(v.float(), dim=-1).bfloat16().cpu())
         if (i + 1) % 200 == 0:

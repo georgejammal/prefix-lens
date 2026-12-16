@@ -1,6 +1,6 @@
 # Can a lens reconstruct an implicit sentence?
 
-This study asks whether a readout can identify two implicit entities and recover their roles. It also tests how much causal influence their representations have on model answers. All three models use a fixed bank of attention heads and a shared low-rank Residual Binding map. The baseline is all-layer J++. All models ran on TAU Slurm GPU workers.
+This study asks whether a readout can identify two implicit entities and recover their roles. It also tests how much causal influence their representations have on model answers. All three models use a fixed bank of attention heads and a shared low-rank interaction in Prefix Lens. The baseline is all-layer J++. All models ran on TAU Slurm GPU workers.
 
 **Interpretation.** A top-ten hit establishes recoverability somewhere in a collection of lists. A correct ordered sentence must commit to three words. A causal trial must change the model's own next answer. These criteria can disagree. The strongest sentence result uses an explicit vocabulary restriction and a known sentence frame.
 
@@ -61,7 +61,9 @@ Here the noun pair is implied by two descriptions and the verb is one of six par
 
 The open noun evaluation can only emit a single token per noun. All items remain in the denominator. The eligible field in open_words.csv shows the count with accepted single-token forms. A rank-ten presence is an upper bound for the constrained decoder. It counts both nouns in their assigned slots and the top predicted action.
 
-## Original benchmark and equal projection counts
+## Auxiliary readout cohort
+
+This study uses the original prompt endings to match the sentence and intervention controls. The [main five-task evaluation](../../README.md#recall10-by-task) uses a common trimmed prompt protocol, including held-out Gemma poetry.
 
 The base reader uses a fixed set of heads. At each selected head we compute the weighted sum of previous values using the current token's actual attention weights, leaving self out after softmax. We apply that head's share of the attention output projection and the model-specific scaling. One Jacobian map transports the block output and that contribution into a common space. Write h and c for the independently RMS-normalized vectors. A shared three-matrix map returns
 

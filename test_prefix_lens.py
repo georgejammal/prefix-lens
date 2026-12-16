@@ -10,8 +10,8 @@ from statistics import mean
 
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
-BUDGET = {"olmo": 31, "qwen": 63}
-COLUMNS = {"J++": "jpp_rank", "Residual Binding": "residual_binding_rank"}
+BUDGET = {"olmo": 31, "qwen": 63, "gemma": 59}
+COLUMNS = {"J++": "jpp_rank", "Prefix Lens": "prefix_lens_rank"}
 
 
 def rows(path):
@@ -29,7 +29,9 @@ class MatchedResults(unittest.TestCase):
             heads = data(model, "heads")
             self.assertEqual(len(heads), count)
             self.assertEqual(len(set(map(tuple, heads))), count)
-            self.assertEqual(len({j for j, _ in heads}), 19 if model == "olmo" else 13)
+            self.assertEqual(
+                len({j for j, _ in heads}), {"olmo": 19, "qwen": 13, "gemma": 26}[model]
+            )
             self.assertTrue(all(0 <= j < count and h >= 0 for j, h in heads))
             if model == "qwen":
                 self.assertTrue(all(j % 4 == 3 for j, _ in heads))
@@ -70,59 +72,80 @@ class MatchedResults(unittest.TestCase):
 
     def test_recall(self):
         summary = rows(RESULTS / "recall.csv")
-        self.assertEqual(len(summary), len(BUDGET) * len(COLUMNS) * 3)
+        self.assertEqual(len(summary), len(BUDGET) * len(COLUMNS))
+        ref = {
+            r["model"]: r
+            for r in rows(RESULTS / "format-audit-v1/sensitivity.csv")
+            if r["protocol"] == "Trimmed filter"
+        }
+        audit = rows(RESULTS / "format-audit-v1/per_prompt.csv")
         for model, count in BUDGET.items():
             ranks = rows(RESULTS / model / "target_ranks.csv")
             cases = data(model, "test")
-            expected = {
-                (i, c["task"], c["item"], label)
-                for i, c in enumerate(cases)
-                for label in c["labels"]
+            cohort = {
+                (r["task"], r["item"]): r
+                for r in audit
+                if r["model"] == model
+                and r["task"] != "order-ops"
+                and int(r["n_terms"]) > 0
+                and r["excluded"] == "False"
+                and (not r["target"] or r["trim_grade"] == "True")
             }
-            self.assertEqual(len(ranks), len(expected))
+            self.assertEqual(len(cases), int(ref[model]["n"]))
+            self.assertEqual(set(cohort), {(c["task"], c["item"]) for c in cases})
+            expected = []
+            for i, c in enumerate(cases):
+                record = cohort[c["task"], c["item"]]
+                for j, label in enumerate(c["labels"]):
+                    expected.append(
+                        (
+                            i,
+                            c["task"],
+                            c["item"],
+                            label,
+                            int(record["trim_J++_ranks"].split()[j]),
+                            int(record["trim_Prefix_ranks"].split()[j]),
+                        )
+                    )
             self.assertEqual(
                 expected,
-                {(int(r["index"]), r["task"], r["item"], r["target"]) for r in ranks},
+                [
+                    (
+                        int(r["index"]),
+                        r["task"],
+                        r["item"],
+                        r["target"],
+                        int(r["jpp_rank"]),
+                        int(r["prefix_lens_rank"]),
+                    )
+                    for r in ranks
+                ],
             )
-            for subset, flag in (
-                ("full", None),
-                ("absent", "no_visible_id"),
-                ("unseen", "also_unseen"),
-            ):
-                retained = [r for r in ranks if not flag or r[flag] == "True"]
-                values = {}
-                for reader, col in COLUMNS.items():
-                    (ref,) = [
-                        r
-                        for r in summary
-                        if (r["model"], r["reader"], r["subset"])
-                        == (model, reader, subset)
-                    ]
-                    self.assertEqual(int(ref["projections"]), count)
-                    tasks = defaultdict(lambda: defaultdict(list))
-                    for r in retained:
-                        self.assertGreater(int(r[col]), 0)
-                        tasks[r["task"]][r["index"]].append(int(r[col]) <= 10)
-                    self.assertEqual(len(tasks), 5)
-                    self.assertEqual(sum(map(len, tasks.values())), int(ref["prompts"]))
-                    self.assertEqual(len(retained), int(ref["targets"]))
-                    self.assertEqual(
-                        sum(int(r[col]) <= 10 for r in retained), int(ref["hits"])
-                    )
-                    scores = {
-                        task: 100 * mean(mean(v) for v in prompts.values())
-                        for task, prompts in tasks.items()
-                    }
-                    for task, score in scores.items():
-                        self.assertAlmostEqual(score, float(ref[task]), delta=1e-6)
-                    values[reader] = mean(scores.values())
+            for reader, col in COLUMNS.items():
+                (result,) = [
+                    r for r in summary if (r["model"], r["reader"]) == (model, reader)
+                ]
+                self.assertEqual(int(result["projections"]), count)
+                self.assertEqual(int(result["targets"]), len(ranks))
+                self.assertEqual(int(result["prompts"]), len(cases))
+                tasks = defaultdict(lambda: defaultdict(list))
+                for row in ranks:
+                    tasks[row["task"]][row["index"]].append(int(row[col]) <= 10)
+                self.assertEqual(len(tasks), 5)
+                task_means = []
+                for task, groups in tasks.items():
+                    score = 100 * mean(mean(v) for v in groups.values())
+                    self.assertAlmostEqual(score, float(result[task]))
+                    task_means.append(score)
+                macro = mean(task_means)
+                self.assertAlmostEqual(macro, float(result["macro"]))
+                source = "jpp" if reader == "J++" else "prefix"
+                self.assertAlmostEqual(macro, float(ref[model][source]), delta=0.000051)
+                if source == "prefix":
                     self.assertAlmostEqual(
-                        values[reader], float(ref["macro"]), delta=1e-6
-                    )
-                    self.assertAlmostEqual(
-                        values[reader] - values["J++"],
-                        float(ref["delta_vs_matched_jpp_pp"]),
-                        delta=1e-6,
+                        float(result["gain_pp"]),
+                        float(ref[model]["gain_pp"]),
+                        delta=0.000051,
                     )
 
     def test_controls(self):

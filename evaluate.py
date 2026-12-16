@@ -8,7 +8,7 @@ from statistics import mean
 
 import torch
 
-from prefix_lens import MODELS, data, dispatch, load
+from prefix_lens import MODELS, data, dispatch, load, masks_for
 
 
 def best_rank(scores, accepted):
@@ -80,7 +80,7 @@ def main():
     model = reader.features.model
     masks = {
         name: torch.tensor(ids, dtype=torch.long, device=model._lm_head.weight.device)
-        for name, ids in data(args.model, "masks").items()
+        for name, ids in masks_for(args.model, model).items()
     }
     rows = []
     with dispatch(model):

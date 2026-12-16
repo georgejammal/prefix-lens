@@ -9,15 +9,20 @@ import torch
 from transformers import AutoTokenizer
 from safetensors.torch import load_file
 from jlens import from_hf
-from workspace_lens.utils import load_lens_file
 from lens_evals.eval_utils import (
     candidate_token_ids,
-    all_non_semantic_token_ids,
-    ORDER_OPS_SYNONYMS,
     formatting_token_ids_of,
 )
-from versions.residual_binding.reader import capture, rms, transfer, ResidualBinding
-from prefix_lens import load, MODELS, staged_dispatch as staged_dispatch
+from lens.reader import capture, rms, transfer, PrefixInteraction, decompose
+from prefix_lens import (
+    GEMMA,
+    GEMMA_READY,
+    MODELS,
+    load,
+    load_gemma,
+    masks_for,
+    staged_dispatch,
+)
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -25,8 +30,6 @@ SOURCE = HERE / "srcdata"
 OUT = ROOT / "results" / HERE.name
 if os.environ.get("IP_OUT"):
     OUT = Path(os.environ["IP_OUT"])
-GEMMA_READY = Path(os.environ.get("IP_GEMMA_READY", "gemma-ready.json"))
-GEMMA = "google/gemma-4-31B"
 
 
 def read(p):
@@ -42,92 +45,6 @@ def save(path, x):
 
 def fingerprint(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def load_gemma():
-    # The published 31B checkpoint is multimodal. Only its text decoder is used.
-    from transformers import Gemma4ForConditionalGeneration
-
-    cfg = read(GEMMA_READY)
-    assert cfg["revision"] == "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89"
-    assert "237dab6ea0e611d964bf407f13ba1655f1a6ae43" in cfg["lens"]
-    p = "model.language_model."
-    mapping = {
-        "model.vision_tower": 1,
-        "model.embed_vision": 1,
-        p + "embed_tokens": 0,
-        p + "rotary_emb": 0,
-        p + "norm": 0,
-        "lm_head": 0,
-    }
-    if torch.cuda.device_count() == 3:
-        mapping.update(
-            {p + f"layers.{j}": sum(j >= k for k in [15, 38]) for j in range(60)}
-        )
-        mapping["model.vision_tower"] = 2
-        mapping["model.embed_vision"] = 2
-    elif torch.cuda.device_count() == 4:
-        mapping.update(
-            {p + f"layers.{j}": sum(j >= k for k in [9, 26, 43]) for j in range(60)}
-        )
-        mapping["model.vision_tower"] = 3
-        mapping["model.embed_vision"] = 3
-    else:
-        mapping.update({p + f"layers.{j}": int(j >= 26) for j in range(60)})
-    print("Gemma checkpoint", cfg["revision"], flush=True)
-    hf = Gemma4ForConditionalGeneration.from_pretrained(
-        cfg["model"],
-        dtype=torch.bfloat16,
-        attn_implementation="sdpa",
-        device_map=mapping,
-        local_files_only=True,
-    ).eval()
-    tok = AutoTokenizer.from_pretrained(cfg["model"], local_files_only=True)
-    m = from_hf(hf, tokenizer=tok)
-    print("TEXT ready", m, flush=True)
-    lens = load_lens_file(cfg["lens"], hf_model_name=GEMMA)
-    maps = {
-        int(j): w.to(m._lm_head.weight.device, torch.float32)
-        for j, w in lens.jacobians_L_dict_FN.items()
-    }
-    assert sorted(maps) == list(range(59)), sorted(maps)
-    return m, maps
-
-
-def decompose(block, qkv, raw, gate, length):
-    """Return earlier writes and individual per-position contributions to each head.
-    Sum all tokens, including self, to verify agreement with the native attention output.
-    """
-    q, k, v = qkv
-    a = block.self_attn
-    window = getattr(a, "sliding_window", None)
-    assert k.shape[1] == v.shape[1] == length and (not window or length <= window)
-    H, _, D = q.shape
-    k, v = [x.repeat_interleave(a.num_key_value_groups, 0) for x in [k, v]]
-    assert k.shape == v.shape == (H, length, D)
-    att = (q.float() @ k.float().transpose(-2, -1) * a.scaling).softmax(-1)
-    val = v.float()
-    if gate is not None:
-        val = val * gate[:, None].float()
-    W = a.o_proj.weight.view(-1, H, D)
-    full, past = torch.einsum(
-        "bhd,nhd->bhn",
-        torch.cat((att @ val, att[:, :, :-1] @ val[:, :-1]), 1)
-        .transpose(0, 1)
-        .to(W.dtype),
-        W,
-    ).float()
-    cosine = torch.nn.functional.cosine_similarity(full.sum(0), raw.float(), dim=0)
-    factor = None
-    if gate is None:
-        norm = block.post_attention_layernorm
-        eps = getattr(norm, "variance_epsilon", getattr(norm, "eps", None))
-        assert eps is not None
-        factor = norm.weight.float() * (raw.float().square().mean() + eps).rsqrt()
-        if hasattr(block, "layer_scalar"):
-            factor = factor * block.layer_scalar.float()
-        past = past * factor
-    return past, cosine, (att.squeeze(1), val, W, factor)
 
 
 def tok_forms(tok, label, math=False):
@@ -159,44 +76,40 @@ class Engine:
             torch.cuda.get_device_name(),
             flush=True,
         )
-        if kind == "gemma":
+        # The native evaluation can use the published fit directly. A study
+        # which calibrated its own reader keeps its matching split and order.
+        if kind == "gemma" and (
+            training or (self.dest / "reader.safetensors").is_file()
+        ):
             self.m, self.maps = load_gemma()
             if not training:
                 self.order = read(self.dest / "heads.json")[: len(self.maps)]
-                self.binding = ResidualBinding(self.m.d_model).to(
+                self.interaction = PrefixInteraction(self.m.d_model).to(
                     self.m._lm_head.weight.device
                 )
-                self.binding.load_state_dict(
+                self.interaction.load_state_dict(
                     load_file(str(self.dest / "reader.safetensors"))
                 )
-                self.binding.eval().requires_grad_(False)
+                self.interaction.eval().requires_grad_(False)
         else:
             f = load(kind)
-            self.binding = f.binding
+            self.interaction = f.interaction
             self.m, self.maps, self.order = (
                 f.features.model,
                 f.features.maps,
                 f.features.order,
             )
-            self.m.tokenizer = AutoTokenizer.from_pretrained(
-                MODELS[kind][0], revision=MODELS[kind][1]
-            )
+            if kind != "gemma":
+                self.m.tokenizer = AutoTokenizer.from_pretrained(
+                    MODELS[kind][0], revision=MODELS[kind][1]
+                )
             if kind == "olmo" and hasattr(self.m.tokenizer, "add_bos_token"):
                 self.m.tokenizer.add_bos_token = True
         self.tok = self.m.tokenizer
         self.device = self.m._lm_head.weight.device
         self.n = len(self.maps)
         assert self.n == self.m.n_layers - 1
-        if kind == "gemma":
-            excluded = all_non_semantic_token_ids(
-                self.tok, self.m._lm_head.weight.size(0)
-            )
-            spare = {
-                t for w in ORDER_OPS_SYNONYMS for t in tok_forms(self.tok, w, True)
-            }
-            mask = {"general": sorted(excluded), "arithmetic": sorted(excluded - spare)}
-        else:
-            mask = read(HERE / "frozen" / "benchmark" / kind / "masks.json")
+        mask = masks_for(kind, self.m)
         self.exclude = set(mask["general"])
         self.masks = {
             k: torch.tensor(v, dtype=torch.long, device=self.device)
@@ -310,7 +223,7 @@ class Engine:
     @torch.no_grad()
     def readout(self, ids, math=False, retain=False):
         J, h, c, last = self.extract(ids, retain)
-        z = self.binding(h, c)
+        z = self.interaction(h, c)
         if retain:
             self.h, self.c = h, c
         assert J.size() == z.size() and torch.isfinite(z).all()

@@ -191,7 +191,7 @@ def run(kind):
         "layers": e.n,
         "heads": e.order,
         "weights": hashlib.sha256(
-            b"".join(x.cpu().numpy().tobytes() for x in e.binding.parameters())
+            b"".join(x.cpu().numpy().tobytes() for x in e.interaction.parameters())
         ).hexdigest(),
     }
     save(out / "settings.json", settings)

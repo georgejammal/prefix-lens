@@ -31,14 +31,14 @@ def capture(model, layers, span):
     # Attention configs can be shared. Give only the selected modules a
     # private observer and restore every config and hook even on exceptions.
     with ExitStack() as stack:
-        name = f"residual_binding_{id(observe)}"
+        name = f"prefix_lens_{id(observe)}"
         ALL_ATTENTION_FUNCTIONS[name] = observe
         stack.callback(ALL_ATTENTION_FUNCTIONS.__delitem__, name)
         for j in layers:
             block = model.layers[j]
             attn = block.self_attn
             if attn.config._attn_implementation != "sdpa":
-                raise ValueError("Residual Binding requires SDPA")
+                raise ValueError("Prefix Lens requires SDPA")
             stack.callback(setattr, attn, "config", attn.config)
             attn.config = copy(attn.config)
             attn.config._attn_implementation = name

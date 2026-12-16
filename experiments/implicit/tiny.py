@@ -1,5 +1,5 @@
 import torch
-from engine import Engine, from_hf, ResidualBinding
+from engine import Engine, from_hf, PrefixInteraction
 from workspace_lens.tests.tiny_gemma_olmo import (
     build_tiny_gemma4_multimodal,
     build_tiny_olmo3,
@@ -16,7 +16,7 @@ def fixture(g):
     e.n = 2
     e.maps = {j: torch.eye(m.d_model) for j in range(e.n)}
     e.configure([(0, 0), (1, 1)])
-    e.binding = ResidualBinding(m.d_model)
+    e.interaction = PrefixInteraction(m.d_model)
     e.masks = {"general": torch.tensor([0])}
     e.exclude = {0}
     e.format = torch.tensor([0])

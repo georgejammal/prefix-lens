@@ -2,7 +2,7 @@
 
 [Full report](../../results/implicit-report/REPORT.md) · [Data and attribution](DATA.md) · [Job history](../../results/implicit-report/allocations.csv)
 
-This study keeps the fixed Residual Binding reader and all-layer J++ comparison. The calibrated sentence and role decoders add supervision. Their accuracy is separate from target recovery in a top-ten list.
+This study keeps the fixed Prefix Lens reader and all-layer J++ comparison. The calibrated sentence and role decoders add supervision. Their accuracy is separate from target recovery in a top-ten list.
 
 | Question | Where to start | Results |
 | --- | --- | --- |
@@ -26,6 +26,8 @@ sbatch experiments/slurm.sbatch volta qwen official test contrast same_test extr
 ```
 
 The sentence stage continues through the noun, donor, pair and delegation tasks to reuse the loaded model. To reproduce the complete study, repeat the appropriate stages for each model and backend. Run `voice MODEL` and `flip MODEL` on V100 as separate stages after fitting. The voice and event reversal analyses use V100 outputs for all three models.
+
+The main benchmark runs with the [included Gemma checkpoint](../../weights/gemma.safetensors) and `python evaluate.py gemma`. The auxiliary collection below additionally creates the splits used for the intervention studies.
 
 The [Gemma calibration script](calibrate.py) builds its own correctness split, selects heads, and fits the shared interaction on calibration data. The single eligible development poem participates in head ordering only. On native hardware, use `calibrate gemma` first and then `native gemma swap_original swap_more suppression`. The `volta gemma` stage fits a fresh reader if the output directory lacks one. For example, `volta gemma official test` creates the fit required by the attention experiment. The two fits can differ in eligibility and borderline ranks. The archived CPU replay preserves both sets of measurements without needing to fit anything.
 

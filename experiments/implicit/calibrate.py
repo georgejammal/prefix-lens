@@ -14,7 +14,7 @@ from engine import (
     torch,
     staged_dispatch,
 )
-from versions.residual_binding.fitting import fit
+from lens.fitting import fit
 from lens_evals.readout_evals.readout_eval_items import (
     load_readout_eval_items,
     MACRO_EVALS,
@@ -196,7 +196,7 @@ def run(evaluate=None):
         from suite import run as evaluate_parts
 
         e.configure(e.order[: e.n])
-        e.binding = reader.to(e.device)
+        e.interaction = reader.to(e.device)
         evaluate_parts(e, evaluate)
 
 

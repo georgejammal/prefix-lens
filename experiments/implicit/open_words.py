@@ -88,12 +88,12 @@ def open_test(e):
             if text in vec:
                 continue
             J, h, c, _ = e.extract(e.encode(text))
-            states = torch.stack([J, e.binding(h, c)])
+            states = torch.stack([J, e.interaction(h, c)])
             vec[text] = e.m._final_norm(states.bfloat16()).cpu()
     mats = [[], []]
     for i, r in enumerate(rows):
         J, h, c, _ = e.extract(e.encode(r["prompt"]))
-        for k, v in enumerate([J, e.binding(h, c)]):
+        for k, v in enumerate([J, e.interaction(h, c)]):
             mats[k].append(F.normalize(v.float(), dim=-1).bfloat16().cpu())
         if (i + 1) % 100 == 0:
             print("OPEN WORDS", i + 1)

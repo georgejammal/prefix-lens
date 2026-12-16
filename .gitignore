@@ -9,5 +9,6 @@ runs/
 *.safetensors
 !weights/olmo.safetensors
 !weights/qwen.safetensors
+!weights/gemma.safetensors
 
 .venv-replay/

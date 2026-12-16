@@ -215,14 +215,14 @@ def measure(e, rows, layers):
     if not stage:
         J = torch.stack(J, dim=1)
         h = rms(J[:, e.which])
-        z = e.binding(h, c)
+        z = e.interaction(h, c)
         for key, u in [("jpp", J), ("avg", (h + c) * 0.5), ("prefix", z)]:
             result[key], rank = stats(e, u, groups, key != "avg")
             if rank is not None:
                 result[key + "rank"] = rank
         # Additional same-position control. Replace attention by prefix-unrelated state
         # by using the identical mapped h in both input slots of the frozen interaction.
-        result["duplicate"], _ = stats(e, e.binding(h, h), groups, False)
+        result["duplicate"], _ = stats(e, e.interaction(h, h), groups, False)
     return {k: t.cpu().numpy() for k, t in result.items()}, index
 
 

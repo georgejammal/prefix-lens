@@ -108,7 +108,7 @@ def run_lexical(e):
 
     def collect(text):
         J, h, c, last = e.extract(e.encode(text))
-        return (J, e.binding(h, c), last[None])
+        return (J, e.interaction(h, c), last[None])
 
     texts = [split_clues(r["prompt"]) for r in d]
     pool = {}

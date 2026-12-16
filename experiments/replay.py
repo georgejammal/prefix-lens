@@ -93,7 +93,7 @@ def stage(dest):
         )
     frozen = work / "implicit-v1/frozen"
     frozen.mkdir()
-    for src in ["benchmark", "weights", "versions", "prefix_lens.py"]:
+    for src in ["benchmark", "weights", "lens", "prefix_lens.py"]:
         (frozen / src).symlink_to(REPO / src, target_is_directory=(REPO / src).is_dir())
     (work / "jpp_lens").symlink_to(
         REPO / "third_party/jpp_lens", target_is_directory=True

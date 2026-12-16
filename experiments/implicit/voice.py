@@ -61,7 +61,7 @@ def run_voice(e):
 
     def states(text):
         J, h, c, last = e.extract(e.encode(text))
-        return J, e.binding(h, c), last[None]
+        return J, e.interaction(h, c), last[None]
 
     for r in train + test:
         for p in prefixes(r["prompt"]):

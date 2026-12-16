@@ -7,7 +7,7 @@ import torch
 from safetensors.torch import save_file
 
 from prefix_lens import MODELS, ROOT, data, dispatch, load_features
-from versions.residual_binding.fitting import fit
+from lens.fitting import fit
 
 
 def main():
@@ -38,10 +38,10 @@ def main():
     gain = model._final_norm.weight.detach().float()
     if args.model == "qwen":
         gain = 1 + gain
-    binding = fit(torch.stack(xs), torch.stack(ys), cases, model._lm_head.weight, gain)
+    interaction = fit(torch.stack(xs), torch.stack(ys), cases, model._lm_head.weight, gain)
     path.parent.mkdir(parents=True, exist_ok=True)
-    save_file(binding.cpu().state_dict(), str(path))
-    print(f"Saved Residual Binding factors to {path}")
+    save_file(interaction.cpu().state_dict(), str(path))
+    print(f"Saved Prefix Lens factors to {path}")
 
 
 if __name__ == "__main__":
