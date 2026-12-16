@@ -15,6 +15,58 @@ Prefix Lens uses **Residual Binding** to combine a current hidden state with inf
 
 Gains use unrounded scores. We selected this reader after examining multiple approaches on these evaluation prompts. The results are exploratory. A readout hit shows that the concept is recoverable. Demonstrating that it caused the model's answer requires a separate intervention.
 
+## Which country did what?
+
+[Read the 12-page study](results/roles/Role-Attention.pdf) · [Inspect all 15 figures](results/roles/figures) · [Run the analysis](experiments/README.md) · [Download the recorded measurements](https://github.com/georgejammal/prefix-lens/tree/a96df873e793d34155b909cd172a73faedd2a19d/records)
+
+Two delegations come from São Paulo and Guadalajara. The first hosts the second. The model can associate the cities with Brazil and Mexico. Does it also track which country is hosting? We tested where attention moves when we change the event or ask about the other participant.
+
+![Qwen layer 39 head 2 redirects attention between two cities when we reverse the host or change the question.](results/roles/figures/00-qwen-example.png)
+
+**The question matters.** The Qwen head shown above attends more to the actor's city on 220 of 528 events before either question. Once asked for the actor, it does so on 524. That second number measures retrieval after an explicit request.
+
+### Before either question
+
+A trigram classifier solved the first active/passive test perfectly. We therefore kept the cities and grammatical subject fixed and replaced *lent to* with *borrowed from*, or *sent to* with *received from*. The source changes. Each model saw 528 events forming 264 matched reversals. Neither country name appears in the input.
+
+| Source city accuracy | OLMo 3 7B | Qwen3.6 27B | Gemma 4 31B |
+|---|---:|---:|---:|
+| J++ country scores | 45.1% | 52.1% | 46.6% |
+| Prefix country scores | 51.5% | 57.2% | 43.2% |
+| Relative city attention | **56.3%** | **70.3%** | **58.9%** |
+| Text trigrams | 50.0% | 50.0% | 50.0% |
+
+These are **supervised role diagnostics**. The first three rows use equally many scalar features within each model and the same ridge classifier fitted on 224 separate development events. The attention probe uses annotated city spans. The vocabulary probes use the two candidate country logits in city order. The comparison does not measure unconstrained generation or Recall@10.
+
+![Each point compares opposite versions of one event. The purple points are correct in both directions.](results/roles/figures/12-verb-reversals.png)
+
+On Qwen, attention shifted toward the correct city on **264 of 264** reversals. It chose the correct city in both versions on **107 of 264**. The corresponding counts were 187 and 40 for Prefix scores, and 160 and 25 for J++ scores. [Counts by verb](results/roles/tables/reversal-counts.csv) show why the direction of a change and the accuracy of the decision should be reported separately.
+
+### Two stronger tests
+
+- **Hide the country–city mapping.** Present two alphabetized countries. Fit one readout to match countries to city positions and another to assign roles. On Qwen the combination gets 59.3% of events right versus 55.5% for direct country scores. The paired gain interval spans zero. Strict accuracy across both directions is 30.7% versus 13.6%. [Country assignment](experiments/roles/binding.py) · [Results with intervals](results/roles/tables/binding.csv)
+- **Intervene on attention.** On OLMo, changing how eight heads divide attention between the cities reversed 42 of 706 initially correct country preferences, versus one for a layer-matched random set. The two preferences reversed together in zero of the 186 events where both were initially correct. The evidence supports a partial effect on the answer. [Edit rule](experiments/roles/causal.py) · [Controls](results/roles/tables/olmo-intervention.csv)
+
+### Other completed experiments
+
+| Study | What was measured | Evidence |
+|---|---|---|
+| Expanded readout | 791 additional geographic, association and multilingual prompts with scoreable subsets | [Inputs and provenance](experiments/implicit/DATA.md) · [Task results](results/implicit-report/readouts.csv) |
+| Implicit sentences | Recover two participants and an action, including new wording, passive voice and vocabulary restrictions | [Three-model report](results/implicit-report/REPORT.md) · [Country results](results/implicit-report/countries.csv) |
+| Intervention and controls | Intermediate swaps on 90 original and 432 additional inputs, arithmetic foils, and focus versus avoid prompts | [Swaps](results/implicit-report/swaps.csv) · [Arithmetic](results/implicit-report/arithmetic.csv) · [Suppression](results/implicit-report/suppression.csv) |
+| Prompt formatting | Compare the original completion with removal of one trailing ASCII space | [Decoder audit](results/format-audit-v1/REPORT.md) · [Paired scores](results/format-audit-v1/sensitivity.csv) |
+
+**Five-task rerun after trimming.** The correctness filter changes with the prompt ending. These native BF16 results use newly eligible prompts and the same number of lists for both methods. They are separate from the original release above.
+
+| Model | Eligible prompts | Lists | All-layer J++ | Prefix Lens | Gain in points |
+|---|---:|---:|---:|---:|---:|
+| OLMo 3 7B Instruct | 248 | 31 | 44.72% | 56.43% | +11.71 |
+| Qwen3.6 27B | 345 | 63 | 68.70% | 76.06% | +7.36 |
+| Gemma 4 31B | 355 | 59 | 59.97% | 73.65% | +13.68 |
+
+The original Gemma filter left no held-out poems. Its original macro therefore spans four tasks. The trimmed run covers five. The [fixed-cohort audit](results/format-audit-v1/sensitivity.csv) also compares the two prompt endings without changing the evaluation set.
+
+
 ## What the budget matches
 
 One vocabulary projection maps one vector to a ranked list of vocabulary tokens. A batched call that decodes 31 vectors counts as 31 projections.
@@ -144,7 +196,16 @@ The geography control uses four city pairs in two phrasings each. See [all contr
 
 ## Reproduction
 
-### Verify the saved results offline
+### Replay the Slurm measurements on CPU
+
+Use Python 3.12 in a clean environment. The [experiment guide](experiments/README.md) covers individual studies, offline replay, the raw data commit and fresh Slurm collection. The following commands rebuild all three studies from the published measurements.
+
+```sh
+python -m pip install -r experiments/roles/requirements.txt
+python experiments/replay.py all
+```
+
+### Verify the original saved results offline
 
 The checks read the committed tables, manifests and weight files. They require only Python 3.12 and its standard library.
 
@@ -154,7 +215,7 @@ python -m unittest -v test_prefix_lens
 
 ### Evaluate the fitted reader
 
-Use a BF16-capable CUDA environment. [The loader](prefix_lens.py) downloads the pinned model and [upstream J++ maps](third_party/jpp_lens/) on demand. Qwen is split across two visible GPUs when available. The evaluation program runs Residual Binding only. The J++ numbers above are from the matched saved evaluation.
+Use a BF16-capable CUDA environment. [The loader](prefix_lens.py) downloads the pinned model and [upstream J++ maps](third_party/jpp_lens/) on demand. The loader supports Qwen placement across two, three or four visible GPUs. The evaluation program runs Residual Binding only. The J++ numbers above are from the matched saved evaluation.
 
 ```bash
 python -m pip install -r requirements.txt

@@ -1,0 +1,46 @@
+model,split,contrast,n,left,right,delta_pp,low,high,only_left,only_right,omit_one_min,omit_one_max
+olmo,active,Prefix vs J++,264,212,144,25.758,15.15,37.14,82,14,18.182,32.727
+olmo,active,Prefix vs J++ after subtraction,264,240,160,30.303,21.21,39.39,82,2,24.545,35.455
+olmo,active,Subtract from Prefix,264,240,212,10.606,3.79,17.42,34,6,6.364,14.545
+olmo,active,Subtract from J++,264,160,144,6.061,-0.76,13.64,24,8,2.727,7.273
+olmo,active,Prefix vs final,264,212,76,51.515,40.91,61.36,136,0,44.545,56.364
+olmo,passive,Prefix vs J++,264,212,144,25.758,15.15,37.14,82,14,18.182,32.727
+olmo,passive,Prefix vs J++ after subtraction,264,240,160,30.303,21.21,39.39,82,2,24.545,35.455
+olmo,passive,Subtract from Prefix,264,240,212,10.606,3.79,17.42,34,6,6.364,14.545
+olmo,passive,Subtract from J++,264,160,144,6.061,-0.76,13.64,24,8,2.727,7.273
+olmo,passive,Prefix vs final,264,212,76,51.515,40.91,61.36,136,0,44.545,56.364
+olmo,paraphrase,Prefix vs J++,264,163,105,21.97,12.5,31.06,86,28,16.364,26.818
+olmo,paraphrase,Prefix vs J++ after subtraction,264,180,117,23.864,14.77,32.58,86,23,19.091,28.182
+olmo,paraphrase,Subtract from Prefix,264,180,163,6.439,1.52,11.36,21,4,3.636,8.636
+olmo,paraphrase,Subtract from J++,264,117,105,4.545,-0.38,10.23,17,5,2.273,5.909
+olmo,paraphrase,Prefix vs final,264,163,55,40.909,32.58,49.62,114,6,36.364,43.636
+qwen,active,Prefix vs J++,264,194,230,-13.636,-24.26,-2.27,22,58,-25.455,-6.364
+qwen,active,Prefix vs J++ after subtraction,264,200,224,-9.091,-20.45,2.27,30,54,-20.909,-3.636
+qwen,active,Subtract from Prefix,264,200,194,2.273,-4.55,9.09,18,12,0.0,5.455
+qwen,active,Subtract from J++,264,224,230,-2.273,-6.82,1.52,2,8,-3.636,0.0
+qwen,active,Prefix vs final,264,194,168,9.848,-2.27,21.59,70,44,6.364,15.0
+qwen,passive,Prefix vs J++,264,194,230,-13.636,-24.26,-2.27,22,58,-25.455,-6.364
+qwen,passive,Prefix vs J++ after subtraction,264,200,224,-9.091,-20.45,2.27,30,54,-20.909,-3.636
+qwen,passive,Subtract from Prefix,264,200,194,2.273,-4.55,9.09,18,12,0.0,5.455
+qwen,passive,Subtract from J++,264,224,230,-2.273,-6.82,1.52,2,8,-3.636,0.0
+qwen,passive,Prefix vs final,264,194,167,10.227,-1.89,21.97,70,43,6.364,15.455
+qwen,paraphrase,Prefix vs J++,264,194,230,-13.636,-24.26,-2.27,22,58,-25.455,-6.364
+qwen,paraphrase,Prefix vs J++ after subtraction,264,200,224,-9.091,-20.45,2.27,30,54,-20.909,-3.636
+qwen,paraphrase,Subtract from Prefix,264,200,194,2.273,-4.55,9.09,18,12,0.0,5.455
+qwen,paraphrase,Subtract from J++,264,224,230,-2.273,-6.82,1.52,2,8,-3.636,0.0
+qwen,paraphrase,Prefix vs final,264,194,139,20.833,9.47,31.82,92,37,16.364,26.818
+gemma,active,Prefix vs J++,264,207,206,0.379,-10.98,11.74,40,39,-3.182,6.364
+gemma,active,Prefix vs J++ after subtraction,264,245,208,14.015,4.55,23.86,52,15,9.545,20.0
+gemma,active,Subtract from Prefix,264,245,207,14.394,7.58,21.97,38,0,10.909,17.273
+gemma,active,Subtract from J++,264,208,206,0.758,-6.06,7.58,14,12,-1.818,3.636
+gemma,active,Prefix vs final,264,207,132,28.409,18.18,38.26,88,13,21.818,35.0
+gemma,passive,Prefix vs J++,264,210,206,1.515,-9.85,12.88,42,38,-2.727,7.273
+gemma,passive,Prefix vs J++ after subtraction,264,248,208,15.152,5.3,25.0,54,14,10.0,20.909
+gemma,passive,Subtract from Prefix,264,248,210,14.394,7.58,21.97,38,0,10.909,17.273
+gemma,passive,Subtract from J++,264,208,206,0.758,-6.06,7.58,14,12,-1.818,3.636
+gemma,passive,Prefix vs final,264,210,140,26.515,15.91,36.36,85,15,20.0,33.636
+gemma,paraphrase,Prefix vs J++,264,167,171,-1.515,-13.26,10.61,54,58,-5.0,4.545
+gemma,paraphrase,Prefix vs J++ after subtraction,264,197,172,9.47,-1.89,20.83,71,46,5.455,15.0
+gemma,paraphrase,Subtract from Prefix,264,197,167,11.364,5.68,17.42,30,0,7.727,13.636
+gemma,paraphrase,Subtract from J++,264,172,171,0.379,-6.06,6.06,12,11,-1.818,3.636
+gemma,paraphrase,Prefix vs final,264,167,117,18.939,10.23,27.27,74,24,13.636,23.182

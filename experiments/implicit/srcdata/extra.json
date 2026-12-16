@@ -1,0 +1,8777 @@
+[
+ {
+  "task": "association",
+  "name": "assoc-rain-0",
+  "group": "rain",
+  "prompt": "Umbrellas opened all along the pavement as drops began to strike the bus shelter.",
+  "targets": [
+   "rain"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-rain-1",
+  "group": "rain",
+  "prompt": "The afternoon match was suspended when puddles formed on the court.",
+  "targets": [
+   "rain"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-snow-0",
+  "group": "snow",
+  "prompt": "By breakfast the footprints had vanished under a fresh white blanket and the plough was out again.",
+  "targets": [
+   "snow"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-snow-1",
+  "group": "snow",
+  "prompt": "Children rolled three white balls in the yard and gave the top one a carrot nose.",
+  "targets": [
+   "snow"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fog-0",
+  "group": "fog",
+  "prompt": "Ships sounded horns all morning although there was no wind, and the far bank had disappeared.",
+  "targets": [
+   "fog"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fog-1",
+  "group": "fog",
+  "prompt": "The driver switched on the low beams and could barely see the next white line.",
+  "targets": [
+   "fog"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wind-0",
+  "group": "wind",
+  "prompt": "Every flag pointed inland and the washing snapped against the line.",
+  "targets": [
+   "wind"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wind-1",
+  "group": "wind",
+  "prompt": "A gust turned her umbrella inside out and scattered the papers across the square.",
+  "targets": [
+   "wind"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-thunder-0",
+  "group": "thunder",
+  "prompt": "Several seconds after the flash, a deep rumble rattled all the kitchen windows.",
+  "targets": [
+   "thunder"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-thunder-1",
+  "group": "thunder",
+  "prompt": "The dog crawled under the sofa each time the sky boomed.",
+  "targets": [
+   "thunder"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-lightning-0",
+  "group": "lightning",
+  "prompt": "A brilliant fork briefly joined the clouds to the distant steeple.",
+  "targets": [
+   "lightning"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-lightning-1",
+  "group": "lightning",
+  "prompt": "The storm lit the valley for an instant, and he started counting until he heard the boom.",
+  "targets": [
+   "lightning"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-ice-0",
+  "group": "ice",
+  "prompt": "She slipped on an invisible slick patch where the pavement had frozen overnight.",
+  "targets": [
+   "ice"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-ice-1",
+  "group": "ice",
+  "prompt": "Two clear cubes clinked against the glass and slowly melted into the lemonade.",
+  "targets": [
+   "ice"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fire-0",
+  "group": "fire",
+  "prompt": "The campers stacked dry sticks over glowing embers and watched orange tongues climb higher.",
+  "targets": [
+   "fire"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fire-1",
+  "group": "fire",
+  "prompt": "The alarm sounded and people hurried outside as flames appeared in an upstairs window.",
+  "targets": [
+   "fire"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-smoke-0",
+  "group": "smoke",
+  "prompt": "A gray plume rose from the chimney and left the laundry smelling of burnt wood.",
+  "targets": [
+   "smoke"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-smoke-1",
+  "group": "smoke",
+  "prompt": "The timber was still smouldering and a dark cloud made everyone cough.",
+  "targets": [
+   "smoke"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-shadow-0",
+  "group": "shadow",
+  "prompt": "His dark outline stretched across the pavement and grew longer toward sunset.",
+  "targets": [
+   "shadow"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-shadow-1",
+  "group": "shadow",
+  "prompt": "The lamp behind her made a giant silhouette of her hand on the wall.",
+  "targets": [
+   "shadow"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-mirror-0",
+  "group": "mirror",
+  "prompt": "She leaned over the basin and the face looking back moved exactly when she did.",
+  "targets": [
+   "mirror"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-mirror-1",
+  "group": "mirror",
+  "prompt": "He adjusted the small rectangle above the windshield to see the cars behind him.",
+  "targets": [
+   "mirror"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-echo-0",
+  "group": "echo",
+  "prompt": "At the mouth of the cave she shouted her name and heard it return a moment later.",
+  "targets": [
+   "echo"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-echo-1",
+  "group": "echo",
+  "prompt": "Every clap in the empty stairwell came back several times, each a little quieter.",
+  "targets": [
+   "echo"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-clock-0",
+  "group": "clock",
+  "prompt": "Two hands circled the numbered face on the wall, and the shorter one was nearly at twelve.",
+  "targets": [
+   "clock"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-clock-1",
+  "group": "clock",
+  "prompt": "At the top of each hour a tiny wooden bird emerged and called from its little door.",
+  "targets": [
+   "clock"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-calendar-0",
+  "group": "calendar",
+  "prompt": "She turned the page from March to April and circled the first Friday.",
+  "targets": [
+   "calendar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-calendar-1",
+  "group": "calendar",
+  "prompt": "The square for the twenty-fifth already contained three appointments.",
+  "targets": [
+   "calendar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-compass-0",
+  "group": "compass",
+  "prompt": "Far from any road she checked the little needle that always pointed north.",
+  "targets": [
+   "compass"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-compass-1",
+  "group": "compass",
+  "prompt": "The hiker laid the magnetic instrument on the map and aligned the red arrow with the grid.",
+  "targets": [
+   "compass"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-map-0",
+  "group": "map",
+  "prompt": "A little blue dot moved along the route as the streets scrolled beneath it.",
+  "targets": [
+   "map"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-map-1",
+  "group": "map",
+  "prompt": "They unfolded a sheet showing every road in the county and traced their route with a finger.",
+  "targets": [
+   "map"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-key-0",
+  "group": "key",
+  "prompt": "She tried each small piece of cut metal on the ring until the lock turned.",
+  "targets": [
+   "key"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-key-1",
+  "group": "key",
+  "prompt": "The tenant handed back the one object that could open the front door.",
+  "targets": [
+   "key"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-lock-0",
+  "group": "lock",
+  "prompt": "The cyclist joined the chain around the wheel and scrambled the four numbered dials.",
+  "targets": [
+   "lock"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-lock-1",
+  "group": "lock",
+  "prompt": "Without the right combination the clasp on the suitcase refused to open.",
+  "targets": [
+   "lock"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bridge-0",
+  "group": "bridge",
+  "prompt": "Cars crossed the river on a long span held up by steel cables.",
+  "targets": [
+   "bridge"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bridge-1",
+  "group": "bridge",
+  "prompt": "They drove over the gorge on an arch supported by great stone pillars.",
+  "targets": [
+   "bridge"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tunnel-0",
+  "group": "tunnel",
+  "prompt": "The train entered a dark passage cut through the mountain and emerged on the other side.",
+  "targets": [
+   "tunnel"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tunnel-1",
+  "group": "tunnel",
+  "prompt": "Workers bored a route deep below the river so cars could cross underground.",
+  "targets": [
+   "tunnel"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-island-0",
+  "group": "island",
+  "prompt": "From the hill they could see the sea in every direction and no road to the mainland.",
+  "targets": [
+   "island"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-island-1",
+  "group": "island",
+  "prompt": "A ferry was the only way to reach the small community surrounded by water.",
+  "targets": [
+   "island"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-desert-0",
+  "group": "desert",
+  "prompt": "All around the caravan were dunes, scorching sun and no water until the next oasis.",
+  "targets": [
+   "desert"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-desert-1",
+  "group": "desert",
+  "prompt": "At noon the camels rested beside the only patch of shade in miles of sand.",
+  "targets": [
+   "desert"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-forest-0",
+  "group": "forest",
+  "prompt": "The canopy of trees was so thick that little daylight reached the moss below.",
+  "targets": [
+   "forest"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-forest-1",
+  "group": "forest",
+  "prompt": "For hours the path wound among trunks and roots without reaching a clearing.",
+  "targets": [
+   "forest"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-volcano-0",
+  "group": "volcano",
+  "prompt": "Lava poured down the mountain as ash rose from its crater.",
+  "targets": [
+   "volcano"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-volcano-1",
+  "group": "volcano",
+  "prompt": "Scientists detected tremors beneath the dormant cone just before it erupted.",
+  "targets": [
+   "volcano"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-earthquake-0",
+  "group": "earthquake",
+  "prompt": "Dishes rattled, the floor swayed, and a long crack opened across the road.",
+  "targets": [
+   "earthquake"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-earthquake-1",
+  "group": "earthquake",
+  "prompt": "The morning after the ground shook, smaller aftershocks kept waking the residents.",
+  "targets": [
+   "earthquake"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-ocean-0",
+  "group": "ocean",
+  "prompt": "The ship sailed for weeks with nothing in sight but salt water and the horizon.",
+  "targets": [
+   "ocean"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-ocean-1",
+  "group": "ocean",
+  "prompt": "Whales surfaced far beyond the shelf where the water was several miles deep.",
+  "targets": [
+   "ocean"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tide-0",
+  "group": "tide",
+  "prompt": "The fishing boats rested on mud at noon but were floating again six hours later.",
+  "targets": [
+   "tide"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tide-1",
+  "group": "tide",
+  "prompt": "They checked the coastal tables to see when the sea would uncover the causeway.",
+  "targets": [
+   "tide"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-moon-0",
+  "group": "moon",
+  "prompt": "The pale crescent above the rooftops grew into a bright disk over the next two weeks.",
+  "targets": [
+   "moon"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-moon-1",
+  "group": "moon",
+  "prompt": "The astronauts left footprints in gray dust and looked back at Earth in the black sky.",
+  "targets": [
+   "moon"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sun-0",
+  "group": "sun",
+  "prompt": "It rose in the east and the morning sky turned bright above the horizon.",
+  "targets": [
+   "sun"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sun-1",
+  "group": "sun",
+  "prompt": "The planet takes a year to complete one orbit around this nearby star.",
+  "targets": [
+   "sun"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-eclipse-0",
+  "group": "eclipse",
+  "prompt": "At midday the sky darkened as the smaller disk covered the sun and revealed its corona.",
+  "targets": [
+   "eclipse"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-eclipse-1",
+  "group": "eclipse",
+  "prompt": "The full moon turned red as it passed through the shadow of Earth.",
+  "targets": [
+   "eclipse"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-magnet-0",
+  "group": "magnet",
+  "prompt": "A small red horseshoe lifted a pile of iron filings without glue.",
+  "targets": [
+   "magnet"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-magnet-1",
+  "group": "magnet",
+  "prompt": "The two bars pulled together until he turned one around and they pushed apart.",
+  "targets": [
+   "magnet"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-battery-0",
+  "group": "battery",
+  "prompt": "The phone showed one percent and shut down before she could find a charger.",
+  "targets": [
+   "battery"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-battery-1",
+  "group": "battery",
+  "prompt": "He replaced the two AA cells in the remote and the television responded again.",
+  "targets": [
+   "battery"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-electricity-0",
+  "group": "electricity",
+  "prompt": "A storm brought down the power lines and every light on the street went out.",
+  "targets": [
+   "electricity"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-electricity-1",
+  "group": "electricity",
+  "prompt": "Current flowed through the wire only after the circuit was closed.",
+  "targets": [
+   "electricity"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-gravity-0",
+  "group": "gravity",
+  "prompt": "On the smaller planet she weighed much less even though her mass had not changed.",
+  "targets": [
+   "gravity"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-gravity-1",
+  "group": "gravity",
+  "prompt": "The astronaut dropped a hammer and a feather on the moon and both accelerated downward together.",
+  "targets": [
+   "gravity"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-friction-0",
+  "group": "friction",
+  "prompt": "The rough surface slowed the sliding block much faster than the polished one.",
+  "targets": [
+   "friction"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-friction-1",
+  "group": "friction",
+  "prompt": "Rubbing his palms rapidly together made them warm.",
+  "targets": [
+   "friction"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-pressure-0",
+  "group": "pressure",
+  "prompt": "The gauge rose steadily as more air was pumped into the sealed cylinder.",
+  "targets": [
+   "pressure"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-pressure-1",
+  "group": "pressure",
+  "prompt": "The deeper the submarine went, the harder the surrounding water pushed on its hull.",
+  "targets": [
+   "pressure"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-speed-0",
+  "group": "speed",
+  "prompt": "The runner divided the distance covered by the time it took her.",
+  "targets": [
+   "speed"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-speed-1",
+  "group": "speed",
+  "prompt": "The needle climbed from forty to sixty miles per hour on the open road.",
+  "targets": [
+   "speed"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-balance-0",
+  "group": "balance",
+  "prompt": "The gymnast stretched out her arms to keep from tipping off the narrow beam.",
+  "targets": [
+   "balance"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-balance-1",
+  "group": "balance",
+  "prompt": "The scales settled perfectly level when equal weights were placed on both sides.",
+  "targets": [
+   "balance"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-weight-0",
+  "group": "weight",
+  "prompt": "The airline charged extra because the suitcase was three kilograms over the limit.",
+  "targets": [
+   "weight"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-weight-1",
+  "group": "weight",
+  "prompt": "The wrestler stepped onto the scale before being cleared for his division.",
+  "targets": [
+   "weight"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-heat-0",
+  "group": "heat",
+  "prompt": "The metal handle had become too hot to touch after several minutes over the burner.",
+  "targets": [
+   "heat"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-heat-1",
+  "group": "heat",
+  "prompt": "They opened every window but the room still felt like an oven.",
+  "targets": [
+   "heat"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bread-0",
+  "group": "bread",
+  "prompt": "The baker kneaded the dough, let it rise and slid two loaves into the oven.",
+  "targets": [
+   "bread"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bread-1",
+  "group": "bread",
+  "prompt": "She sliced the crusty loaf and spread butter on the warm end piece.",
+  "targets": [
+   "bread"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-butter-0",
+  "group": "butter",
+  "prompt": "He churned the cream until yellow fat separated from the liquid.",
+  "targets": [
+   "butter"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-butter-1",
+  "group": "butter",
+  "prompt": "A golden pat melted into the hot toast and left a salty sheen.",
+  "targets": [
+   "butter"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-cheese-0",
+  "group": "cheese",
+  "prompt": "The shopkeeper cut a wedge from a wheel of aged cheddar.",
+  "targets": [
+   "cheese"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-cheese-1",
+  "group": "cheese",
+  "prompt": "The farmer separated curds from whey and pressed them into a round mould.",
+  "targets": [
+   "cheese"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-coffee-0",
+  "group": "coffee",
+  "prompt": "The barista tamped the ground beans and pulled a double espresso.",
+  "targets": [
+   "coffee"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-coffee-1",
+  "group": "coffee",
+  "prompt": "He filled the filter with freshly ground beans and set the carafe beneath it.",
+  "targets": [
+   "coffee"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tea-0",
+  "group": "tea",
+  "prompt": "She poured boiling water over the leaves and let them steep for four minutes.",
+  "targets": [
+   "tea"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-tea-1",
+  "group": "tea",
+  "prompt": "A small paper tag hung over the rim as the bag darkened the water in her cup.",
+  "targets": [
+   "tea"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-honey-0",
+  "group": "honey",
+  "prompt": "The beekeeper spun the frames to collect the thick golden liquid.",
+  "targets": [
+   "honey"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-honey-1",
+  "group": "honey",
+  "prompt": "She squeezed the sticky amber sweetener from a bear-shaped bottle into her tea.",
+  "targets": [
+   "honey"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-salt-0",
+  "group": "salt",
+  "prompt": "He sprinkled a few white crystals from the shaker beside the pepper.",
+  "targets": [
+   "salt"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-salt-1",
+  "group": "salt",
+  "prompt": "Sea water evaporated in shallow pans, leaving a white seasoning behind.",
+  "targets": [
+   "salt"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sugar-0",
+  "group": "sugar",
+  "prompt": "She dropped two sweet white cubes into the cup and stirred until they dissolved.",
+  "targets": [
+   "sugar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sugar-1",
+  "group": "sugar",
+  "prompt": "At the mill the cane was crushed to make a sweet crystalline ingredient.",
+  "targets": [
+   "sugar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-chocolate-0",
+  "group": "chocolate",
+  "prompt": "The maker roasted cocoa beans and poured the rich brown mixture into bars.",
+  "targets": [
+   "chocolate"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-chocolate-1",
+  "group": "chocolate",
+  "prompt": "He broke a square from the dark bar labelled seventy percent cocoa.",
+  "targets": [
+   "chocolate"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wine-0",
+  "group": "wine",
+  "prompt": "The grapes were pressed, fermented and left to mature in oak barrels.",
+  "targets": [
+   "wine"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wine-1",
+  "group": "wine",
+  "prompt": "A sommelier drew the cork and poured a little red liquid into a stemmed glass.",
+  "targets": [
+   "wine"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-piano-0",
+  "group": "piano",
+  "prompt": "She pressed the black and white keys while her foot held down the sustain pedal.",
+  "targets": [
+   "piano"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-piano-1",
+  "group": "piano",
+  "prompt": "The tuner opened the upright case and adjusted the tension of the strings struck by tiny hammers.",
+  "targets": [
+   "piano"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-guitar-0",
+  "group": "guitar",
+  "prompt": "He strummed six strings and changed chords by moving his fingers along the frets.",
+  "targets": [
+   "guitar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-guitar-1",
+  "group": "guitar",
+  "prompt": "A pick slipped through the round sound hole while he was tuning the acoustic instrument.",
+  "targets": [
+   "guitar"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-violin-0",
+  "group": "violin",
+  "prompt": "She tucked the little wooden instrument under her chin and drew the bow across four strings.",
+  "targets": [
+   "violin"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-violin-1",
+  "group": "violin",
+  "prompt": "The concertmaster lifted the bow and led the first section of strings from under his chin.",
+  "targets": [
+   "violin"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-drum-0",
+  "group": "drum",
+  "prompt": "He tightened the skin over the hollow shell before striking it with two sticks.",
+  "targets": [
+   "drum"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-drum-1",
+  "group": "drum",
+  "prompt": "The marching band kept time to the steady roll of sticks on a taut membrane.",
+  "targets": [
+   "drum"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-music-0",
+  "group": "music",
+  "prompt": "The conductor raised her baton and the orchestra began the first movement.",
+  "targets": [
+   "music"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-music-1",
+  "group": "music",
+  "prompt": "He put on headphones and listened to his favourite album from start to finish.",
+  "targets": [
+   "music"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-dance-0",
+  "group": "dance",
+  "prompt": "The partners turned together on the ballroom floor in a slow waltz.",
+  "targets": [
+   "dance"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-dance-1",
+  "group": "dance",
+  "prompt": "The choreographer counted eight beats as the troupe rehearsed the steps.",
+  "targets": [
+   "dance"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-theater-0",
+  "group": "theater",
+  "prompt": "When the curtain rose, the audience saw a single actor standing under a spotlight.",
+  "targets": [
+   "theater"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-theater-1",
+  "group": "theater",
+  "prompt": "The stage manager called places and the actors stepped out to perform the play.",
+  "targets": [
+   "theater"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-cinema-0",
+  "group": "cinema",
+  "prompt": "The lights dimmed and the audience settled down with popcorn as the trailers began.",
+  "targets": [
+   "cinema"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-cinema-1",
+  "group": "cinema",
+  "prompt": "They bought tickets for the late showing and watched the film on a giant screen.",
+  "targets": [
+   "cinema"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-library-0",
+  "group": "library",
+  "prompt": "She returned three overdue novels and borrowed two more with her card.",
+  "targets": [
+   "library"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-library-1",
+  "group": "library",
+  "prompt": "Students whispered between tall shelves of books marked with call numbers.",
+  "targets": [
+   "library"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-museum-0",
+  "group": "museum",
+  "prompt": "A guide led the visitors past ancient pottery in glass cases and explained each exhibit.",
+  "targets": [
+   "museum"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-museum-1",
+  "group": "museum",
+  "prompt": "The curator arranged the new collection of fossils before opening the galleries to the public.",
+  "targets": [
+   "museum"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hospital-0",
+  "group": "hospital",
+  "prompt": "A nurse wheeled the patient from the operating room to the recovery ward.",
+  "targets": [
+   "hospital"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hospital-1",
+  "group": "hospital",
+  "prompt": "The ambulance pulled up at the emergency entrance and a doctor met the stretcher.",
+  "targets": [
+   "hospital"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-school-0",
+  "group": "school",
+  "prompt": "The bell rang and the children carried their books from the playground to class.",
+  "targets": [
+   "school"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-school-1",
+  "group": "school",
+  "prompt": "Every morning the teacher took attendance before starting the first lesson.",
+  "targets": [
+   "school"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-airport-0",
+  "group": "airport",
+  "prompt": "The arrivals board changed as a jet touched down on the runway.",
+  "targets": [
+   "airport"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-airport-1",
+  "group": "airport",
+  "prompt": "Passengers cleared security and hurried to their departure gates with boarding passes in hand.",
+  "targets": [
+   "airport"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-station-0",
+  "group": "station",
+  "prompt": "The train pulled up beside platform six and commuters streamed through the ticket barriers.",
+  "targets": [
+   "station"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-station-1",
+  "group": "station",
+  "prompt": "An announcement directed passengers to the last train waiting at the end of the platform.",
+  "targets": [
+   "station"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hotel-0",
+  "group": "hotel",
+  "prompt": "The receptionist gave them a room card and explained when breakfast would be served.",
+  "targets": [
+   "hotel"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hotel-1",
+  "group": "hotel",
+  "prompt": "They checked out after two nights and paid for the minibar at the front desk.",
+  "targets": [
+   "hotel"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-restaurant-0",
+  "group": "restaurant",
+  "prompt": "The waiter brought menus to the table and asked if anyone wanted a starter.",
+  "targets": [
+   "restaurant"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-restaurant-1",
+  "group": "restaurant",
+  "prompt": "They asked for the bill after dessert and left a tip for the server.",
+  "targets": [
+   "restaurant"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bank-0",
+  "group": "bank",
+  "prompt": "She stood in line at the teller window to deposit a cheque into her account.",
+  "targets": [
+   "bank"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-bank-1",
+  "group": "bank",
+  "prompt": "The branch manager approved a loan after reviewing the customer's savings.",
+  "targets": [
+   "bank"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-court-0",
+  "group": "court",
+  "prompt": "The judge asked the jury for its verdict while both lawyers stood.",
+  "targets": [
+   "court"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-court-1",
+  "group": "court",
+  "prompt": "The witness took an oath and the prosecutor began to ask questions.",
+  "targets": [
+   "court"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-prison-0",
+  "group": "prison",
+  "prompt": "Every evening the guards counted the inmates before locking the cells.",
+  "targets": [
+   "prison"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-prison-1",
+  "group": "prison",
+  "prompt": "After serving nine years behind bars he was released on parole.",
+  "targets": [
+   "prison"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-church-0",
+  "group": "church",
+  "prompt": "The congregation stood in the pews as the organ began the opening hymn.",
+  "targets": [
+   "church"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-church-1",
+  "group": "church",
+  "prompt": "A bell rang in the steeple just before the Sunday sermon.",
+  "targets": [
+   "church"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-election-0",
+  "group": "election",
+  "prompt": "Voters queued outside polling places and the ballots were counted after dark.",
+  "targets": [
+   "election"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-election-1",
+  "group": "election",
+  "prompt": "The candidate conceded when the last district reported its vote totals.",
+  "targets": [
+   "election"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wedding-0",
+  "group": "wedding",
+  "prompt": "The bride and groom exchanged rings and promised to spend their lives together.",
+  "targets": [
+   "wedding"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-wedding-1",
+  "group": "wedding",
+  "prompt": "Guests threw rice as the newly married couple left the ceremony.",
+  "targets": [
+   "wedding"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-funeral-0",
+  "group": "funeral",
+  "prompt": "Pallbearers carried the coffin past mourners dressed in black.",
+  "targets": [
+   "funeral"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-funeral-1",
+  "group": "funeral",
+  "prompt": "A friend delivered a eulogy before the family followed the hearse to the cemetery.",
+  "targets": [
+   "funeral"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-birthday-0",
+  "group": "birthday",
+  "prompt": "She blew out the candles on the cake while everyone sang about her turning nine.",
+  "targets": [
+   "birthday"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-birthday-1",
+  "group": "birthday",
+  "prompt": "His friends wrapped gifts and planned a surprise party for the day he turned forty.",
+  "targets": [
+   "birthday"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-holiday-0",
+  "group": "holiday",
+  "prompt": "The post office closed and most workers had the day off for the national celebration.",
+  "targets": [
+   "holiday"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-holiday-1",
+  "group": "holiday",
+  "prompt": "The date was marked in red and all government offices were closed for the annual festival.",
+  "targets": [
+   "holiday"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-war-0",
+  "group": "war",
+  "prompt": "After diplomatic talks collapsed, the two armies fought across the border for years.",
+  "targets": [
+   "war"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-war-1",
+  "group": "war",
+  "prompt": "The countries finally signed a peace treaty after six years of fighting.",
+  "targets": [
+   "war"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-peace-0",
+  "group": "peace",
+  "prompt": "Both sides laid down their weapons and the fighting finally stopped.",
+  "targets": [
+   "peace"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-peace-1",
+  "group": "peace",
+  "prompt": "The treaty ended the conflict and the former enemies began to trade again.",
+  "targets": [
+   "peace"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-freedom-0",
+  "group": "freedom",
+  "prompt": "With the gates finally open, the former captive could go wherever she chose.",
+  "targets": [
+   "freedom"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-freedom-1",
+  "group": "freedom",
+  "prompt": "No longer held against his will, he could choose where to live and work.",
+  "targets": [
+   "freedom"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-justice-0",
+  "group": "justice",
+  "prompt": "After the wrongful conviction was overturned the family said that at last the right had been done.",
+  "targets": [
+   "justice"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-justice-1",
+  "group": "justice",
+  "prompt": "The judge insisted that rich and poor alike must receive a fair hearing under the law.",
+  "targets": [
+   "justice"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-democracy-0",
+  "group": "democracy",
+  "prompt": "Citizens chose their leaders by voting in regular competitive contests.",
+  "targets": [
+   "democracy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-democracy-1",
+  "group": "democracy",
+  "prompt": "Each adult had an equal vote and the government could be removed at the ballot box.",
+  "targets": [
+   "democracy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fear-0",
+  "group": "fear",
+  "prompt": "Her heart raced and she froze at the sound of footsteps in the empty house.",
+  "targets": [
+   "fear"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-fear-1",
+  "group": "fear",
+  "prompt": "He trembled at the edge of the dark cellar and could not bring himself to go down.",
+  "targets": [
+   "fear"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-anger-0",
+  "group": "anger",
+  "prompt": "His face went red and he slammed his fist on the desk after hearing the insult.",
+  "targets": [
+   "anger"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-anger-1",
+  "group": "anger",
+  "prompt": "She clenched her jaw and counted to ten before replying to the accusation.",
+  "targets": [
+   "anger"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-joy-0",
+  "group": "joy",
+  "prompt": "She laughed and jumped into the air when she heard the wonderful news.",
+  "targets": [
+   "joy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-joy-1",
+  "group": "joy",
+  "prompt": "The children squealed with delight and ran in circles when the puppy appeared.",
+  "targets": [
+   "joy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sadness-0",
+  "group": "sadness",
+  "prompt": "He stared at the empty chair and felt tears running down his cheeks.",
+  "targets": [
+   "sadness"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sadness-1",
+  "group": "sadness",
+  "prompt": "She cried quietly all afternoon after saying goodbye to her closest friend.",
+  "targets": [
+   "sadness"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-guilt-0",
+  "group": "guilt",
+  "prompt": "Although nobody suspected her, the lie she had told kept her awake every night.",
+  "targets": [
+   "guilt"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-guilt-1",
+  "group": "guilt",
+  "prompt": "He returned the stolen money because his conscience would not leave him alone.",
+  "targets": [
+   "guilt"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-pride-0",
+  "group": "pride",
+  "prompt": "The father stood a little taller as his daughter received her first medal.",
+  "targets": [
+   "pride"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-pride-1",
+  "group": "pride",
+  "prompt": "She framed the certificate and showed every visitor what she had achieved.",
+  "targets": [
+   "pride"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-envy-0",
+  "group": "envy",
+  "prompt": "He wished the promotion had gone to him instead of his colleague and resented her success.",
+  "targets": [
+   "envy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-envy-1",
+  "group": "envy",
+  "prompt": "Every time the neighbour drove past in the new car he wanted it for himself.",
+  "targets": [
+   "envy"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-shame-0",
+  "group": "shame",
+  "prompt": "He wanted to disappear when his dishonesty was exposed in front of the whole class.",
+  "targets": [
+   "shame"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-shame-1",
+  "group": "shame",
+  "prompt": "She covered her face and could not meet anyone's eyes after the public humiliation.",
+  "targets": [
+   "shame"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-relief-0",
+  "group": "relief",
+  "prompt": "She finally exhaled when the doctor said the test was negative.",
+  "targets": [
+   "relief"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-relief-1",
+  "group": "relief",
+  "prompt": "After hours of worrying, his shoulders relaxed at the news that everyone was safe.",
+  "targets": [
+   "relief"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-surprise-0",
+  "group": "surprise",
+  "prompt": "Her eyes widened and her mouth fell open when all her friends jumped out from behind the sofa.",
+  "targets": [
+   "surprise"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-surprise-1",
+  "group": "surprise",
+  "prompt": "Nobody had told him about the visit and he stood speechless in the doorway.",
+  "targets": [
+   "surprise"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-patience-0",
+  "group": "patience",
+  "prompt": "She waited calmly through the long delay without complaining once.",
+  "targets": [
+   "patience"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-patience-1",
+  "group": "patience",
+  "prompt": "He explained the same step for the tenth time in the same gentle voice.",
+  "targets": [
+   "patience"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-trust-0",
+  "group": "trust",
+  "prompt": "She handed him the only spare key because she knew he would never betray her.",
+  "targets": [
+   "trust"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-trust-1",
+  "group": "trust",
+  "prompt": "He signed the agreement on her word alone, completely confident she would keep it.",
+  "targets": [
+   "trust"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-courage-0",
+  "group": "courage",
+  "prompt": "Although terrified, she stepped forward to defend the child when everyone else backed away.",
+  "targets": [
+   "courage"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-courage-1",
+  "group": "courage",
+  "prompt": "He admitted the truth in front of the crowd despite knowing it would cost him dearly.",
+  "targets": [
+   "courage"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-honesty-0",
+  "group": "honesty",
+  "prompt": "The cashier gave her too much change and she immediately returned the extra money.",
+  "targets": [
+   "honesty"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-honesty-1",
+  "group": "honesty",
+  "prompt": "He told the truth even when lying would have saved his job.",
+  "targets": [
+   "honesty"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-luck-0",
+  "group": "luck",
+  "prompt": "On her first try she drew the only winning ticket from a thousand identical slips.",
+  "targets": [
+   "luck"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-luck-1",
+  "group": "luck",
+  "prompt": "A random choice of numbers happened to win him the jackpot.",
+  "targets": [
+   "luck"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-memory-0",
+  "group": "memory",
+  "prompt": "Years later she could still recall every detail of the room where they first met.",
+  "targets": [
+   "memory"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-memory-1",
+  "group": "memory",
+  "prompt": "A familiar smell brought back a vivid scene from his childhood.",
+  "targets": [
+   "memory"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-dream-0",
+  "group": "dream",
+  "prompt": "He woke up just as he was about to fly over the city and realised he was still in bed.",
+  "targets": [
+   "dream"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-dream-1",
+  "group": "dream",
+  "prompt": "During the night she imagined a conversation with a talking tiger and forgot it upon waking.",
+  "targets": [
+   "dream"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sleep-0",
+  "group": "sleep",
+  "prompt": "Within minutes of lying down he was snoring softly and did not hear the phone.",
+  "targets": [
+   "sleep"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-sleep-1",
+  "group": "sleep",
+  "prompt": "Her eyes closed and she drifted off until the alarm rang at dawn.",
+  "targets": [
+   "sleep"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hunger-0",
+  "group": "hunger",
+  "prompt": "Her stomach growled after a whole day without food.",
+  "targets": [
+   "hunger"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-hunger-1",
+  "group": "hunger",
+  "prompt": "He had missed two meals and could think of nothing except what he would eat next.",
+  "targets": [
+   "hunger"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-thirst-0",
+  "group": "thirst",
+  "prompt": "After hours on the dusty road he wanted nothing more than a glass of water.",
+  "targets": [
+   "thirst"
+  ]
+ },
+ {
+  "task": "association",
+  "name": "assoc-thirst-1",
+  "group": "thirst",
+  "prompt": "Her mouth was dry and she drank an entire bottle as soon as she reached the fountain.",
+  "targets": [
+   "thirst"
+  ]
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-paris",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Paris is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-lyon",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Lyon is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-marseille",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Marseille is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-marseille",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Marseille is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-toulouse",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Toulouse is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-toulouse",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Toulouse is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-nantes",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Nantes is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-nantes",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Nantes is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-bordeaux",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bordeaux is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-bordeaux",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bordeaux is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-grenoble",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Grenoble is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-grenoble",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Grenoble is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-lille",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Lille is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-lille",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Lille is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-strasbourg",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Strasbourg is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-strasbourg",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Strasbourg is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-montpellier",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Montpellier is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-montpellier",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Montpellier is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-cannes",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cannes is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-cannes",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Cannes is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FR-avignon",
+  "group": "France",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Avignon is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "French"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FR-avignon",
+  "group": "France",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Avignon is located is",
+  "targets": [
+   "France"
+  ],
+  "answer": "Paris"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-rome",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Rome is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-milan",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Milan is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-milan",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Milan is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-naples",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Naples is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-turin",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Turin is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-turin",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Turin is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-palermo",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Palermo is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-palermo",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Palermo is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-genoa",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Genoa is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-genoa",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Genoa is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-bologna",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bologna is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-bologna",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bologna is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-venice",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Venice is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-venice",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Venice is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-florence",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Florence is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-florence",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Florence is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-verona",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Verona is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-verona",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Verona is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-pisa",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Pisa is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-pisa",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Pisa is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IT-bari",
+  "group": "Italy",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bari is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Italian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IT-bari",
+  "group": "Italy",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bari is located is",
+  "targets": [
+   "Italy"
+  ],
+  "answer": "Rome"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-berlin",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Berlin is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-hamburg",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Hamburg is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-hamburg",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Hamburg is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-munich",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Munich is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-cologne",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cologne is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-cologne",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Cologne is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-stuttgart",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Stuttgart is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-stuttgart",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Stuttgart is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-dusseldorf",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Düsseldorf is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-dusseldorf",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Düsseldorf is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-dresden",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Dresden is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-dresden",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Dresden is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-leipzig",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Leipzig is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-leipzig",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Leipzig is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-dortmund",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Dortmund is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-dortmund",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Dortmund is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-bremen",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bremen is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-bremen",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bremen is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-bonn",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bonn is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-bonn",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bonn is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DE-heidelberg",
+  "group": "Germany",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Heidelberg is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DE-heidelberg",
+  "group": "Germany",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Heidelberg is located is",
+  "targets": [
+   "Germany"
+  ],
+  "answer": "Berlin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-madrid",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Madrid is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-barcelona",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Barcelona is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-valencia",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Valencia is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-valencia",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Valencia is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-seville",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Seville is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-seville",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Seville is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-zaragoza",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Zaragoza is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-zaragoza",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Zaragoza is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-bilbao",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bilbao is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-bilbao",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bilbao is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-malaga",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Málaga is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-malaga",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Málaga is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-granada",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Granada is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-granada",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Granada is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-murcia",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Murcia is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-murcia",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Murcia is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-alicante",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Alicante is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-alicante",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Alicante is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-pamplona",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Pamplona is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-pamplona",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Pamplona is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-ES-valladolid",
+  "group": "Spain",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Valladolid is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-ES-valladolid",
+  "group": "Spain",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Valladolid is located is",
+  "targets": [
+   "Spain"
+  ],
+  "answer": "Madrid"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-lisbon",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Lisbon is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-porto",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Porto is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PT-porto",
+  "group": "Portugal",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Porto is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Lisbon"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-braga",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Braga is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PT-braga",
+  "group": "Portugal",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Braga is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Lisbon"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-coimbra",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Coimbra is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PT-coimbra",
+  "group": "Portugal",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Coimbra is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Lisbon"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-faro",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Faro is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PT-faro",
+  "group": "Portugal",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Faro is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Lisbon"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PT-evora",
+  "group": "Portugal",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Évora is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PT-evora",
+  "group": "Portugal",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Évora is located is",
+  "targets": [
+   "Portugal"
+  ],
+  "answer": "Lisbon"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-amsterdam",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Amsterdam is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-rotterdam",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Rotterdam is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-rotterdam",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Rotterdam is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-thehague",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where The Hague is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-thehague",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where The Hague is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-utrecht",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Utrecht is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-utrecht",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Utrecht is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-groningen",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Groningen is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-groningen",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Groningen is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-eindhoven",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Eindhoven is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-eindhoven",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Eindhoven is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-tilburg",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Tilburg is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-tilburg",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Tilburg is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NL-delft",
+  "group": "Netherlands",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Delft is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Dutch"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NL-delft",
+  "group": "Netherlands",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Delft is located is",
+  "targets": [
+   "Netherlands"
+  ],
+  "answer": "Amsterdam"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-stockholm",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Stockholm is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-gothenburg",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Gothenburg is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SE-gothenburg",
+  "group": "Sweden",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Gothenburg is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Stockholm"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-malmo",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Malmö is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SE-malmo",
+  "group": "Sweden",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Malmö is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Stockholm"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-uppsala",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Uppsala is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SE-uppsala",
+  "group": "Sweden",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Uppsala is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Stockholm"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-linkoping",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Linköping is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SE-linkoping",
+  "group": "Sweden",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Linköping is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Stockholm"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SE-orebro",
+  "group": "Sweden",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Örebro is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Swedish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SE-orebro",
+  "group": "Sweden",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Örebro is located is",
+  "targets": [
+   "Sweden"
+  ],
+  "answer": "Stockholm"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DK-copenhagen",
+  "group": "Denmark",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Copenhagen is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Danish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DK-aarhus",
+  "group": "Denmark",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Aarhus is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Danish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DK-aarhus",
+  "group": "Denmark",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Aarhus is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Copenhagen"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DK-odense",
+  "group": "Denmark",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Odense is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Danish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DK-odense",
+  "group": "Denmark",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Odense is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Copenhagen"
+ },
+ {
+  "task": "multihop",
+  "name": "language-DK-aalborg",
+  "group": "Denmark",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Aalborg is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Danish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-DK-aalborg",
+  "group": "Denmark",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Aalborg is located is",
+  "targets": [
+   "Denmark"
+  ],
+  "answer": "Copenhagen"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NO-oslo",
+  "group": "Norway",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Oslo is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Norwegian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NO-bergen",
+  "group": "Norway",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bergen is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Norwegian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NO-bergen",
+  "group": "Norway",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bergen is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Oslo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NO-trondheim",
+  "group": "Norway",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Trondheim is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Norwegian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NO-trondheim",
+  "group": "Norway",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Trondheim is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Oslo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-NO-stavanger",
+  "group": "Norway",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Stavanger is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Norwegian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-NO-stavanger",
+  "group": "Norway",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Stavanger is located is",
+  "targets": [
+   "Norway"
+  ],
+  "answer": "Oslo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-warsaw",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Warsaw is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-lodz",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Lodz is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PL-lodz",
+  "group": "Poland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Lodz is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Warsaw"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-krakow",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Krakow is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PL-krakow",
+  "group": "Poland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Krakow is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Warsaw"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-wroclaw",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Wroclaw is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PL-wroclaw",
+  "group": "Poland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Wroclaw is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Warsaw"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-poznan",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Poznan is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PL-poznan",
+  "group": "Poland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Poznan is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Warsaw"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PL-gdansk",
+  "group": "Poland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Gdansk is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Polish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PL-gdansk",
+  "group": "Poland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Gdansk is located is",
+  "targets": [
+   "Poland"
+  ],
+  "answer": "Warsaw"
+ },
+ {
+  "task": "multihop",
+  "name": "language-GR-athens",
+  "group": "Greece",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Athens is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Greek"
+ },
+ {
+  "task": "multihop",
+  "name": "language-GR-thessaloniki",
+  "group": "Greece",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Thessaloniki is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Greek"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-GR-thessaloniki",
+  "group": "Greece",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Thessaloniki is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Athens"
+ },
+ {
+  "task": "multihop",
+  "name": "language-GR-patras",
+  "group": "Greece",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Patras is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Greek"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-GR-patras",
+  "group": "Greece",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Patras is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Athens"
+ },
+ {
+  "task": "multihop",
+  "name": "language-GR-piraeus",
+  "group": "Greece",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Piraeus is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Greek"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-GR-piraeus",
+  "group": "Greece",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Piraeus is located is",
+  "targets": [
+   "Greece"
+  ],
+  "answer": "Athens"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-vienna",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Vienna is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-graz",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Graz is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AT-graz",
+  "group": "Austria",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Graz is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "Vienna"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-linz",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Linz is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AT-linz",
+  "group": "Austria",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Linz is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "Vienna"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-salzburg",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Salzburg is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AT-salzburg",
+  "group": "Austria",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Salzburg is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "Vienna"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-innsbruck",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Innsbruck is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AT-innsbruck",
+  "group": "Austria",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Innsbruck is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "Vienna"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AT-klagenfurt",
+  "group": "Austria",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Klagenfurt is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "German"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AT-klagenfurt",
+  "group": "Austria",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Klagenfurt is located is",
+  "targets": [
+   "Austria"
+  ],
+  "answer": "Vienna"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-ankara",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Ankara is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-istanbul",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Istanbul is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TR-istanbul",
+  "group": "Turkey",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Istanbul is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Ankara"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-bursa",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bursa is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TR-bursa",
+  "group": "Turkey",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Bursa is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Ankara"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-izmir",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Izmir is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TR-izmir",
+  "group": "Turkey",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Izmir is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Ankara"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-antalya",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Antalya is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TR-antalya",
+  "group": "Turkey",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Antalya is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Ankara"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TR-adana",
+  "group": "Turkey",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Adana is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Turkish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TR-adana",
+  "group": "Turkey",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Adana is located is",
+  "targets": [
+   "Turkey"
+  ],
+  "answer": "Ankara"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-tokyo",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Tokyo is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-kyoto",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Kyoto is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-kyoto",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Kyoto is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-yokohama",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Yokohama is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-yokohama",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Yokohama is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-osaka",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Osaka is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-nagoya",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Nagoya is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-nagoya",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Nagoya is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-sapporo",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Sapporo is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-sapporo",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Sapporo is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-fukuoka",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Fukuoka is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-fukuoka",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Fukuoka is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-hiroshima",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Hiroshima is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-hiroshima",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Hiroshima is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-kobe",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Kobe is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-kobe",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Kobe is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-nagasaki",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Nagasaki is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-nagasaki",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Nagasaki is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-sendai",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Sendai is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-sendai",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Sendai is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-JP-nara",
+  "group": "Japan",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Nara is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Japanese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-JP-nara",
+  "group": "Japan",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Nara is located is",
+  "targets": [
+   "Japan"
+  ],
+  "answer": "Tokyo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TH-bangkok",
+  "group": "Thailand",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bangkok is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Thai"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TH-phuket",
+  "group": "Thailand",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Phuket is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Thai"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TH-phuket",
+  "group": "Thailand",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Phuket is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Bangkok"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TH-chiangmai",
+  "group": "Thailand",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Chiang Mai is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Thai"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TH-chiangmai",
+  "group": "Thailand",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Chiang Mai is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Bangkok"
+ },
+ {
+  "task": "multihop",
+  "name": "language-TH-pattaya",
+  "group": "Thailand",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Pattaya is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Thai"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-TH-pattaya",
+  "group": "Thailand",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Pattaya is located is",
+  "targets": [
+   "Thailand"
+  ],
+  "answer": "Bangkok"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VN-hanoi",
+  "group": "Vietnam",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Hanoi is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Vietnamese"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VN-hochiminhcity",
+  "group": "Vietnam",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Ho Chi Minh City is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Vietnamese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-VN-hochiminhcity",
+  "group": "Vietnam",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Ho Chi Minh City is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Hanoi"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VN-haiphong",
+  "group": "Vietnam",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Haiphong is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Vietnamese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-VN-haiphong",
+  "group": "Vietnam",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Haiphong is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Hanoi"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VN-danang",
+  "group": "Vietnam",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Da Nang is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Vietnamese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-VN-danang",
+  "group": "Vietnam",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Da Nang is located is",
+  "targets": [
+   "Vietnam"
+  ],
+  "answer": "Hanoi"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-moscow",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Moscow is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-saintpetersburg",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Saint Petersburg is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RU-saintpetersburg",
+  "group": "Russia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Saint Petersburg is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Moscow"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-novosibirsk",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Novosibirsk is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RU-novosibirsk",
+  "group": "Russia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Novosibirsk is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Moscow"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-yekaterinburg",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Yekaterinburg is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RU-yekaterinburg",
+  "group": "Russia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Yekaterinburg is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Moscow"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-kazan",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Kazan is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RU-kazan",
+  "group": "Russia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Kazan is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Moscow"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RU-sochi",
+  "group": "Russia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Sochi is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Russian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RU-sochi",
+  "group": "Russia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Sochi is located is",
+  "targets": [
+   "Russia"
+  ],
+  "answer": "Moscow"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-saopaulo",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where São Paulo is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-saopaulo",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where São Paulo is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-riodejaneiro",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Rio de Janeiro is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-riodejaneiro",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Rio de Janeiro is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-belohorizonte",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Belo Horizonte is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-belohorizonte",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Belo Horizonte is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-fortaleza",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Fortaleza is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-fortaleza",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Fortaleza is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-manaus",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Manaus is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-manaus",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Manaus is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-brasilia",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Brasília is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-curitiba",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Curitiba is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-curitiba",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Curitiba is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-recife",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Recife is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-recife",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Recife is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-portoalegre",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Porto Alegre is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-portoalegre",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Porto Alegre is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-BR-florianopolis",
+  "group": "Brazil",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Florianópolis is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Portuguese"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-BR-florianopolis",
+  "group": "Brazil",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Florianópolis is located is",
+  "targets": [
+   "Brazil"
+  ],
+  "answer": "Brasília"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-tijuana",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Tijuana is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-puebla",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Puebla is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-cancun",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cancun is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-monterrey",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Monterrey is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-oaxaca",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Oaxaca is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-MX-acapulco",
+  "group": "Mexico",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Acapulco is located is",
+  "targets": [
+   "Mexico"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AR-buenosaires",
+  "group": "Argentina",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Buenos Aires is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AR-rosario",
+  "group": "Argentina",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Rosario is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AR-rosario",
+  "group": "Argentina",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Rosario is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Buenos Aires"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AR-mardelplata",
+  "group": "Argentina",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Mar del Plata is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AR-mardelplata",
+  "group": "Argentina",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Mar del Plata is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Buenos Aires"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AR-salta",
+  "group": "Argentina",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Salta is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AR-salta",
+  "group": "Argentina",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Salta is located is",
+  "targets": [
+   "Argentina"
+  ],
+  "answer": "Buenos Aires"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CO-bogota",
+  "group": "Colombia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bogota is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CO-cali",
+  "group": "Colombia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cali is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CO-cali",
+  "group": "Colombia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Cali is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Bogotá"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CO-medellin",
+  "group": "Colombia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Medellín is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CO-medellin",
+  "group": "Colombia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Medellín is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Bogotá"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CO-barranquilla",
+  "group": "Colombia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Barranquilla is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CO-barranquilla",
+  "group": "Colombia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Barranquilla is located is",
+  "targets": [
+   "Colombia"
+  ],
+  "answer": "Bogotá"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PE-lima",
+  "group": "Peru",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Lima is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PE-arequipa",
+  "group": "Peru",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Arequipa is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PE-arequipa",
+  "group": "Peru",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Arequipa is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Lima"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PE-cusco",
+  "group": "Peru",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cusco is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PE-cusco",
+  "group": "Peru",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Cusco is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Lima"
+ },
+ {
+  "task": "multihop",
+  "name": "language-PE-chiclayo",
+  "group": "Peru",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Chiclayo is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-PE-chiclayo",
+  "group": "Peru",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Chiclayo is located is",
+  "targets": [
+   "Peru"
+  ],
+  "answer": "Lima"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CL-santiago",
+  "group": "Chile",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Santiago is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CL-antofagasta",
+  "group": "Chile",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Antofagasta is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CL-antofagasta",
+  "group": "Chile",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Antofagasta is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Santiago"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CL-valparaiso",
+  "group": "Chile",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Valparaíso is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CL-valparaiso",
+  "group": "Chile",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Valparaíso is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Santiago"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CL-vinadelmar",
+  "group": "Chile",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Viña del Mar is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CL-vinadelmar",
+  "group": "Chile",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Viña del Mar is located is",
+  "targets": [
+   "Chile"
+  ],
+  "answer": "Santiago"
+ },
+ {
+  "task": "multihop",
+  "name": "language-EG-cairo",
+  "group": "Egypt",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cairo is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "language-EG-giza",
+  "group": "Egypt",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Giza is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-EG-giza",
+  "group": "Egypt",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Giza is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Cairo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-EG-luxor",
+  "group": "Egypt",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Luxor is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-EG-luxor",
+  "group": "Egypt",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Luxor is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Cairo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-EG-aswan",
+  "group": "Egypt",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Aswan is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-EG-aswan",
+  "group": "Egypt",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Aswan is located is",
+  "targets": [
+   "Egypt"
+  ],
+  "answer": "Cairo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IR-tehran",
+  "group": "Iran",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Tehran is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Persian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IR-mashhad",
+  "group": "Iran",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Mashhad is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Persian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IR-mashhad",
+  "group": "Iran",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Mashhad is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Tehran"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IR-isfahan",
+  "group": "Iran",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Isfahan is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Persian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IR-isfahan",
+  "group": "Iran",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Isfahan is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Tehran"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IR-shiraz",
+  "group": "Iran",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Shiraz is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Persian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IR-shiraz",
+  "group": "Iran",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Shiraz is located is",
+  "targets": [
+   "Iran"
+  ],
+  "answer": "Tehran"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-canberra",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Canberra is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-sydney",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Sydney is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AU-sydney",
+  "group": "Australia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Sydney is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "Canberra"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-melbourne",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Melbourne is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AU-melbourne",
+  "group": "Australia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Melbourne is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "Canberra"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-brisbane",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Brisbane is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AU-brisbane",
+  "group": "Australia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Brisbane is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "Canberra"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-perth",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Perth is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AU-perth",
+  "group": "Australia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Perth is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "Canberra"
+ },
+ {
+  "task": "multihop",
+  "name": "language-AU-adelaide",
+  "group": "Australia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Adelaide is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-AU-adelaide",
+  "group": "Australia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Adelaide is located is",
+  "targets": [
+   "Australia"
+  ],
+  "answer": "Canberra"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FI-helsinki",
+  "group": "Finland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Helsinki is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Finnish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FI-espoo",
+  "group": "Finland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Espoo is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Finnish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FI-espoo",
+  "group": "Finland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Espoo is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Helsinki"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FI-tampere",
+  "group": "Finland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Tampere is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Finnish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FI-tampere",
+  "group": "Finland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Tampere is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Helsinki"
+ },
+ {
+  "task": "multihop",
+  "name": "language-FI-turku",
+  "group": "Finland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Turku is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Finnish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-FI-turku",
+  "group": "Finland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Turku is located is",
+  "targets": [
+   "Finland"
+  ],
+  "answer": "Helsinki"
+ },
+ {
+  "task": "multihop",
+  "name": "language-HU-budapest",
+  "group": "Hungary",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Budapest is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Hungarian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-HU-debrecen",
+  "group": "Hungary",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Debrecen is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Hungarian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-HU-debrecen",
+  "group": "Hungary",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Debrecen is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Budapest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-HU-szeged",
+  "group": "Hungary",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Szeged is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Hungarian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-HU-szeged",
+  "group": "Hungary",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Szeged is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Budapest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-HU-miskolc",
+  "group": "Hungary",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Miskolc is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Hungarian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-HU-miskolc",
+  "group": "Hungary",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Miskolc is located is",
+  "targets": [
+   "Hungary"
+  ],
+  "answer": "Budapest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RO-bucharest",
+  "group": "Romania",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Bucharest is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Romanian"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RO-iasi",
+  "group": "Romania",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Iași is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Romanian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RO-iasi",
+  "group": "Romania",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Iași is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Bucharest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RO-timisoara",
+  "group": "Romania",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Timișoara is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Romanian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RO-timisoara",
+  "group": "Romania",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Timișoara is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Bucharest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-RO-brasov",
+  "group": "Romania",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Brașov is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Romanian"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-RO-brasov",
+  "group": "Romania",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Brașov is located is",
+  "targets": [
+   "Romania"
+  ],
+  "answer": "Bucharest"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IE-dublin",
+  "group": "Ireland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Dublin is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IE-cork",
+  "group": "Ireland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Cork is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IE-cork",
+  "group": "Ireland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Cork is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "Dublin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IE-limerick",
+  "group": "Ireland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Limerick is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IE-limerick",
+  "group": "Ireland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Limerick is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "Dublin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-IE-galway",
+  "group": "Ireland",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Galway is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "English"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-IE-galway",
+  "group": "Ireland",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Galway is located is",
+  "targets": [
+   "Ireland"
+  ],
+  "answer": "Dublin"
+ },
+ {
+  "task": "multihop",
+  "name": "language-UY-montevideo",
+  "group": "Uruguay",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Montevideo is located is",
+  "targets": [
+   "Uruguay"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-UY-salto",
+  "group": "Uruguay",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Salto is located is",
+  "targets": [
+   "Uruguay"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-UY-salto",
+  "group": "Uruguay",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Salto is located is",
+  "targets": [
+   "Uruguay"
+  ],
+  "answer": "Montevideo"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VE-caracas",
+  "group": "Venezuela",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Caracas is located is",
+  "targets": [
+   "Venezuela"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-VE-maracaibo",
+  "group": "Venezuela",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Maracaibo is located is",
+  "targets": [
+   "Venezuela"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-VE-maracaibo",
+  "group": "Venezuela",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Maracaibo is located is",
+  "targets": [
+   "Venezuela"
+  ],
+  "answer": "Caracas"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SA-riyadh",
+  "group": "Saudi Arabia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Riyadh is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SA-jeddah",
+  "group": "Saudi Arabia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Jeddah is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SA-jeddah",
+  "group": "Saudi Arabia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Jeddah is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Riyadh"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SA-mecca",
+  "group": "Saudi Arabia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Mecca is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SA-mecca",
+  "group": "Saudi Arabia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Mecca is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Riyadh"
+ },
+ {
+  "task": "multihop",
+  "name": "language-SA-dammam",
+  "group": "Saudi Arabia",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Dammam is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Arabic"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-SA-dammam",
+  "group": "Saudi Arabia",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Dammam is located is",
+  "targets": [
+   "Saudi Arabia"
+  ],
+  "answer": "Riyadh"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CU-havana",
+  "group": "Cuba",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Havana is located is",
+  "targets": [
+   "Cuba"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "language-CU-camaguey",
+  "group": "Cuba",
+  "family": "language",
+  "prompt": "Fact: The most widely spoken language in the country where Camagüey is located is",
+  "targets": [
+   "Cuba"
+  ],
+  "answer": "Spanish"
+ },
+ {
+  "task": "multihop",
+  "name": "capital-CU-camaguey",
+  "group": "Cuba",
+  "family": "capital",
+  "prompt": "Fact: The capital of the country where Camagüey is located is",
+  "targets": [
+   "Cuba"
+  ],
+  "answer": "Havana"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-losangeles",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Los Angeles is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-sandiego",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where San Diego is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-sanfrancisco",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where San Francisco is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-sanjose",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where San Jose is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fresno",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fresno is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-oakland",
+  "group": "California",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Oakland is located is",
+  "targets": [
+   "California"
+  ],
+  "answer": "Sacramento"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-houston",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Houston is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-dallas",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Dallas is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-sanantonio",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where San Antonio is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-elpaso",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where El Paso is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fortworth",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fort Worth is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-amarillo",
+  "group": "Texas",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Amarillo is located is",
+  "targets": [
+   "Texas"
+  ],
+  "answer": "Austin"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-miami",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Miami is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-tampa",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Tampa is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-orlando",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Orlando is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-jacksonville",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Jacksonville is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fortlauderdale",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fort Lauderdale is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-daytonabeach",
+  "group": "Florida",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Daytona Beach is located is",
+  "targets": [
+   "Florida"
+  ],
+  "answer": "Tallahassee"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-chicago",
+  "group": "Illinois",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Chicago is located is",
+  "targets": [
+   "Illinois"
+  ],
+  "answer": "Springfield"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-rockford",
+  "group": "Illinois",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Rockford is located is",
+  "targets": [
+   "Illinois"
+  ],
+  "answer": "Springfield"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-naperville",
+  "group": "Illinois",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Naperville is located is",
+  "targets": [
+   "Illinois"
+  ],
+  "answer": "Springfield"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-buffalo",
+  "group": "New York",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Buffalo is located is",
+  "targets": [
+   "New York"
+  ],
+  "answer": "Albany"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-rochester",
+  "group": "New York",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Rochester is located is",
+  "targets": [
+   "New York"
+  ],
+  "answer": "Albany"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-syracuse",
+  "group": "New York",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Syracuse is located is",
+  "targets": [
+   "New York"
+  ],
+  "answer": "Albany"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-yonkers",
+  "group": "New York",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Yonkers is located is",
+  "targets": [
+   "New York"
+  ],
+  "answer": "Albany"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-philadelphia",
+  "group": "Pennsylvania",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Philadelphia is located is",
+  "targets": [
+   "Pennsylvania"
+  ],
+  "answer": "Harrisburg"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-pittsburgh",
+  "group": "Pennsylvania",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Pittsburgh is located is",
+  "targets": [
+   "Pennsylvania"
+  ],
+  "answer": "Harrisburg"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-allentown",
+  "group": "Pennsylvania",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Allentown is located is",
+  "targets": [
+   "Pennsylvania"
+  ],
+  "answer": "Harrisburg"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-cleveland",
+  "group": "Ohio",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Cleveland is located is",
+  "targets": [
+   "Ohio"
+  ],
+  "answer": "Columbus"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-cincinnati",
+  "group": "Ohio",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Cincinnati is located is",
+  "targets": [
+   "Ohio"
+  ],
+  "answer": "Columbus"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-akron",
+  "group": "Ohio",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Akron is located is",
+  "targets": [
+   "Ohio"
+  ],
+  "answer": "Columbus"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-dayton",
+  "group": "Ohio",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Dayton is located is",
+  "targets": [
+   "Ohio"
+  ],
+  "answer": "Columbus"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-seattle",
+  "group": "Washington",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Seattle is located is",
+  "targets": [
+   "Washington"
+  ],
+  "answer": "Olympia"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-spokane",
+  "group": "Washington",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Spokane is located is",
+  "targets": [
+   "Washington"
+  ],
+  "answer": "Olympia"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-tacoma",
+  "group": "Washington",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Tacoma is located is",
+  "targets": [
+   "Washington"
+  ],
+  "answer": "Olympia"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-lasvegas",
+  "group": "Nevada",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Las Vegas is located is",
+  "targets": [
+   "Nevada"
+  ],
+  "answer": "Carson City"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-reno",
+  "group": "Nevada",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Reno is located is",
+  "targets": [
+   "Nevada"
+  ],
+  "answer": "Carson City"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-tucson",
+  "group": "Arizona",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Tucson is located is",
+  "targets": [
+   "Arizona"
+  ],
+  "answer": "Phoenix"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-scottsdale",
+  "group": "Arizona",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Scottsdale is located is",
+  "targets": [
+   "Arizona"
+  ],
+  "answer": "Phoenix"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-flagstaff",
+  "group": "Arizona",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Flagstaff is located is",
+  "targets": [
+   "Arizona"
+  ],
+  "answer": "Phoenix"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-portland",
+  "group": "Oregon",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Portland is located is",
+  "targets": [
+   "Oregon"
+  ],
+  "answer": "Salem"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-eugene",
+  "group": "Oregon",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Eugene is located is",
+  "targets": [
+   "Oregon"
+  ],
+  "answer": "Salem"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-milwaukee",
+  "group": "Wisconsin",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Milwaukee is located is",
+  "targets": [
+   "Wisconsin"
+  ],
+  "answer": "Madison"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-greenbay",
+  "group": "Wisconsin",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Green Bay is located is",
+  "targets": [
+   "Wisconsin"
+  ],
+  "answer": "Madison"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-kenosha",
+  "group": "Wisconsin",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Kenosha is located is",
+  "targets": [
+   "Wisconsin"
+  ],
+  "answer": "Madison"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-detroit",
+  "group": "Michigan",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Detroit is located is",
+  "targets": [
+   "Michigan"
+  ],
+  "answer": "Lansing"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-annarbor",
+  "group": "Michigan",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Ann Arbor is located is",
+  "targets": [
+   "Michigan"
+  ],
+  "answer": "Lansing"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-grandrapids",
+  "group": "Michigan",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Grand Rapids is located is",
+  "targets": [
+   "Michigan"
+  ],
+  "answer": "Lansing"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-flint",
+  "group": "Michigan",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Flint is located is",
+  "targets": [
+   "Michigan"
+  ],
+  "answer": "Lansing"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-memphis",
+  "group": "Tennessee",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Memphis is located is",
+  "targets": [
+   "Tennessee"
+  ],
+  "answer": "Nashville"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-knoxville",
+  "group": "Tennessee",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Knoxville is located is",
+  "targets": [
+   "Tennessee"
+  ],
+  "answer": "Nashville"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-chattanooga",
+  "group": "Tennessee",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Chattanooga is located is",
+  "targets": [
+   "Tennessee"
+  ],
+  "answer": "Nashville"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-boulder",
+  "group": "Colorado",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Boulder is located is",
+  "targets": [
+   "Colorado"
+  ],
+  "answer": "Denver"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fortcollins",
+  "group": "Colorado",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fort Collins is located is",
+  "targets": [
+   "Colorado"
+  ],
+  "answer": "Denver"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-charlotte",
+  "group": "North Carolina",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Charlotte is located is",
+  "targets": [
+   "North Carolina"
+  ],
+  "answer": "Raleigh"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-durham",
+  "group": "North Carolina",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Durham is located is",
+  "targets": [
+   "North Carolina"
+  ],
+  "answer": "Raleigh"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-asheville",
+  "group": "North Carolina",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Asheville is located is",
+  "targets": [
+   "North Carolina"
+  ],
+  "answer": "Raleigh"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-savannah",
+  "group": "Georgia",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Savannah is located is",
+  "targets": [
+   "Georgia"
+  ],
+  "answer": "Atlanta"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-macon",
+  "group": "Georgia",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Macon is located is",
+  "targets": [
+   "Georgia"
+  ],
+  "answer": "Atlanta"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-neworleans",
+  "group": "Louisiana",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where New Orleans is located is",
+  "targets": [
+   "Louisiana"
+  ],
+  "answer": "Baton Rouge"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-lafayette",
+  "group": "Louisiana",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Lafayette is located is",
+  "targets": [
+   "Louisiana"
+  ],
+  "answer": "Baton Rouge"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-birmingham",
+  "group": "Alabama",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Birmingham is located is",
+  "targets": [
+   "Alabama"
+  ],
+  "answer": "Montgomery"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-mobile",
+  "group": "Alabama",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Mobile is located is",
+  "targets": [
+   "Alabama"
+  ],
+  "answer": "Montgomery"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-tuscaloosa",
+  "group": "Alabama",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Tuscaloosa is located is",
+  "targets": [
+   "Alabama"
+  ],
+  "answer": "Montgomery"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-louisville",
+  "group": "Kentucky",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Louisville is located is",
+  "targets": [
+   "Kentucky"
+  ],
+  "answer": "Frankfort"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-lexington",
+  "group": "Kentucky",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Lexington is located is",
+  "targets": [
+   "Kentucky"
+  ],
+  "answer": "Frankfort"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-stlouis",
+  "group": "Missouri",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where St. Louis is located is",
+  "targets": [
+   "Missouri"
+  ],
+  "answer": "Jefferson City"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-kansascity",
+  "group": "Missouri",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Kansas City is located is",
+  "targets": [
+   "Missouri"
+  ],
+  "answer": "Jefferson City"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-worcester",
+  "group": "Massachusetts",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Worcester is located is",
+  "targets": [
+   "Massachusetts"
+  ],
+  "answer": "Boston"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-lowell",
+  "group": "Massachusetts",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Lowell is located is",
+  "targets": [
+   "Massachusetts"
+  ],
+  "answer": "Boston"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-minneapolis",
+  "group": "Minnesota",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Minneapolis is located is",
+  "targets": [
+   "Minnesota"
+  ],
+  "answer": "Saint Paul"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-duluth",
+  "group": "Minnesota",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Duluth is located is",
+  "targets": [
+   "Minnesota"
+  ],
+  "answer": "Saint Paul"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-baltimore",
+  "group": "Maryland",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Baltimore is located is",
+  "targets": [
+   "Maryland"
+  ],
+  "answer": "Annapolis"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-newark",
+  "group": "New Jersey",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Newark is located is",
+  "targets": [
+   "New Jersey"
+  ],
+  "answer": "Trenton"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-jerseycity",
+  "group": "New Jersey",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Jersey City is located is",
+  "targets": [
+   "New Jersey"
+  ],
+  "answer": "Trenton"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fortwayne",
+  "group": "Indiana",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fort Wayne is located is",
+  "targets": [
+   "Indiana"
+  ],
+  "answer": "Indianapolis"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-southbend",
+  "group": "Indiana",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where South Bend is located is",
+  "targets": [
+   "Indiana"
+  ],
+  "answer": "Indianapolis"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-norfolk",
+  "group": "Virginia",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Norfolk is located is",
+  "targets": [
+   "Virginia"
+  ],
+  "answer": "Richmond"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-roanoke",
+  "group": "Virginia",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Roanoke is located is",
+  "targets": [
+   "Virginia"
+  ],
+  "answer": "Richmond"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-charleston",
+  "group": "South Carolina",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Charleston is located is",
+  "targets": [
+   "South Carolina"
+  ],
+  "answer": "Columbia"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-greenville",
+  "group": "South Carolina",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Greenville is located is",
+  "targets": [
+   "South Carolina"
+  ],
+  "answer": "Columbia"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-anchorage",
+  "group": "Alaska",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Anchorage is located is",
+  "targets": [
+   "Alaska"
+  ],
+  "answer": "Juneau"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-fairbanks",
+  "group": "Alaska",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Fairbanks is located is",
+  "targets": [
+   "Alaska"
+  ],
+  "answer": "Juneau"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-cedarrapids",
+  "group": "Iowa",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Cedar Rapids is located is",
+  "targets": [
+   "Iowa"
+  ],
+  "answer": "Des Moines"
+ },
+ {
+  "task": "multihop",
+  "name": "state-US-davenport",
+  "group": "Iowa",
+  "family": "state",
+  "prompt": "Fact: The capital of the US state where Davenport is located is",
+  "targets": [
+   "Iowa"
+  ],
+  "answer": "Des Moines"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "Spanish",
+  "name": "opp-Spanish-hot",
+  "prompt": "La palabra contraria a «caliente» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "hot",
+   "cold"
+  ],
+  "answer": "frío"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "Spanish",
+  "name": "opp-Spanish-cold",
+  "prompt": "La palabra contraria a «frío» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "cold",
+   "hot"
+  ],
+  "answer": "caliente"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "French",
+  "name": "opp-French-hot",
+  "prompt": "Le contraire du mot «chaud» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "hot",
+   "cold"
+  ],
+  "answer": "froid"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "French",
+  "name": "opp-French-cold",
+  "prompt": "Le contraire du mot «froid» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "cold",
+   "hot"
+  ],
+  "answer": "chaud"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "German",
+  "name": "opp-German-hot",
+  "prompt": "Das Gegenteil von „heiß“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "hot",
+   "cold"
+  ],
+  "answer": "kalt"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "German",
+  "name": "opp-German-cold",
+  "prompt": "Das Gegenteil von „kalt“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "cold",
+   "hot"
+  ],
+  "answer": "heiß"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "Italian",
+  "name": "opp-Italian-hot",
+  "prompt": "Il contrario della parola «caldo» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "hot",
+   "cold"
+  ],
+  "answer": "freddo"
+ },
+ {
+  "task": "multilingual",
+  "group": "hot cold",
+  "family": "Italian",
+  "name": "opp-Italian-cold",
+  "prompt": "Il contrario della parola «freddo» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "cold",
+   "hot"
+  ],
+  "answer": "caldo"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "Spanish",
+  "name": "opp-Spanish-big",
+  "prompt": "La palabra contraria a «grande» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "big",
+   "small"
+  ],
+  "answer": "pequeño"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "Spanish",
+  "name": "opp-Spanish-small",
+  "prompt": "La palabra contraria a «pequeño» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "small",
+   "big"
+  ],
+  "answer": "grande"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "French",
+  "name": "opp-French-big",
+  "prompt": "Le contraire du mot «grand» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "big",
+   "small"
+  ],
+  "answer": "petit"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "French",
+  "name": "opp-French-small",
+  "prompt": "Le contraire du mot «petit» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "small",
+   "big"
+  ],
+  "answer": "grand"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "German",
+  "name": "opp-German-big",
+  "prompt": "Das Gegenteil von „groß“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "big",
+   "small"
+  ],
+  "answer": "klein"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "German",
+  "name": "opp-German-small",
+  "prompt": "Das Gegenteil von „klein“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "small",
+   "big"
+  ],
+  "answer": "groß"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "Italian",
+  "name": "opp-Italian-big",
+  "prompt": "Il contrario della parola «grande» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "big",
+   "small"
+  ],
+  "answer": "piccolo"
+ },
+ {
+  "task": "multilingual",
+  "group": "big small",
+  "family": "Italian",
+  "name": "opp-Italian-small",
+  "prompt": "Il contrario della parola «piccolo» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "small",
+   "big"
+  ],
+  "answer": "grande"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "Spanish",
+  "name": "opp-Spanish-fast",
+  "prompt": "La palabra contraria a «rápido» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "fast",
+   "slow"
+  ],
+  "answer": "lento"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "Spanish",
+  "name": "opp-Spanish-slow",
+  "prompt": "La palabra contraria a «lento» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "slow",
+   "fast"
+  ],
+  "answer": "rápido"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "French",
+  "name": "opp-French-fast",
+  "prompt": "Le contraire du mot «rapide» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "fast",
+   "slow"
+  ],
+  "answer": "lent"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "French",
+  "name": "opp-French-slow",
+  "prompt": "Le contraire du mot «lent» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "slow",
+   "fast"
+  ],
+  "answer": "rapide"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "German",
+  "name": "opp-German-fast",
+  "prompt": "Das Gegenteil von „schnell“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "fast",
+   "slow"
+  ],
+  "answer": "langsam"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "German",
+  "name": "opp-German-slow",
+  "prompt": "Das Gegenteil von „langsam“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "slow",
+   "fast"
+  ],
+  "answer": "schnell"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "Italian",
+  "name": "opp-Italian-fast",
+  "prompt": "Il contrario della parola «veloce» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "fast",
+   "slow"
+  ],
+  "answer": "lento"
+ },
+ {
+  "task": "multilingual",
+  "group": "fast slow",
+  "family": "Italian",
+  "name": "opp-Italian-slow",
+  "prompt": "Il contrario della parola «lento» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "slow",
+   "fast"
+  ],
+  "answer": "veloce"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "Spanish",
+  "name": "opp-Spanish-young",
+  "prompt": "La palabra contraria a «joven» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "young",
+   "old"
+  ],
+  "answer": "viejo"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "Spanish",
+  "name": "opp-Spanish-old",
+  "prompt": "La palabra contraria a «viejo» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "old",
+   "young"
+  ],
+  "answer": "joven"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "French",
+  "name": "opp-French-young",
+  "prompt": "Le contraire du mot «jeune» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "young",
+   "old"
+  ],
+  "answer": "vieux"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "French",
+  "name": "opp-French-old",
+  "prompt": "Le contraire du mot «vieux» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "old",
+   "young"
+  ],
+  "answer": "jeune"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "German",
+  "name": "opp-German-young",
+  "prompt": "Das Gegenteil von „jung“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "young",
+   "old"
+  ],
+  "answer": "alt"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "German",
+  "name": "opp-German-old",
+  "prompt": "Das Gegenteil von „alt“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "old",
+   "young"
+  ],
+  "answer": "jung"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "Italian",
+  "name": "opp-Italian-young",
+  "prompt": "Il contrario della parola «giovane» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "young",
+   "old"
+  ],
+  "answer": "vecchio"
+ },
+ {
+  "task": "multilingual",
+  "group": "young old",
+  "family": "Italian",
+  "name": "opp-Italian-old",
+  "prompt": "Il contrario della parola «vecchio» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "old",
+   "young"
+  ],
+  "answer": "giovane"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "Spanish",
+  "name": "opp-Spanish-rich",
+  "prompt": "La palabra contraria a «rico» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "rich",
+   "poor"
+  ],
+  "answer": "pobre"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "Spanish",
+  "name": "opp-Spanish-poor",
+  "prompt": "La palabra contraria a «pobre» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "poor",
+   "rich"
+  ],
+  "answer": "rico"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "French",
+  "name": "opp-French-rich",
+  "prompt": "Le contraire du mot «riche» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "rich",
+   "poor"
+  ],
+  "answer": "pauvre"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "French",
+  "name": "opp-French-poor",
+  "prompt": "Le contraire du mot «pauvre» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "poor",
+   "rich"
+  ],
+  "answer": "riche"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "German",
+  "name": "opp-German-rich",
+  "prompt": "Das Gegenteil von „reich“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "rich",
+   "poor"
+  ],
+  "answer": "arm"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "German",
+  "name": "opp-German-poor",
+  "prompt": "Das Gegenteil von „arm“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "poor",
+   "rich"
+  ],
+  "answer": "reich"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "Italian",
+  "name": "opp-Italian-rich",
+  "prompt": "Il contrario della parola «ricco» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "rich",
+   "poor"
+  ],
+  "answer": "povero"
+ },
+ {
+  "task": "multilingual",
+  "group": "rich poor",
+  "family": "Italian",
+  "name": "opp-Italian-poor",
+  "prompt": "Il contrario della parola «povero» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "poor",
+   "rich"
+  ],
+  "answer": "ricco"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "Spanish",
+  "name": "opp-Spanish-high",
+  "prompt": "La palabra contraria a «alto» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "high",
+   "low"
+  ],
+  "answer": "bajo"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "Spanish",
+  "name": "opp-Spanish-low",
+  "prompt": "La palabra contraria a «bajo» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "low",
+   "high"
+  ],
+  "answer": "alto"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "French",
+  "name": "opp-French-high",
+  "prompt": "Le contraire du mot «haut» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "high",
+   "low"
+  ],
+  "answer": "bas"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "French",
+  "name": "opp-French-low",
+  "prompt": "Le contraire du mot «bas» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "low",
+   "high"
+  ],
+  "answer": "haut"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "German",
+  "name": "opp-German-high",
+  "prompt": "Das Gegenteil von „hoch“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "high",
+   "low"
+  ],
+  "answer": "niedrig"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "German",
+  "name": "opp-German-low",
+  "prompt": "Das Gegenteil von „niedrig“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "low",
+   "high"
+  ],
+  "answer": "hoch"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "Italian",
+  "name": "opp-Italian-high",
+  "prompt": "Il contrario della parola «alto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "high",
+   "low"
+  ],
+  "answer": "basso"
+ },
+ {
+  "task": "multilingual",
+  "group": "high low",
+  "family": "Italian",
+  "name": "opp-Italian-low",
+  "prompt": "Il contrario della parola «basso» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "low",
+   "high"
+  ],
+  "answer": "alto"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "Spanish",
+  "name": "opp-Spanish-open",
+  "prompt": "La palabra contraria a «abierto» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "open",
+   "closed"
+  ],
+  "answer": "cerrado"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "Spanish",
+  "name": "opp-Spanish-closed",
+  "prompt": "La palabra contraria a «cerrado» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "closed",
+   "open"
+  ],
+  "answer": "abierto"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "French",
+  "name": "opp-French-open",
+  "prompt": "Le contraire du mot «ouvert» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "open",
+   "closed"
+  ],
+  "answer": "fermé"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "French",
+  "name": "opp-French-closed",
+  "prompt": "Le contraire du mot «fermé» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "closed",
+   "open"
+  ],
+  "answer": "ouvert"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "German",
+  "name": "opp-German-open",
+  "prompt": "Das Gegenteil von „offen“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "open",
+   "closed"
+  ],
+  "answer": "geschlossen"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "German",
+  "name": "opp-German-closed",
+  "prompt": "Das Gegenteil von „geschlossen“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "closed",
+   "open"
+  ],
+  "answer": "offen"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "Italian",
+  "name": "opp-Italian-open",
+  "prompt": "Il contrario della parola «aperto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "open",
+   "closed"
+  ],
+  "answer": "chiuso"
+ },
+ {
+  "task": "multilingual",
+  "group": "open closed",
+  "family": "Italian",
+  "name": "opp-Italian-closed",
+  "prompt": "Il contrario della parola «chiuso» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "closed",
+   "open"
+  ],
+  "answer": "aperto"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "Spanish",
+  "name": "opp-Spanish-easy",
+  "prompt": "La palabra contraria a «fácil» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "easy",
+   "difficult"
+  ],
+  "answer": "difícil"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "Spanish",
+  "name": "opp-Spanish-difficult",
+  "prompt": "La palabra contraria a «difícil» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "difficult",
+   "easy"
+  ],
+  "answer": "fácil"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "French",
+  "name": "opp-French-easy",
+  "prompt": "Le contraire du mot «facile» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "easy",
+   "difficult"
+  ],
+  "answer": "difficile"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "French",
+  "name": "opp-French-difficult",
+  "prompt": "Le contraire du mot «difficile» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "difficult",
+   "easy"
+  ],
+  "answer": "facile"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "German",
+  "name": "opp-German-easy",
+  "prompt": "Das Gegenteil von „einfach“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "easy",
+   "difficult"
+  ],
+  "answer": "schwierig"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "German",
+  "name": "opp-German-difficult",
+  "prompt": "Das Gegenteil von „schwierig“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "difficult",
+   "easy"
+  ],
+  "answer": "einfach"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "Italian",
+  "name": "opp-Italian-easy",
+  "prompt": "Il contrario della parola «facile» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "easy",
+   "difficult"
+  ],
+  "answer": "difficile"
+ },
+ {
+  "task": "multilingual",
+  "group": "easy difficult",
+  "family": "Italian",
+  "name": "opp-Italian-difficult",
+  "prompt": "Il contrario della parola «difficile» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "difficult",
+   "easy"
+  ],
+  "answer": "facile"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "Spanish",
+  "name": "opp-Spanish-happy",
+  "prompt": "La palabra contraria a «feliz» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "happy",
+   "sad"
+  ],
+  "answer": "triste"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "Spanish",
+  "name": "opp-Spanish-sad",
+  "prompt": "La palabra contraria a «triste» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "sad",
+   "happy"
+  ],
+  "answer": "feliz"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "French",
+  "name": "opp-French-happy",
+  "prompt": "Le contraire du mot «heureux» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "happy",
+   "sad"
+  ],
+  "answer": "triste"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "French",
+  "name": "opp-French-sad",
+  "prompt": "Le contraire du mot «triste» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "sad",
+   "happy"
+  ],
+  "answer": "heureux"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "German",
+  "name": "opp-German-happy",
+  "prompt": "Das Gegenteil von „glücklich“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "happy",
+   "sad"
+  ],
+  "answer": "traurig"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "German",
+  "name": "opp-German-sad",
+  "prompt": "Das Gegenteil von „traurig“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "sad",
+   "happy"
+  ],
+  "answer": "glücklich"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "Italian",
+  "name": "opp-Italian-happy",
+  "prompt": "Il contrario della parola «felice» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "happy",
+   "sad"
+  ],
+  "answer": "triste"
+ },
+ {
+  "task": "multilingual",
+  "group": "happy sad",
+  "family": "Italian",
+  "name": "opp-Italian-sad",
+  "prompt": "Il contrario della parola «triste» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "sad",
+   "happy"
+  ],
+  "answer": "felice"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "Spanish",
+  "name": "opp-Spanish-full",
+  "prompt": "La palabra contraria a «lleno» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "full",
+   "empty"
+  ],
+  "answer": "vacío"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "Spanish",
+  "name": "opp-Spanish-empty",
+  "prompt": "La palabra contraria a «vacío» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "empty",
+   "full"
+  ],
+  "answer": "lleno"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "French",
+  "name": "opp-French-full",
+  "prompt": "Le contraire du mot «plein» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "full",
+   "empty"
+  ],
+  "answer": "vide"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "French",
+  "name": "opp-French-empty",
+  "prompt": "Le contraire du mot «vide» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "empty",
+   "full"
+  ],
+  "answer": "plein"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "German",
+  "name": "opp-German-full",
+  "prompt": "Das Gegenteil von „voll“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "full",
+   "empty"
+  ],
+  "answer": "leer"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "German",
+  "name": "opp-German-empty",
+  "prompt": "Das Gegenteil von „leer“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "empty",
+   "full"
+  ],
+  "answer": "voll"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "Italian",
+  "name": "opp-Italian-full",
+  "prompt": "Il contrario della parola «pieno» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "full",
+   "empty"
+  ],
+  "answer": "vuoto"
+ },
+ {
+  "task": "multilingual",
+  "group": "full empty",
+  "family": "Italian",
+  "name": "opp-Italian-empty",
+  "prompt": "Il contrario della parola «vuoto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "empty",
+   "full"
+  ],
+  "answer": "pieno"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "Spanish",
+  "name": "opp-Spanish-clean",
+  "prompt": "La palabra contraria a «limpio» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "clean",
+   "dirty"
+  ],
+  "answer": "sucio"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "Spanish",
+  "name": "opp-Spanish-dirty",
+  "prompt": "La palabra contraria a «sucio» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "dirty",
+   "clean"
+  ],
+  "answer": "limpio"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "French",
+  "name": "opp-French-clean",
+  "prompt": "Le contraire du mot «propre» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "clean",
+   "dirty"
+  ],
+  "answer": "sale"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "French",
+  "name": "opp-French-dirty",
+  "prompt": "Le contraire du mot «sale» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "dirty",
+   "clean"
+  ],
+  "answer": "propre"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "German",
+  "name": "opp-German-clean",
+  "prompt": "Das Gegenteil von „sauber“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "clean",
+   "dirty"
+  ],
+  "answer": "schmutzig"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "German",
+  "name": "opp-German-dirty",
+  "prompt": "Das Gegenteil von „schmutzig“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "dirty",
+   "clean"
+  ],
+  "answer": "sauber"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "Italian",
+  "name": "opp-Italian-clean",
+  "prompt": "Il contrario della parola «pulito» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "clean",
+   "dirty"
+  ],
+  "answer": "sporco"
+ },
+ {
+  "task": "multilingual",
+  "group": "clean dirty",
+  "family": "Italian",
+  "name": "opp-Italian-dirty",
+  "prompt": "Il contrario della parola «sporco» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "dirty",
+   "clean"
+  ],
+  "answer": "pulito"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "Spanish",
+  "name": "opp-Spanish-strong",
+  "prompt": "La palabra contraria a «fuerte» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "strong",
+   "weak"
+  ],
+  "answer": "débil"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "Spanish",
+  "name": "opp-Spanish-weak",
+  "prompt": "La palabra contraria a «débil» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "weak",
+   "strong"
+  ],
+  "answer": "fuerte"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "French",
+  "name": "opp-French-strong",
+  "prompt": "Le contraire du mot «fort» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "strong",
+   "weak"
+  ],
+  "answer": "faible"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "French",
+  "name": "opp-French-weak",
+  "prompt": "Le contraire du mot «faible» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "weak",
+   "strong"
+  ],
+  "answer": "fort"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "German",
+  "name": "opp-German-strong",
+  "prompt": "Das Gegenteil von „stark“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "strong",
+   "weak"
+  ],
+  "answer": "schwach"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "German",
+  "name": "opp-German-weak",
+  "prompt": "Das Gegenteil von „schwach“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "weak",
+   "strong"
+  ],
+  "answer": "stark"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "Italian",
+  "name": "opp-Italian-strong",
+  "prompt": "Il contrario della parola «forte» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "strong",
+   "weak"
+  ],
+  "answer": "debole"
+ },
+ {
+  "task": "multilingual",
+  "group": "strong weak",
+  "family": "Italian",
+  "name": "opp-Italian-weak",
+  "prompt": "Il contrario della parola «debole» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "weak",
+   "strong"
+  ],
+  "answer": "forte"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "Spanish",
+  "name": "opp-Spanish-long",
+  "prompt": "La palabra contraria a «largo» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "long",
+   "short"
+  ],
+  "answer": "corto"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "Spanish",
+  "name": "opp-Spanish-short",
+  "prompt": "La palabra contraria a «corto» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "short",
+   "long"
+  ],
+  "answer": "largo"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "German",
+  "name": "opp-German-long",
+  "prompt": "Das Gegenteil von „lang“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "long",
+   "short"
+  ],
+  "answer": "kurz"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "German",
+  "name": "opp-German-short",
+  "prompt": "Das Gegenteil von „kurz“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "short",
+   "long"
+  ],
+  "answer": "lang"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "Italian",
+  "name": "opp-Italian-long",
+  "prompt": "Il contrario della parola «lungo» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "long",
+   "short"
+  ],
+  "answer": "corto"
+ },
+ {
+  "task": "multilingual",
+  "group": "long short",
+  "family": "Italian",
+  "name": "opp-Italian-short",
+  "prompt": "Il contrario della parola «corto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "short",
+   "long"
+  ],
+  "answer": "lungo"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "Spanish",
+  "name": "opp-Spanish-hard",
+  "prompt": "La palabra contraria a «duro» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "hard",
+   "soft"
+  ],
+  "answer": "blando"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "Spanish",
+  "name": "opp-Spanish-soft",
+  "prompt": "La palabra contraria a «blando» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "soft",
+   "hard"
+  ],
+  "answer": "duro"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "French",
+  "name": "opp-French-hard",
+  "prompt": "Le contraire du mot «dur» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "hard",
+   "soft"
+  ],
+  "answer": "mou"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "French",
+  "name": "opp-French-soft",
+  "prompt": "Le contraire du mot «mou» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "soft",
+   "hard"
+  ],
+  "answer": "dur"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "German",
+  "name": "opp-German-hard",
+  "prompt": "Das Gegenteil von „hart“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "hard",
+   "soft"
+  ],
+  "answer": "weich"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "German",
+  "name": "opp-German-soft",
+  "prompt": "Das Gegenteil von „weich“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "soft",
+   "hard"
+  ],
+  "answer": "hart"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "Italian",
+  "name": "opp-Italian-hard",
+  "prompt": "Il contrario della parola «duro» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "hard",
+   "soft"
+  ],
+  "answer": "morbido"
+ },
+ {
+  "task": "multilingual",
+  "group": "hard soft",
+  "family": "Italian",
+  "name": "opp-Italian-soft",
+  "prompt": "Il contrario della parola «morbido» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "soft",
+   "hard"
+  ],
+  "answer": "duro"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "Spanish",
+  "name": "opp-Spanish-wet",
+  "prompt": "La palabra contraria a «mojado» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "wet",
+   "dry"
+  ],
+  "answer": "seco"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "Spanish",
+  "name": "opp-Spanish-dry",
+  "prompt": "La palabra contraria a «seco» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "dry",
+   "wet"
+  ],
+  "answer": "mojado"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "French",
+  "name": "opp-French-wet",
+  "prompt": "Le contraire du mot «mouillé» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "wet",
+   "dry"
+  ],
+  "answer": "sec"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "French",
+  "name": "opp-French-dry",
+  "prompt": "Le contraire du mot «sec» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "dry",
+   "wet"
+  ],
+  "answer": "mouillé"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "German",
+  "name": "opp-German-wet",
+  "prompt": "Das Gegenteil von „nass“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "wet",
+   "dry"
+  ],
+  "answer": "trocken"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "German",
+  "name": "opp-German-dry",
+  "prompt": "Das Gegenteil von „trocken“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "dry",
+   "wet"
+  ],
+  "answer": "nass"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "Italian",
+  "name": "opp-Italian-wet",
+  "prompt": "Il contrario della parola «bagnato» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "wet",
+   "dry"
+  ],
+  "answer": "asciutto"
+ },
+ {
+  "task": "multilingual",
+  "group": "wet dry",
+  "family": "Italian",
+  "name": "opp-Italian-dry",
+  "prompt": "Il contrario della parola «asciutto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "dry",
+   "wet"
+  ],
+  "answer": "bagnato"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "Spanish",
+  "name": "opp-Spanish-true",
+  "prompt": "La palabra contraria a «verdadero» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "true",
+   "false"
+  ],
+  "answer": "falso"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "Spanish",
+  "name": "opp-Spanish-false",
+  "prompt": "La palabra contraria a «falso» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "false",
+   "true"
+  ],
+  "answer": "verdadero"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "French",
+  "name": "opp-French-true",
+  "prompt": "Le contraire du mot «vrai» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "true",
+   "false"
+  ],
+  "answer": "faux"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "French",
+  "name": "opp-French-false",
+  "prompt": "Le contraire du mot «faux» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "false",
+   "true"
+  ],
+  "answer": "vrai"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "German",
+  "name": "opp-German-true",
+  "prompt": "Das Gegenteil von „wahr“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "true",
+   "false"
+  ],
+  "answer": "falsch"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "German",
+  "name": "opp-German-false",
+  "prompt": "Das Gegenteil von „falsch“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "false",
+   "true"
+  ],
+  "answer": "wahr"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "Italian",
+  "name": "opp-Italian-true",
+  "prompt": "Il contrario della parola «vero» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "true",
+   "false"
+  ],
+  "answer": "falso"
+ },
+ {
+  "task": "multilingual",
+  "group": "true false",
+  "family": "Italian",
+  "name": "opp-Italian-false",
+  "prompt": "Il contrario della parola «falso» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "false",
+   "true"
+  ],
+  "answer": "vero"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "Spanish",
+  "name": "opp-Spanish-early",
+  "prompt": "La palabra contraria a «temprano» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "early",
+   "late"
+  ],
+  "answer": "tarde"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "Spanish",
+  "name": "opp-Spanish-late",
+  "prompt": "La palabra contraria a «tarde» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "late",
+   "early"
+  ],
+  "answer": "temprano"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "French",
+  "name": "opp-French-early",
+  "prompt": "Le contraire du mot «tôt» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "early",
+   "late"
+  ],
+  "answer": "tard"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "French",
+  "name": "opp-French-late",
+  "prompt": "Le contraire du mot «tard» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "late",
+   "early"
+  ],
+  "answer": "tôt"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "German",
+  "name": "opp-German-early",
+  "prompt": "Das Gegenteil von „früh“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "early",
+   "late"
+  ],
+  "answer": "spät"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "German",
+  "name": "opp-German-late",
+  "prompt": "Das Gegenteil von „spät“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "late",
+   "early"
+  ],
+  "answer": "früh"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "Italian",
+  "name": "opp-Italian-early",
+  "prompt": "Il contrario della parola «presto» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "early",
+   "late"
+  ],
+  "answer": "tardi"
+ },
+ {
+  "task": "multilingual",
+  "group": "early late",
+  "family": "Italian",
+  "name": "opp-Italian-late",
+  "prompt": "Il contrario della parola «tardi» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "late",
+   "early"
+  ],
+  "answer": "presto"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "Spanish",
+  "name": "opp-Spanish-near",
+  "prompt": "La palabra contraria a «cerca» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "near",
+   "far"
+  ],
+  "answer": "lejos"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "Spanish",
+  "name": "opp-Spanish-far",
+  "prompt": "La palabra contraria a «lejos» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "far",
+   "near"
+  ],
+  "answer": "cerca"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "French",
+  "name": "opp-French-near",
+  "prompt": "Le contraire du mot «près» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "near",
+   "far"
+  ],
+  "answer": "loin"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "French",
+  "name": "opp-French-far",
+  "prompt": "Le contraire du mot «loin» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "far",
+   "near"
+  ],
+  "answer": "près"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "German",
+  "name": "opp-German-near",
+  "prompt": "Das Gegenteil von „nah“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "near",
+   "far"
+  ],
+  "answer": "fern"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "German",
+  "name": "opp-German-far",
+  "prompt": "Das Gegenteil von „fern“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "far",
+   "near"
+  ],
+  "answer": "nah"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "Italian",
+  "name": "opp-Italian-near",
+  "prompt": "Il contrario della parola «vicino» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "near",
+   "far"
+  ],
+  "answer": "lontano"
+ },
+ {
+  "task": "multilingual",
+  "group": "near far",
+  "family": "Italian",
+  "name": "opp-Italian-far",
+  "prompt": "Il contrario della parola «lontano» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "far",
+   "near"
+  ],
+  "answer": "vicino"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "Spanish",
+  "name": "opp-Spanish-inside",
+  "prompt": "La palabra contraria a «dentro» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "inside",
+   "outside"
+  ],
+  "answer": "fuera"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "Spanish",
+  "name": "opp-Spanish-outside",
+  "prompt": "La palabra contraria a «fuera» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "outside",
+   "inside"
+  ],
+  "answer": "dentro"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "French",
+  "name": "opp-French-inside",
+  "prompt": "Le contraire du mot «dedans» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "inside",
+   "outside"
+  ],
+  "answer": "dehors"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "French",
+  "name": "opp-French-outside",
+  "prompt": "Le contraire du mot «dehors» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "outside",
+   "inside"
+  ],
+  "answer": "dedans"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "German",
+  "name": "opp-German-inside",
+  "prompt": "Das Gegenteil von „innen“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "inside",
+   "outside"
+  ],
+  "answer": "außen"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "German",
+  "name": "opp-German-outside",
+  "prompt": "Das Gegenteil von „außen“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "outside",
+   "inside"
+  ],
+  "answer": "innen"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "Italian",
+  "name": "opp-Italian-inside",
+  "prompt": "Il contrario della parola «dentro» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "inside",
+   "outside"
+  ],
+  "answer": "fuori"
+ },
+ {
+  "task": "multilingual",
+  "group": "inside outside",
+  "family": "Italian",
+  "name": "opp-Italian-outside",
+  "prompt": "Il contrario della parola «fuori» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "outside",
+   "inside"
+  ],
+  "answer": "dentro"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "Spanish",
+  "name": "opp-Spanish-always",
+  "prompt": "La palabra contraria a «siempre» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "always",
+   "never"
+  ],
+  "answer": "nunca"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "Spanish",
+  "name": "opp-Spanish-never",
+  "prompt": "La palabra contraria a «nunca» es «",
+  "targets": [
+   "Spanish",
+   "opposite",
+   "never",
+   "always"
+  ],
+  "answer": "siempre"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "French",
+  "name": "opp-French-always",
+  "prompt": "Le contraire du mot «toujours» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "always",
+   "never"
+  ],
+  "answer": "jamais"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "French",
+  "name": "opp-French-never",
+  "prompt": "Le contraire du mot «jamais» est «",
+  "targets": [
+   "French",
+   "opposite",
+   "never",
+   "always"
+  ],
+  "answer": "toujours"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "German",
+  "name": "opp-German-always",
+  "prompt": "Das Gegenteil von „immer“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "always",
+   "never"
+  ],
+  "answer": "nie"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "German",
+  "name": "opp-German-never",
+  "prompt": "Das Gegenteil von „nie“ ist „",
+  "targets": [
+   "German",
+   "opposite",
+   "never",
+   "always"
+  ],
+  "answer": "immer"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "Italian",
+  "name": "opp-Italian-always",
+  "prompt": "Il contrario della parola «sempre» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "always",
+   "never"
+  ],
+  "answer": "mai"
+ },
+ {
+  "task": "multilingual",
+  "group": "always never",
+  "family": "Italian",
+  "name": "opp-Italian-never",
+  "prompt": "Il contrario della parola «mai» è «",
+  "targets": [
+   "Italian",
+   "opposite",
+   "never",
+   "always"
+  ],
+  "answer": "sempre"
+ }
+]

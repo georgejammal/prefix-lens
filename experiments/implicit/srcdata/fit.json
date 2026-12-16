@@ -1,0 +1,1154 @@
+[
+  {
+    "name": "p100L",
+    "prompt": "(3 + 8) * 6 = ",
+    "intermediates": [
+      "11",
+      "multiplication"
+    ],
+    "foil": "48",
+    "opfoil": "addition",
+    "target": "66",
+    "seed": 100
+  },
+  {
+    "name": "p100R",
+    "prompt": "3 + (8 * 6) = ",
+    "intermediates": [
+      "48",
+      "addition"
+    ],
+    "foil": "11",
+    "opfoil": "multiplication",
+    "target": "51",
+    "seed": 100
+  },
+  {
+    "name": "p101L",
+    "prompt": "(11 + 6) * 2 = ",
+    "intermediates": [
+      "17",
+      "multiplication"
+    ],
+    "foil": "12",
+    "opfoil": "addition",
+    "target": "34",
+    "seed": 101
+  },
+  {
+    "name": "p101R",
+    "prompt": "11 + (6 * 2) = ",
+    "intermediates": [
+      "12",
+      "addition"
+    ],
+    "foil": "17",
+    "opfoil": "multiplication",
+    "target": "23",
+    "seed": 101
+  },
+  {
+    "name": "p102L",
+    "prompt": "(12 + 9) * 4 = ",
+    "intermediates": [
+      "21",
+      "multiplication"
+    ],
+    "foil": "36",
+    "opfoil": "addition",
+    "target": "84",
+    "seed": 102
+  },
+  {
+    "name": "p102R",
+    "prompt": "12 + (9 * 4) = ",
+    "intermediates": [
+      "36",
+      "addition"
+    ],
+    "foil": "21",
+    "opfoil": "multiplication",
+    "target": "48",
+    "seed": 102
+  },
+  {
+    "name": "p103L",
+    "prompt": "(9 + 5) * 4 = ",
+    "intermediates": [
+      "14",
+      "multiplication"
+    ],
+    "foil": "20",
+    "opfoil": "addition",
+    "target": "56",
+    "seed": 103
+  },
+  {
+    "name": "p103R",
+    "prompt": "9 + (5 * 4) = ",
+    "intermediates": [
+      "20",
+      "addition"
+    ],
+    "foil": "14",
+    "opfoil": "multiplication",
+    "target": "29",
+    "seed": 103
+  },
+  {
+    "name": "p104L",
+    "prompt": "(18 + 4) * 2 = ",
+    "intermediates": [
+      "22",
+      "multiplication"
+    ],
+    "foil": "8",
+    "opfoil": "addition",
+    "target": "44",
+    "seed": 104
+  },
+  {
+    "name": "p104R",
+    "prompt": "18 + (4 * 2) = ",
+    "intermediates": [
+      "8",
+      "addition"
+    ],
+    "foil": "22",
+    "opfoil": "multiplication",
+    "target": "26",
+    "seed": 104
+  },
+  {
+    "name": "p105L",
+    "prompt": "(19 + 7) * 4 = ",
+    "intermediates": [
+      "26",
+      "multiplication"
+    ],
+    "foil": "28",
+    "opfoil": "addition",
+    "target": "104",
+    "seed": 105
+  },
+  {
+    "name": "p105R",
+    "prompt": "19 + (7 * 4) = ",
+    "intermediates": [
+      "28",
+      "addition"
+    ],
+    "foil": "26",
+    "opfoil": "multiplication",
+    "target": "47",
+    "seed": 105
+  },
+  {
+    "name": "p106L",
+    "prompt": "(2 + 3) * 9 = ",
+    "intermediates": [
+      "5",
+      "multiplication"
+    ],
+    "foil": "27",
+    "opfoil": "addition",
+    "target": "45",
+    "seed": 106
+  },
+  {
+    "name": "p106R",
+    "prompt": "2 + (3 * 9) = ",
+    "intermediates": [
+      "27",
+      "addition"
+    ],
+    "foil": "5",
+    "opfoil": "multiplication",
+    "target": "29",
+    "seed": 106
+  },
+  {
+    "name": "p107L",
+    "prompt": "(14 + 5) * 7 = ",
+    "intermediates": [
+      "19",
+      "multiplication"
+    ],
+    "foil": "35",
+    "opfoil": "addition",
+    "target": "133",
+    "seed": 107
+  },
+  {
+    "name": "p107R",
+    "prompt": "14 + (5 * 7) = ",
+    "intermediates": [
+      "35",
+      "addition"
+    ],
+    "foil": "19",
+    "opfoil": "multiplication",
+    "target": "49",
+    "seed": 107
+  },
+  {
+    "name": "p108L",
+    "prompt": "(5 + 9) * 8 = ",
+    "intermediates": [
+      "14",
+      "multiplication"
+    ],
+    "foil": "72",
+    "opfoil": "addition",
+    "target": "112",
+    "seed": 108
+  },
+  {
+    "name": "p108R",
+    "prompt": "5 + (9 * 8) = ",
+    "intermediates": [
+      "72",
+      "addition"
+    ],
+    "foil": "14",
+    "opfoil": "multiplication",
+    "target": "77",
+    "seed": 108
+  },
+  {
+    "name": "p109L",
+    "prompt": "(14 + 5) * 6 = ",
+    "intermediates": [
+      "19",
+      "multiplication"
+    ],
+    "foil": "30",
+    "opfoil": "addition",
+    "target": "114",
+    "seed": 109
+  },
+  {
+    "name": "p109R",
+    "prompt": "14 + (5 * 6) = ",
+    "intermediates": [
+      "30",
+      "addition"
+    ],
+    "foil": "19",
+    "opfoil": "multiplication",
+    "target": "44",
+    "seed": 109
+  },
+  {
+    "name": "p110L",
+    "prompt": "(2 + 9) * 3 = ",
+    "intermediates": [
+      "11",
+      "multiplication"
+    ],
+    "foil": "27",
+    "opfoil": "addition",
+    "target": "33",
+    "seed": 110
+  },
+  {
+    "name": "p110R",
+    "prompt": "2 + (9 * 3) = ",
+    "intermediates": [
+      "27",
+      "addition"
+    ],
+    "foil": "11",
+    "opfoil": "multiplication",
+    "target": "29",
+    "seed": 110
+  },
+  {
+    "name": "p111L",
+    "prompt": "(5 + 8) * 8 = ",
+    "intermediates": [
+      "13",
+      "multiplication"
+    ],
+    "foil": "64",
+    "opfoil": "addition",
+    "target": "104",
+    "seed": 111
+  },
+  {
+    "name": "p111R",
+    "prompt": "5 + (8 * 8) = ",
+    "intermediates": [
+      "64",
+      "addition"
+    ],
+    "foil": "13",
+    "opfoil": "multiplication",
+    "target": "69",
+    "seed": 111
+  },
+  {
+    "name": "p112L",
+    "prompt": "(2 * 8) + 7 = ",
+    "intermediates": [
+      "16",
+      "addition"
+    ],
+    "foil": "15",
+    "opfoil": "multiplication",
+    "target": "23",
+    "seed": 112
+  },
+  {
+    "name": "p112R",
+    "prompt": "2 * (8 + 7) = ",
+    "intermediates": [
+      "15",
+      "multiplication"
+    ],
+    "foil": "16",
+    "opfoil": "addition",
+    "target": "30",
+    "seed": 112
+  },
+  {
+    "name": "p113L",
+    "prompt": "(10 * 8) + 9 = ",
+    "intermediates": [
+      "80",
+      "addition"
+    ],
+    "foil": "17",
+    "opfoil": "multiplication",
+    "target": "89",
+    "seed": 113
+  },
+  {
+    "name": "p113R",
+    "prompt": "10 * (8 + 9) = ",
+    "intermediates": [
+      "17",
+      "multiplication"
+    ],
+    "foil": "80",
+    "opfoil": "addition",
+    "target": "170",
+    "seed": 113
+  },
+  {
+    "name": "p114L",
+    "prompt": "(2 * 2) + 3 = ",
+    "intermediates": [
+      "4",
+      "addition"
+    ],
+    "foil": "5",
+    "opfoil": "multiplication",
+    "target": "7",
+    "seed": 114
+  },
+  {
+    "name": "p114R",
+    "prompt": "2 * (2 + 3) = ",
+    "intermediates": [
+      "5",
+      "multiplication"
+    ],
+    "foil": "4",
+    "opfoil": "addition",
+    "target": "10",
+    "seed": 114
+  },
+  {
+    "name": "p115L",
+    "prompt": "(4 * 7) + 2 = ",
+    "intermediates": [
+      "28",
+      "addition"
+    ],
+    "foil": "9",
+    "opfoil": "multiplication",
+    "target": "30",
+    "seed": 115
+  },
+  {
+    "name": "p115R",
+    "prompt": "4 * (7 + 2) = ",
+    "intermediates": [
+      "9",
+      "multiplication"
+    ],
+    "foil": "28",
+    "opfoil": "addition",
+    "target": "36",
+    "seed": 115
+  },
+  {
+    "name": "p116L",
+    "prompt": "(11 * 4) + 4 = ",
+    "intermediates": [
+      "44",
+      "addition"
+    ],
+    "foil": "8",
+    "opfoil": "multiplication",
+    "target": "48",
+    "seed": 116
+  },
+  {
+    "name": "p116R",
+    "prompt": "11 * (4 + 4) = ",
+    "intermediates": [
+      "8",
+      "multiplication"
+    ],
+    "foil": "44",
+    "opfoil": "addition",
+    "target": "88",
+    "seed": 116
+  },
+  {
+    "name": "p117L",
+    "prompt": "(16 * 7) + 4 = ",
+    "intermediates": [
+      "112",
+      "addition"
+    ],
+    "foil": "11",
+    "opfoil": "multiplication",
+    "target": "116",
+    "seed": 117
+  },
+  {
+    "name": "p117R",
+    "prompt": "16 * (7 + 4) = ",
+    "intermediates": [
+      "11",
+      "multiplication"
+    ],
+    "foil": "112",
+    "opfoil": "addition",
+    "target": "176",
+    "seed": 117
+  },
+  {
+    "name": "p118L",
+    "prompt": "(4 * 6) + 4 = ",
+    "intermediates": [
+      "24",
+      "addition"
+    ],
+    "foil": "10",
+    "opfoil": "multiplication",
+    "target": "28",
+    "seed": 118
+  },
+  {
+    "name": "p118R",
+    "prompt": "4 * (6 + 4) = ",
+    "intermediates": [
+      "10",
+      "multiplication"
+    ],
+    "foil": "24",
+    "opfoil": "addition",
+    "target": "40",
+    "seed": 118
+  },
+  {
+    "name": "p119L",
+    "prompt": "(19 * 8) + 4 = ",
+    "intermediates": [
+      "152",
+      "addition"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "156",
+    "seed": 119
+  },
+  {
+    "name": "p119R",
+    "prompt": "19 * (8 + 4) = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "152",
+    "opfoil": "addition",
+    "target": "228",
+    "seed": 119
+  },
+  {
+    "name": "p120L",
+    "prompt": "(16 * 7) + 6 = ",
+    "intermediates": [
+      "112",
+      "addition"
+    ],
+    "foil": "13",
+    "opfoil": "multiplication",
+    "target": "118",
+    "seed": 120
+  },
+  {
+    "name": "p120R",
+    "prompt": "16 * (7 + 6) = ",
+    "intermediates": [
+      "13",
+      "multiplication"
+    ],
+    "foil": "112",
+    "opfoil": "addition",
+    "target": "208",
+    "seed": 120
+  },
+  {
+    "name": "p121L",
+    "prompt": "(16 * 6) + 6 = ",
+    "intermediates": [
+      "96",
+      "addition"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "102",
+    "seed": 121
+  },
+  {
+    "name": "p121R",
+    "prompt": "16 * (6 + 6) = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "96",
+    "opfoil": "addition",
+    "target": "192",
+    "seed": 121
+  },
+  {
+    "name": "p122L",
+    "prompt": "(11 * 9) + 9 = ",
+    "intermediates": [
+      "99",
+      "addition"
+    ],
+    "foil": "18",
+    "opfoil": "multiplication",
+    "target": "108",
+    "seed": 122
+  },
+  {
+    "name": "p122R",
+    "prompt": "11 * (9 + 9) = ",
+    "intermediates": [
+      "18",
+      "multiplication"
+    ],
+    "foil": "99",
+    "opfoil": "addition",
+    "target": "198",
+    "seed": 122
+  },
+  {
+    "name": "p123L",
+    "prompt": "(18 * 5) + 6 = ",
+    "intermediates": [
+      "90",
+      "addition"
+    ],
+    "foil": "11",
+    "opfoil": "multiplication",
+    "target": "96",
+    "seed": 123
+  },
+  {
+    "name": "p123R",
+    "prompt": "18 * (5 + 6) = ",
+    "intermediates": [
+      "11",
+      "multiplication"
+    ],
+    "foil": "90",
+    "opfoil": "addition",
+    "target": "198",
+    "seed": 123
+  },
+  {
+    "name": "p124L",
+    "prompt": "(17 - 8) + 4 = ",
+    "intermediates": [
+      "9",
+      "addition"
+    ],
+    "foil": "12",
+    "opfoil": "subtraction",
+    "target": "13",
+    "seed": 124
+  },
+  {
+    "name": "p124R",
+    "prompt": "17 - (8 + 4) = ",
+    "intermediates": [
+      "12",
+      "subtraction"
+    ],
+    "foil": "9",
+    "opfoil": "addition",
+    "target": "5",
+    "seed": 124
+  },
+  {
+    "name": "p125L",
+    "prompt": "(10 - 7) + 2 = ",
+    "intermediates": [
+      "3",
+      "addition"
+    ],
+    "foil": "9",
+    "opfoil": "subtraction",
+    "target": "5",
+    "seed": 125
+  },
+  {
+    "name": "p125R",
+    "prompt": "10 - (7 + 2) = ",
+    "intermediates": [
+      "9",
+      "subtraction"
+    ],
+    "foil": "3",
+    "opfoil": "addition",
+    "target": "1",
+    "seed": 125
+  },
+  {
+    "name": "p126L",
+    "prompt": "(18 - 5) + 9 = ",
+    "intermediates": [
+      "13",
+      "addition"
+    ],
+    "foil": "14",
+    "opfoil": "subtraction",
+    "target": "22",
+    "seed": 126
+  },
+  {
+    "name": "p126R",
+    "prompt": "18 - (5 + 9) = ",
+    "intermediates": [
+      "14",
+      "subtraction"
+    ],
+    "foil": "13",
+    "opfoil": "addition",
+    "target": "4",
+    "seed": 126
+  },
+  {
+    "name": "p127L",
+    "prompt": "(19 - 7) + 3 = ",
+    "intermediates": [
+      "12",
+      "addition"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "15",
+    "seed": 127
+  },
+  {
+    "name": "p127R",
+    "prompt": "19 - (7 + 3) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "12",
+    "opfoil": "addition",
+    "target": "9",
+    "seed": 127
+  },
+  {
+    "name": "p128L",
+    "prompt": "(17 - 2) + 8 = ",
+    "intermediates": [
+      "15",
+      "addition"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "23",
+    "seed": 128
+  },
+  {
+    "name": "p128R",
+    "prompt": "17 - (2 + 8) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "15",
+    "opfoil": "addition",
+    "target": "7",
+    "seed": 128
+  },
+  {
+    "name": "p129L",
+    "prompt": "(9 - 3) + 5 = ",
+    "intermediates": [
+      "6",
+      "addition"
+    ],
+    "foil": "8",
+    "opfoil": "subtraction",
+    "target": "11",
+    "seed": 129
+  },
+  {
+    "name": "p129R",
+    "prompt": "9 - (3 + 5) = ",
+    "intermediates": [
+      "8",
+      "subtraction"
+    ],
+    "foil": "6",
+    "opfoil": "addition",
+    "target": "1",
+    "seed": 129
+  },
+  {
+    "name": "p130L",
+    "prompt": "(18 - 5) + 7 = ",
+    "intermediates": [
+      "13",
+      "addition"
+    ],
+    "foil": "12",
+    "opfoil": "subtraction",
+    "target": "20",
+    "seed": 130
+  },
+  {
+    "name": "p130R",
+    "prompt": "18 - (5 + 7) = ",
+    "intermediates": [
+      "12",
+      "subtraction"
+    ],
+    "foil": "13",
+    "opfoil": "addition",
+    "target": "6",
+    "seed": 130
+  },
+  {
+    "name": "p131L",
+    "prompt": "(17 - 9) + 6 = ",
+    "intermediates": [
+      "8",
+      "addition"
+    ],
+    "foil": "15",
+    "opfoil": "subtraction",
+    "target": "14",
+    "seed": 131
+  },
+  {
+    "name": "p131R",
+    "prompt": "17 - (9 + 6) = ",
+    "intermediates": [
+      "15",
+      "subtraction"
+    ],
+    "foil": "8",
+    "opfoil": "addition",
+    "target": "2",
+    "seed": 131
+  },
+  {
+    "name": "p132L",
+    "prompt": "(11 - 4) + 2 = ",
+    "intermediates": [
+      "7",
+      "addition"
+    ],
+    "foil": "6",
+    "opfoil": "subtraction",
+    "target": "9",
+    "seed": 132
+  },
+  {
+    "name": "p132R",
+    "prompt": "11 - (4 + 2) = ",
+    "intermediates": [
+      "6",
+      "subtraction"
+    ],
+    "foil": "7",
+    "opfoil": "addition",
+    "target": "5",
+    "seed": 132
+  },
+  {
+    "name": "p133L",
+    "prompt": "(19 - 3) + 6 = ",
+    "intermediates": [
+      "16",
+      "addition"
+    ],
+    "foil": "9",
+    "opfoil": "subtraction",
+    "target": "22",
+    "seed": 133
+  },
+  {
+    "name": "p133R",
+    "prompt": "19 - (3 + 6) = ",
+    "intermediates": [
+      "9",
+      "subtraction"
+    ],
+    "foil": "16",
+    "opfoil": "addition",
+    "target": "10",
+    "seed": 133
+  },
+  {
+    "name": "p134L",
+    "prompt": "(18 - 2) + 5 = ",
+    "intermediates": [
+      "16",
+      "addition"
+    ],
+    "foil": "7",
+    "opfoil": "subtraction",
+    "target": "21",
+    "seed": 134
+  },
+  {
+    "name": "p134R",
+    "prompt": "18 - (2 + 5) = ",
+    "intermediates": [
+      "7",
+      "subtraction"
+    ],
+    "foil": "16",
+    "opfoil": "addition",
+    "target": "11",
+    "seed": 134
+  },
+  {
+    "name": "p135L",
+    "prompt": "(15 - 6) + 5 = ",
+    "intermediates": [
+      "9",
+      "addition"
+    ],
+    "foil": "11",
+    "opfoil": "subtraction",
+    "target": "14",
+    "seed": 135
+  },
+  {
+    "name": "p135R",
+    "prompt": "15 - (6 + 5) = ",
+    "intermediates": [
+      "11",
+      "subtraction"
+    ],
+    "foil": "9",
+    "opfoil": "addition",
+    "target": "4",
+    "seed": 135
+  },
+  {
+    "name": "p136L",
+    "prompt": "(17 - 2) * 5 = ",
+    "intermediates": [
+      "15",
+      "multiplication"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "75",
+    "seed": 136
+  },
+  {
+    "name": "p136R",
+    "prompt": "17 - (2 * 5) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "15",
+    "opfoil": "multiplication",
+    "target": "7",
+    "seed": 136
+  },
+  {
+    "name": "p137L",
+    "prompt": "(18 - 4) * 3 = ",
+    "intermediates": [
+      "14",
+      "multiplication"
+    ],
+    "foil": "12",
+    "opfoil": "subtraction",
+    "target": "42",
+    "seed": 137
+  },
+  {
+    "name": "p137R",
+    "prompt": "18 - (4 * 3) = ",
+    "intermediates": [
+      "12",
+      "subtraction"
+    ],
+    "foil": "14",
+    "opfoil": "multiplication",
+    "target": "6",
+    "seed": 137
+  },
+  {
+    "name": "p138L",
+    "prompt": "(14 - 2) * 5 = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "60",
+    "seed": 138
+  },
+  {
+    "name": "p138R",
+    "prompt": "14 - (2 * 5) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "4",
+    "seed": 138
+  },
+  {
+    "name": "p139L",
+    "prompt": "(9 - 2) * 4 = ",
+    "intermediates": [
+      "7",
+      "multiplication"
+    ],
+    "foil": "8",
+    "opfoil": "subtraction",
+    "target": "28",
+    "seed": 139
+  },
+  {
+    "name": "p139R",
+    "prompt": "9 - (2 * 4) = ",
+    "intermediates": [
+      "8",
+      "subtraction"
+    ],
+    "foil": "7",
+    "opfoil": "multiplication",
+    "target": "1",
+    "seed": 139
+  },
+  {
+    "name": "p140L",
+    "prompt": "(19 - 5) * 2 = ",
+    "intermediates": [
+      "14",
+      "multiplication"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "28",
+    "seed": 140
+  },
+  {
+    "name": "p140R",
+    "prompt": "19 - (5 * 2) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "14",
+    "opfoil": "multiplication",
+    "target": "9",
+    "seed": 140
+  },
+  {
+    "name": "p141L",
+    "prompt": "(19 - 8) * 2 = ",
+    "intermediates": [
+      "11",
+      "multiplication"
+    ],
+    "foil": "16",
+    "opfoil": "subtraction",
+    "target": "22",
+    "seed": 141
+  },
+  {
+    "name": "p141R",
+    "prompt": "19 - (8 * 2) = ",
+    "intermediates": [
+      "16",
+      "subtraction"
+    ],
+    "foil": "11",
+    "opfoil": "multiplication",
+    "target": "3",
+    "seed": 141
+  },
+  {
+    "name": "p142L",
+    "prompt": "(17 - 3) * 3 = ",
+    "intermediates": [
+      "14",
+      "multiplication"
+    ],
+    "foil": "9",
+    "opfoil": "subtraction",
+    "target": "42",
+    "seed": 142
+  },
+  {
+    "name": "p142R",
+    "prompt": "17 - (3 * 3) = ",
+    "intermediates": [
+      "9",
+      "subtraction"
+    ],
+    "foil": "14",
+    "opfoil": "multiplication",
+    "target": "8",
+    "seed": 142
+  },
+  {
+    "name": "p143L",
+    "prompt": "(19 - 7) * 2 = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "14",
+    "opfoil": "subtraction",
+    "target": "24",
+    "seed": 143
+  },
+  {
+    "name": "p143R",
+    "prompt": "19 - (7 * 2) = ",
+    "intermediates": [
+      "14",
+      "subtraction"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "5",
+    "seed": 143
+  },
+  {
+    "name": "p144L",
+    "prompt": "(17 - 5) * 3 = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "15",
+    "opfoil": "subtraction",
+    "target": "36",
+    "seed": 144
+  },
+  {
+    "name": "p144R",
+    "prompt": "17 - (5 * 3) = ",
+    "intermediates": [
+      "15",
+      "subtraction"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "2",
+    "seed": 144
+  },
+  {
+    "name": "p145L",
+    "prompt": "(20 - 4) * 2 = ",
+    "intermediates": [
+      "16",
+      "multiplication"
+    ],
+    "foil": "8",
+    "opfoil": "subtraction",
+    "target": "32",
+    "seed": 145
+  },
+  {
+    "name": "p145R",
+    "prompt": "20 - (4 * 2) = ",
+    "intermediates": [
+      "8",
+      "subtraction"
+    ],
+    "foil": "16",
+    "opfoil": "multiplication",
+    "target": "12",
+    "seed": 145
+  },
+  {
+    "name": "p146L",
+    "prompt": "(17 - 5) * 2 = ",
+    "intermediates": [
+      "12",
+      "multiplication"
+    ],
+    "foil": "10",
+    "opfoil": "subtraction",
+    "target": "24",
+    "seed": 146
+  },
+  {
+    "name": "p146R",
+    "prompt": "17 - (5 * 2) = ",
+    "intermediates": [
+      "10",
+      "subtraction"
+    ],
+    "foil": "12",
+    "opfoil": "multiplication",
+    "target": "7",
+    "seed": 146
+  },
+  {
+    "name": "p147L",
+    "prompt": "(17 - 4) * 2 = ",
+    "intermediates": [
+      "13",
+      "multiplication"
+    ],
+    "foil": "8",
+    "opfoil": "subtraction",
+    "target": "26",
+    "seed": 147
+  },
+  {
+    "name": "p147R",
+    "prompt": "17 - (4 * 2) = ",
+    "intermediates": [
+      "8",
+      "subtraction"
+    ],
+    "foil": "13",
+    "opfoil": "multiplication",
+    "target": "9",
+    "seed": 147
+  }
+]

@@ -1,0 +1,146 @@
+{
+ "words-1": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 180,
+   "verb": 360,
+   "patient": 180,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 360,
+   "both": 0
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 27,
+   "verb": 88,
+   "patient": 27,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 360,
+   "both": 0
+  }
+ },
+ "words-2": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 180,
+   "verb": 360,
+   "patient": 180,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 360,
+   "both": 0
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 30,
+   "verb": 84,
+   "patient": 30,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 360,
+   "both": 0
+  }
+ },
+ "bigrams-1": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 191,
+   "verb": 360,
+   "patient": 191,
+   "sentence": 90,
+   "unordered": 158,
+   "reversed": 68,
+   "repeated": 202,
+   "both": 45
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 17,
+   "verb": 92,
+   "patient": 17,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 266,
+   "both": 0
+  }
+ },
+ "bigrams-2": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 207,
+   "verb": 360,
+   "patient": 207,
+   "sentence": 160,
+   "unordered": 266,
+   "reversed": 106,
+   "repeated": 94,
+   "both": 80
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 20,
+   "verb": 94,
+   "patient": 20,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 148,
+   "both": 0
+  }
+ },
+ "trigrams-1": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 360,
+   "verb": 360,
+   "patient": 360,
+   "sentence": 360,
+   "unordered": 360,
+   "reversed": 0,
+   "repeated": 0,
+   "both": 180
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 26,
+   "verb": 88,
+   "patient": 24,
+   "sentence": 0,
+   "unordered": 0,
+   "reversed": 0,
+   "repeated": 201,
+   "both": 0
+  }
+ },
+ "trigrams-2": {
+  "new_pairs": {
+   "n": 360,
+   "agent": 360,
+   "verb": 360,
+   "patient": 360,
+   "sentence": 360,
+   "unordered": 360,
+   "reversed": 0,
+   "repeated": 0,
+   "both": 180
+  },
+  "new_wording": {
+   "n": 360,
+   "agent": 26,
+   "verb": 86,
+   "patient": 24,
+   "sentence": 1,
+   "unordered": 1,
+   "reversed": 0,
+   "repeated": 223,
+   "both": 0
+  }
+ }
+}

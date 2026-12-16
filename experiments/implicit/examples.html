@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who did what? · Prefix Lens</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182e39;background:#f5f7f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.45;font-size:15px}
+main{max-width:1080px;margin:auto;padding:35px 26px}h1{font:normal 37px/1.18 Georgia,serif;letter-spacing:-.8px;margin:9px 0 10px}
+header{border-bottom:1px solid #cad9df;padding-bottom:20px}header p{margin:0;color:#435a68;max-width:790px}
+.label,label,small{font-size:12px;letter-spacing:.03em;font-weight:620;color:#50626a}.label{text-transform:uppercase;letter-spacing:.12em;color:#6723a6;font-weight:700}
+.filters{display:flex;align-items:end;flex-wrap:wrap;gap:10px;padding:19px 0 18px}label{display:grid;flex-grow:1;gap:4px}
+button,select{font:500 14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#192f39;background:white;min-height:39px;border:1px solid #bccdd6;padding:7px 10px;border-radius:7px;cursor:pointer}
+button:hover,select:hover{background:#f6efff;border-color:#8438ce}select:disabled,button:disabled{opacity:.6;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid #993fe9;outline-offset:2px}
+.box{border:1px solid #d5dfe5;border-radius:14px;background:#fff;padding:19px 21px}.line{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}.bar{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+#prompt{font:21px/1.47 Georgia,serif;max-width:895px;margin:10px 0 15px}#gold{font-weight:650;color:#163b50}#number{font-size:13px;color:#455e67;min-width:66px;text-align:center}
+#reverse{background:#6220a9;color:#fff;border:1px solid #6220a9}#reverse:hover{background:#50138d}h2{font-size:17px;margin:0}#scores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}#scores .box{padding:14px 17px}
+#scores .box:first-child{border-top:3px solid #701bc2;padding-top:12px}.answer{font:19px/1.35 Georgia,serif;margin:8px 0;overflow-wrap:anywhere}
+.hit,.miss{font-size:12px;font-weight:bold;border-radius:4px;padding:3px 7px}.hit{color:#136553;background:#def3e8}.miss{color:#963b0c;background:#ffeddf}
+.track{background:#edf1f4;height:5px;border-radius:6px;margin:10px 0 6px;overflow:hidden}.track div{background:#51788f;height:5px}.box:first-child .track div{background:#7920c4}
+#detail{display:grid;grid-template-columns:1fr 1fr;gap:20px}.strip{display:flex;gap:5px;flex-wrap:wrap}.token{padding:4px 7px;background:#f1f3f5;border-radius:5px;font-size:14px;border:1px solid #f1f3f5;unicode-bidi:isolate;overflow-wrap:anywhere}.token b{font-size:10px;color:#63737a;padding-right:4px}
+.token.match{background:#f3e9ff;border-color:#6923ae;color:#581497}.token.match b{color:#6322ab}
+h3{margin:12px 0 6px;font-size:15px}#note{margin:15px 0 0;color:#435a68;font-size:14px}footer{font-size:13px;color:#4d626c;padding:16px 1px}footer p{margin:0 0 8px}#terms{font-size:13px}
+@media(max-width:760px){#scores,#detail{grid-template-columns:1fr}main{padding:21px 13px}h1{font-size:32px}.box{padding:15px}#prompt{font-size:19px}#scores{gap:7px}.answer{margin:4px 0}}
+[hidden]{display:none!important}#effect{margin-top:14px}#effect p{font-size:14px;color:#455e67;margin:11px 0 5px}.scroll{overflow:auto}table{border-collapse:collapse;min-width:590px;width:100%;font-size:14px}td,th{padding:6px;text-align:right;border-bottom:1px solid #e2e9ee}th{text-align:right;font-size:12px;color:#50626a}td:first-child,th:first-child{text-align:left}.first{background:#e8f5ed;color:#076254;font-weight:bold}.better{color:#6a20bc;font-weight:bold}
+</style>
+<main>
+<header><div class="label">Prefix Lens &nbsp; / &nbsp; Sentence experiments</div>
+<h1>Who did what?</h1>
+<p>Read the clues, then reverse the event. The two cities stay the same. Try Nairobi &amp; Beijing on OLMo, then switch the second clue to “Subtract overlap” and watch the predicted country change.</p></header>
+<div class="filters">
+<label>Model<select id="model"></select></label>
+<label>Test set<select id="split"></select></label>
+<label>Role training<select id="training"><option value="active">Active only</option><option value="mixed">Active + passive</option></select></label>
+<label>Second clue<select id="geometry"><option value="standard">Original</option><option value="sub">Subtract overlap</option></select></label>
+<label>Noun selection<select id="mode"><option value="filter">Distinct countries</option><option value="repeat">Allow repeated names</option><option value="raw">First word</option></select></label>
+</div>
+<section class="box">
+<div class="line"><div class="label">Model input</div><div class="bar"><button id="prev" aria-label="Previous example">←</button><span id="number"></span><button id="next" aria-label="Next example">→</button><button id="reverse">Reverse roles</button></div></div>
+<p id="prompt"></p><div class="line"><span>Expected &nbsp; <span id="gold"></span></span><div class="bar"><button id="worked">Nairobi &amp; Beijing</button><button id="disagree">Next disagreement</button><button hidden id="eligible">Next eligible edit</button></div></div></section>
+<div id="scores" aria-live="polite"></div>
+<section class="box">
+<div class="line"><h2>What the two clues revealed</h2><select id="reader" aria-label="Reader to inspect"></select></div>
+<div id="detail"></div>
+<p id="note"></p>
+</section>
+<section id="effect" class="box" hidden><div class="line"><h2>Can an edit reverse both answers?</h2><span id="group"></span></div><p id="questions"></p><div class="scroll"><table id="outcomes"></table></div><p id="edited"></p></section>
+<footer><p id="terms"></p>
+<p>The percentages cover the selected test set. Each comparison uses the same V100 prompts. Every missing country counts as an error. The two cities imply countries in this fictional exercise. The supplied frame and four known verbs constrain what the reader can say.</p>
+<p>The frozen country filter uses 252 country and territory names from GeoNames (CC BY 4.0). It checks the two lists in clue order. Each slot has ten vocabulary tokens. Different tokens can look identical after removing spaces and changing case. The final-state reader uses the same supervision at the same boundaries. This file works offline.</p></footer>
+</main>
+<script id="source" type="application/json">__RECORDS__</script>
+<script>
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('source').textContent);
+const allowed=new Set(data.names.map(n=>n.toLowerCase()));
+const readers={'Prefix':'Prefix Lens','J++':'All-layer J++','final':'Final state'};
+const models={olmo:'OLMo 3 7B',qwen:'Qwen3.6 27B',gemma:'Gemma 4 31B'};
+const sets={held_countries:'8 new countries',held_cities:'New cities',active:'12 countries · active',passive:'12 countries · passive',paraphrase:'12 countries · new passive'};
+function options(id,names,keys=Object.keys(names)){
+  for(const k of keys) $(id).add(new Option(names[k],k));
+}
+options('model',models,data.models);
+options('reader',readers);
+const bySet={};
+for (const r of data.records) (bySet[r.s]??=[]).push(r);
+options('split',sets,Object.keys(sets).filter(k=>bySet[k]));
+let i=Math.max(0,bySet.held_countries.findIndex(r=>r.gold.join(' ')==='iran help colombia'));
+let rows=bySet.held_countries;
+function word(s){return s?s.slice(0,1).toUpperCase()+s.slice(1):'[missing]'}
+function say([a,v,b]){return word(a)+' will '+v+' '+word(b)+'.'}
+function compute(r,m){
+  let {a,b,sub,r:roles}=r.pred[$('model').value][m];if($('geometry').value==='sub'&&sub)b=sub;
+  const [flip,verb]=roles[$('training').value];
+  const mode=$('mode').value;
+  const ia=mode==='raw'?0:a.findIndex(t=>allowed.has(t));
+  const ib=mode==='raw'?0:b.findIndex(t=>allowed.has(t)&&(mode==='repeat'||t!==a[ia]));
+  const guess=flip?[b[ib],verb,a[ia]]:[a[ia],verb,b[ib]];
+  return {a,b,ia,ib,guess,verb,flip,hit:guess.every((t,j)=>t===r.gold[j])};
+}
+function elem(tag,name,text){const d=document.createElement(tag);d.className=name;if(text!==undefined)d.textContent=text;return d}
+function render(){
+  const row=rows[i];
+  effect(row,$('model').value);
+  $('number').textContent=(i+1)+' / '+rows.length;
+  $('prompt').textContent=row.p;
+  $('gold').textContent=say(row.gold);
+  $('scores').replaceChildren();
+  for (const [key,label] of Object.entries(readers)){
+    const q=compute(row,key);
+    const n=rows.filter(x=>compute(x,key).hit).length;
+    const card=elem('article','box'),line=elem('div','line');
+    line.append(elem('h2','',label),elem('span',q.hit?'hit':'miss',q.hit?'Exact':'Miss'));
+    const track=elem('div','track'),fill=elem('div','');
+    const rate=n/rows.length*100;
+    fill.style.width=rate+'%';track.append(fill);
+    card.append(line,elem('div','answer',say(q.guess)),track,elem('small','',rate.toFixed(1)+'% exact · '+n+' of '+rows.length));
+    $('scores').append(card);
+  }
+  const m=$('reader').value;
+  const q=compute(row,m);
+  $('detail').replaceChildren();
+  for (const [name,tokens,idx] of [['First clue · '+row.a,q.a,q.ia],['Second clue · '+row.b,q.b,q.ib]]){
+    const line=elem('div',''), strip=elem('div','strip');
+    tokens.forEach((t,k)=>{
+      const token=elem('span','token'+(k===idx?' match':''));
+      token.append(elem('b','',k+1),elem('bdi','',t||'∅'));
+      strip.append(token);
+    });
+    line.append(elem('h3','',name+' → '+word(tokens[idx])),strip);
+    $('detail').append(line);
+  }
+  $('note').textContent=readers[m]+' chose “'+q.verb+'” and assigned the '+(q.flip?'second':'first')+' clue to the actor. '+(q.ia<0||q.ib<0?'At least one clue had no qualifying word.':'The chosen tokens are outlined in purple.');
+  $('terms').textContent=$('training').disabled?'These tests use the original 264 active training examples.':'The three 12-country sets describe the same events. Switch between them to preserve the event and change its wording. Mixed training adds 264 passive rewrites to the action and order fit only. Subtraction removes the part of the second pooled clue parallel to the first.';
+}
+$('split').onchange=()=>{
+  const prev=rows;
+  rows=bySet[$('split').value];
+  if (prev.length!==rows.length || prev[0].s.startsWith('held') || rows[0].s.startsWith('held')) i=0;
+  $('training').disabled=rows[0].s.startsWith('held');
+  $('geometry').disabled=$('training').disabled; if($('training').disabled){$('training').value='active';$('geometry').value='standard';}
+  render();
+};
+for (const k of ['reader','model','training','mode','geometry']) $(k).onchange=render;
+function move(n){i=(i+n+rows.length)%rows.length;render()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('reverse').onclick=()=>move(i%2?-1:1);
+$('disagree').onclick=()=>{
+  for (let n=1;n<=rows.length;n++){
+    const r=rows[(i+n)%rows.length];
+    if(compute(r,'Prefix').hit!==compute(r,'J++').hit){move(n);return}
+  }
+  $('number').textContent='No disagreements';
+};
+function effect(r,m){
+  const e=r.effect?.[m];
+  $('effect').hidden=!e;
+  const controls=$('eligible');
+  controls.hidden=!bySet.active;
+  if (!e) return;
+  $('group').textContent=e.clean?'All four clean answers ranked first':e.relative?'Both countries preferred correctly':'Baseline failed the preference test';
+  $('group').className=e.clean?'hit':'miss';
+  $('questions').textContent='Two continuations ask about the actor and the recipient. “'+e.questions[0].trim()+' …” and “'+e.questions[1].trim()+' …”';
+  const t=$('outcomes');t.replaceChildren();
+  const columns=['Intervention','Actor · '+e.countries[0],'Actor · '+e.countries[1],'Recipient · '+e.countries[0],'Recipient · '+e.countries[1]];
+  const th=elem('tr','');
+  columns.forEach(v=>th.append(elem('th','',v)));
+  t.append(th);
+  const labels={base:'Unedited',all_first:'Action clause · block 1',order_early:'Ordinals · block '+e.early,control_early:'Other words · block '+e.early,end_early:'Period · block '+e.early,order_late:'Ordinals · block '+e.late,end_late:'Period · block '+e.late,heads:'Selected heads',matched:'Random heads'};
+  for(const [k,vals] of Object.entries(e.ranks)){
+    const tr=elem('tr','');tr.append(elem('td','',labels[k]));
+    vals.forEach((v,j)=>tr.append(elem('td',v===1?'first':v<vals[j^1]?'better':'',v)));
+    t.append(tr);
+  }
+  $('edited').textContent='A successful reversal makes '+e.countries[1]+' the actor and '+e.countries[0]+' the recipient. The table gives ranks in the model’s output after masking formatting tokens. Green means rank one. Purple marks the better of the two when neither ranks first. Earlier block numbers start at one. These edits are independent of the sentence decoder settings.';
+}
+$('worked').onclick=()=>{
+  $('split').value='paraphrase';$('split').onchange();
+  i=rows.findIndex(row=>row.id==='paraphrase-4-fund-0');
+  $('reader').value='Prefix';$('mode').value='filter';$('training').value='mixed';$('geometry').value='standard';render();
+};
+$('eligible').onclick=()=>{
+  const m=$('model').value;
+  let j=bySet.active.findIndex((r,index)=>r.effect?.[m].clean && (rows!==bySet.active||index>i));
+  const open=bySet.active.some(r=>r.effect?.[m].clean);
+  if(j<0){
+    if(open) j=bySet.active.findIndex(r=>r.effect?.[m].clean);
+    else {
+      j=bySet.active.findIndex((r,index)=>r.effect?.[m].relative && (rows!==bySet.active||index>i));
+      if(j<0) j=bySet.active.findIndex(r=>r.effect?.[m].relative);
+    }
+  }
+  if(j<0)j=bySet.active.findIndex(r=>r.effect?.[m]);
+  $('split').value='active';$('split').onchange();
+  i=Math.max(j,0);render();
+  if(!$('effect').hidden)$('effect').scrollIntoView({block:'nearest'});
+};
+
+$('training').disabled=true;$('geometry').disabled=true;
+render();
+</script>
+</html>

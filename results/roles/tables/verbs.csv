@@ -1,0 +1,121 @@
+model,test,verb,method,n,hits,pct
+olmo,main,fund,JPP,264,132,50.0
+olmo,main,fund,Prefix,264,142,53.78787878787878
+olmo,main,fund,Trigram,264,264,100.0
+olmo,main,fund,Raw single,264,130,49.24242424242424
+olmo,main,fund,Prefix single,264,133,50.378787878787875
+olmo,main,fund,BestRelative,264,201,76.13636363636364
+olmo,main,fund,Relative,264,193,73.10606060606061
+olmo,main,fund,Question single,264,237,89.77272727272727
+olmo,main,fund,Question,264,232,87.87878787878788
+olmo,main,fund,Model,264,247,93.56060606060606
+olmo,main,host,JPP,264,138,52.27272727272727
+olmo,main,host,Prefix,264,136,51.515151515151516
+olmo,main,host,Trigram,264,264,100.0
+olmo,main,host,Raw single,264,121,45.83333333333333
+olmo,main,host,Prefix single,264,134,50.75757575757576
+olmo,main,host,BestRelative,264,207,78.4090909090909
+olmo,main,host,Relative,264,197,74.62121212121212
+olmo,main,host,Question single,264,199,75.37878787878788
+olmo,main,host,Question,264,158,59.84848484848485
+olmo,main,host,Model,264,185,70.07575757575758
+olmo,transfer,grant,JPP,264,120,45.45454545454545
+olmo,transfer,grant,Prefix,264,137,51.89393939393939
+olmo,transfer,grant,Trigram,264,132,50.0
+olmo,transfer,grant,Raw single,264,192,72.72727272727273
+olmo,transfer,grant,Prefix single,264,164,62.121212121212125
+olmo,transfer,grant,BestRelative,264,161,60.984848484848484
+olmo,transfer,grant,Relative,264,157,59.46969696969697
+olmo,transfer,grant,Question single,264,204,77.27272727272727
+olmo,transfer,grant,Question,264,247,93.56060606060606
+olmo,transfer,grant,Model,264,228,86.36363636363636
+olmo,transfer,loan,JPP,264,118,44.696969696969695
+olmo,transfer,loan,Prefix,264,135,51.13636363636363
+olmo,transfer,loan,Trigram,264,132,50.0
+olmo,transfer,loan,Raw single,264,144,54.54545454545454
+olmo,transfer,loan,Prefix single,264,156,59.09090909090909
+olmo,transfer,loan,BestRelative,264,136,51.515151515151516
+olmo,transfer,loan,Relative,264,127,48.10606060606061
+olmo,transfer,loan,Question single,264,246,93.18181818181817
+olmo,transfer,loan,Question,264,215,81.43939393939394
+olmo,transfer,loan,Model,264,249,94.31818181818183
+qwen,main,fund,JPP,264,163,61.74242424242424
+qwen,main,fund,Prefix,264,152,57.57575757575758
+qwen,main,fund,Trigram,264,264,100.0
+qwen,main,fund,Raw single,264,259,98.10606060606061
+qwen,main,fund,Prefix single,264,133,50.378787878787875
+qwen,main,fund,BestRelative,264,244,92.42424242424242
+qwen,main,fund,Relative,264,256,96.96969696969697
+qwen,main,fund,Question single,264,264,100.0
+qwen,main,fund,Question,264,264,100.0
+qwen,main,fund,Model,264,264,100.0
+qwen,main,host,JPP,264,145,54.92424242424242
+qwen,main,host,Prefix,264,139,52.65151515151515
+qwen,main,host,Trigram,264,264,100.0
+qwen,main,host,Raw single,264,198,75.0
+qwen,main,host,Prefix single,264,137,51.89393939393939
+qwen,main,host,BestRelative,264,237,89.77272727272727
+qwen,main,host,Relative,264,255,96.5909090909091
+qwen,main,host,Question single,264,264,100.0
+qwen,main,host,Question,264,264,100.0
+qwen,main,host,Model,264,264,100.0
+qwen,transfer,grant,JPP,264,140,53.03030303030303
+qwen,transfer,grant,Prefix,264,149,56.439393939393945
+qwen,transfer,grant,Trigram,264,132,50.0
+qwen,transfer,grant,Raw single,264,190,71.96969696969697
+qwen,transfer,grant,Prefix single,264,132,50.0
+qwen,transfer,grant,BestRelative,264,207,78.4090909090909
+qwen,transfer,grant,Relative,264,208,78.78787878787878
+qwen,transfer,grant,Question single,264,264,100.0
+qwen,transfer,grant,Question,264,264,100.0
+qwen,transfer,grant,Model,264,264,100.0
+qwen,transfer,loan,JPP,264,135,51.13636363636363
+qwen,transfer,loan,Prefix,264,153,57.95454545454546
+qwen,transfer,loan,Trigram,264,132,50.0
+qwen,transfer,loan,Raw single,264,187,70.83333333333334
+qwen,transfer,loan,Prefix single,264,154,58.333333333333336
+qwen,transfer,loan,BestRelative,264,164,62.121212121212125
+qwen,transfer,loan,Relative,264,151,57.1969696969697
+qwen,transfer,loan,Question single,264,264,100.0
+qwen,transfer,loan,Question,264,264,100.0
+qwen,transfer,loan,Model,264,264,100.0
+gemma,main,fund,JPP,264,134,50.75757575757576
+gemma,main,fund,Prefix,264,142,53.78787878787878
+gemma,main,fund,Trigram,264,264,100.0
+gemma,main,fund,Raw single,264,249,94.31818181818183
+gemma,main,fund,Prefix single,264,133,50.378787878787875
+gemma,main,fund,BestRelative,264,257,97.34848484848484
+gemma,main,fund,Relative,264,241,91.28787878787878
+gemma,main,fund,Question single,264,259,98.10606060606061
+gemma,main,fund,Question,264,264,100.0
+gemma,main,fund,Model,264,260,98.48484848484848
+gemma,main,host,JPP,264,161,60.984848484848484
+gemma,main,host,Prefix,264,169,64.01515151515152
+gemma,main,host,Trigram,264,264,100.0
+gemma,main,host,Raw single,264,207,78.4090909090909
+gemma,main,host,Prefix single,264,153,57.95454545454546
+gemma,main,host,BestRelative,264,263,99.62121212121212
+gemma,main,host,Relative,264,235,89.01515151515152
+gemma,main,host,Question single,264,264,100.0
+gemma,main,host,Question,264,236,89.39393939393939
+gemma,main,host,Model,264,264,100.0
+gemma,transfer,grant,JPP,264,127,48.10606060606061
+gemma,transfer,grant,Prefix,264,124,46.96969696969697
+gemma,transfer,grant,Trigram,264,132,50.0
+gemma,transfer,grant,Raw single,264,185,70.07575757575758
+gemma,transfer,grant,Prefix single,264,118,44.696969696969695
+gemma,transfer,grant,BestRelative,264,181,68.56060606060606
+gemma,transfer,grant,Relative,264,180,68.18181818181817
+gemma,transfer,grant,Question single,264,264,100.0
+gemma,transfer,grant,Question,264,262,99.24242424242425
+gemma,transfer,grant,Model,264,264,100.0
+gemma,transfer,loan,JPP,264,119,45.07575757575758
+gemma,transfer,loan,Prefix,264,104,39.39393939393939
+gemma,transfer,loan,Trigram,264,132,50.0
+gemma,transfer,loan,Raw single,264,133,50.378787878787875
+gemma,transfer,loan,Prefix single,264,112,42.42424242424242
+gemma,transfer,loan,BestRelative,264,130,49.24242424242424
+gemma,transfer,loan,Relative,264,152,57.57575757575758
+gemma,transfer,loan,Question single,264,264,100.0
+gemma,transfer,loan,Question,264,263,99.62121212121212
+gemma,transfer,loan,Model,264,264,100.0

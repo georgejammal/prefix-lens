@@ -1,0 +1,14 @@
+model,split,reference,trial,common,only_reference,only_trial
+olmo,test,archive,native,286,0,0
+olmo,test,archive,volta,286,0,0
+olmo,test,native,volta,286,0,0
+olmo,official,native,volta,220,0,0
+olmo,extra,native,volta,1247,0,0
+qwen,test,archive,native,526,0,0
+qwen,test,archive,volta,526,0,0
+qwen,test,native,volta,526,0,0
+qwen,official,native,volta,214,0,0
+qwen,extra,native,volta,1247,0,0
+gemma,test,native,volta,396,28,28
+gemma,official,native,volta,214,0,0
+gemma,extra,native,volta,1247,0,0

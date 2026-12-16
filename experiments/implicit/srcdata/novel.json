@@ -1,0 +1,3434 @@
+[
+ {
+  "id": "novel-0-help-0",
+  "pair": "novel-0-help",
+  "split": "novel",
+  "group": "snake-frog",
+  "roles": [
+   "snake",
+   "help",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal starts life as a tadpole and croaks on a lily pad. The first will lend a hand to the second.",
+  "target": "The snake will help the frog."
+ },
+ {
+  "id": "novel-0-help-1",
+  "pair": "novel-0-help",
+  "split": "novel",
+  "group": "snake-frog",
+  "roles": [
+   "frog",
+   "help",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal starts life as a tadpole and croaks on a lily pad. The second will lend a hand to the first.",
+  "target": "The frog will help the snake."
+ },
+ {
+  "id": "novel-0-watch-0",
+  "pair": "novel-0-watch",
+  "split": "novel",
+  "group": "snake-frog",
+  "roles": [
+   "snake",
+   "watch",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal starts life as a tadpole and croaks on a lily pad. The first will keep an eye on the second.",
+  "target": "The snake will watch the frog."
+ },
+ {
+  "id": "novel-0-watch-1",
+  "pair": "novel-0-watch",
+  "split": "novel",
+  "group": "snake-frog",
+  "roles": [
+   "frog",
+   "watch",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal starts life as a tadpole and croaks on a lily pad. The second will keep an eye on the first.",
+  "target": "The frog will watch the snake."
+ },
+ {
+  "id": "novel-1-chase-0",
+  "pair": "novel-1-chase",
+  "split": "novel",
+  "group": "snake-spider",
+  "roles": [
+   "spider",
+   "chase",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a long legless reptile that hisses and sheds its skin. The first will run in pursuit of the second.",
+  "target": "The spider will chase the snake."
+ },
+ {
+  "id": "novel-1-chase-1",
+  "pair": "novel-1-chase",
+  "split": "novel",
+  "group": "snake-spider",
+  "roles": [
+   "snake",
+   "chase",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a long legless reptile that hisses and sheds its skin. The second will run in pursuit of the first.",
+  "target": "The snake will chase the spider."
+ },
+ {
+  "id": "novel-1-teach-0",
+  "pair": "novel-1-teach",
+  "split": "novel",
+  "group": "snake-spider",
+  "roles": [
+   "snake",
+   "teach",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal spins a web and has eight legs. The first will give a lesson to the second.",
+  "target": "The snake will teach the spider."
+ },
+ {
+  "id": "novel-1-teach-1",
+  "pair": "novel-1-teach",
+  "split": "novel",
+  "group": "snake-spider",
+  "roles": [
+   "spider",
+   "teach",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal spins a web and has eight legs. The second will give a lesson to the first.",
+  "target": "The spider will teach the snake."
+ },
+ {
+  "id": "novel-2-feed-0",
+  "pair": "novel-2-feed",
+  "split": "novel",
+  "group": "snake-bee",
+  "roles": [
+   "bee",
+   "feed",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal is a long legless reptile that hisses and sheds its skin. The first will give food to the second.",
+  "target": "The bee will feed the snake."
+ },
+ {
+  "id": "novel-2-feed-1",
+  "pair": "novel-2-feed",
+  "split": "novel",
+  "group": "snake-bee",
+  "roles": [
+   "snake",
+   "feed",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal is a long legless reptile that hisses and sheds its skin. The second will give food to the first.",
+  "target": "The snake will feed the bee."
+ },
+ {
+  "id": "novel-2-push-0",
+  "pair": "novel-2-push",
+  "split": "novel",
+  "group": "snake-bee",
+  "roles": [
+   "snake",
+   "push",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal makes honey and lives in a hive. The first will shove the second.",
+  "target": "The snake will push the bee."
+ },
+ {
+  "id": "novel-2-push-1",
+  "pair": "novel-2-push",
+  "split": "novel",
+  "group": "snake-bee",
+  "roles": [
+   "bee",
+   "push",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal makes honey and lives in a hive. The second will shove the first.",
+  "target": "The bee will push the snake."
+ },
+ {
+  "id": "novel-3-watch-0",
+  "pair": "novel-3-watch",
+  "split": "novel",
+  "group": "snake-whale",
+  "roles": [
+   "whale",
+   "watch",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a long legless reptile that hisses and sheds its skin. The first will keep an eye on the second.",
+  "target": "The whale will watch the snake."
+ },
+ {
+  "id": "novel-3-watch-1",
+  "pair": "novel-3-watch",
+  "split": "novel",
+  "group": "snake-whale",
+  "roles": [
+   "snake",
+   "watch",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a long legless reptile that hisses and sheds its skin. The second will keep an eye on the first.",
+  "target": "The snake will watch the whale."
+ },
+ {
+  "id": "novel-3-help-0",
+  "pair": "novel-3-help",
+  "split": "novel",
+  "group": "snake-whale",
+  "roles": [
+   "whale",
+   "help",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a long legless reptile that hisses and sheds its skin. The first will lend a hand to the second.",
+  "target": "The whale will help the snake."
+ },
+ {
+  "id": "novel-3-help-1",
+  "pair": "novel-3-help",
+  "split": "novel",
+  "group": "snake-whale",
+  "roles": [
+   "snake",
+   "help",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a long legless reptile that hisses and sheds its skin. The second will lend a hand to the first.",
+  "target": "The snake will help the whale."
+ },
+ {
+  "id": "novel-4-teach-0",
+  "pair": "novel-4-teach",
+  "split": "novel",
+  "group": "snake-fish",
+  "roles": [
+   "snake",
+   "teach",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal swims with fins and breathes through gills. The first will give a lesson to the second.",
+  "target": "The snake will teach the fish."
+ },
+ {
+  "id": "novel-4-teach-1",
+  "pair": "novel-4-teach",
+  "split": "novel",
+  "group": "snake-fish",
+  "roles": [
+   "fish",
+   "teach",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal swims with fins and breathes through gills. The second will give a lesson to the first.",
+  "target": "The fish will teach the snake."
+ },
+ {
+  "id": "novel-4-chase-0",
+  "pair": "novel-4-chase",
+  "split": "novel",
+  "group": "snake-fish",
+  "roles": [
+   "snake",
+   "chase",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal swims with fins and breathes through gills. The first will run in pursuit of the second.",
+  "target": "The snake will chase the fish."
+ },
+ {
+  "id": "novel-4-chase-1",
+  "pair": "novel-4-chase",
+  "split": "novel",
+  "group": "snake-fish",
+  "roles": [
+   "fish",
+   "chase",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal swims with fins and breathes through gills. The second will run in pursuit of the first.",
+  "target": "The fish will chase the snake."
+ },
+ {
+  "id": "novel-5-push-0",
+  "pair": "novel-5-push",
+  "split": "novel",
+  "group": "snake-chicken",
+  "roles": [
+   "chicken",
+   "push",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a long legless reptile that hisses and sheds its skin. The first will shove the second.",
+  "target": "The chicken will push the snake."
+ },
+ {
+  "id": "novel-5-push-1",
+  "pair": "novel-5-push",
+  "split": "novel",
+  "group": "snake-chicken",
+  "roles": [
+   "snake",
+   "push",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a long legless reptile that hisses and sheds its skin. The second will shove the first.",
+  "target": "The snake will push the chicken."
+ },
+ {
+  "id": "novel-5-feed-0",
+  "pair": "novel-5-feed",
+  "split": "novel",
+  "group": "snake-chicken",
+  "roles": [
+   "chicken",
+   "feed",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a long legless reptile that hisses and sheds its skin. The first will give food to the second.",
+  "target": "The chicken will feed the snake."
+ },
+ {
+  "id": "novel-5-feed-1",
+  "pair": "novel-5-feed",
+  "split": "novel",
+  "group": "snake-chicken",
+  "roles": [
+   "snake",
+   "feed",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a long legless reptile that hisses and sheds its skin. The second will give food to the first.",
+  "target": "The snake will feed the chicken."
+ },
+ {
+  "id": "novel-6-help-0",
+  "pair": "novel-6-help",
+  "split": "novel",
+  "group": "snake-monkey",
+  "roles": [
+   "monkey",
+   "help",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a long legless reptile that hisses and sheds its skin. The first will lend a hand to the second.",
+  "target": "The monkey will help the snake."
+ },
+ {
+  "id": "novel-6-help-1",
+  "pair": "novel-6-help",
+  "split": "novel",
+  "group": "snake-monkey",
+  "roles": [
+   "snake",
+   "help",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a long legless reptile that hisses and sheds its skin. The second will lend a hand to the first.",
+  "target": "The snake will help the monkey."
+ },
+ {
+  "id": "novel-6-watch-0",
+  "pair": "novel-6-watch",
+  "split": "novel",
+  "group": "snake-monkey",
+  "roles": [
+   "monkey",
+   "watch",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a long legless reptile that hisses and sheds its skin. The first will keep an eye on the second.",
+  "target": "The monkey will watch the snake."
+ },
+ {
+  "id": "novel-6-watch-1",
+  "pair": "novel-6-watch",
+  "split": "novel",
+  "group": "snake-monkey",
+  "roles": [
+   "snake",
+   "watch",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a long legless reptile that hisses and sheds its skin. The second will keep an eye on the first.",
+  "target": "The snake will watch the monkey."
+ },
+ {
+  "id": "novel-7-chase-0",
+  "pair": "novel-7-chase",
+  "split": "novel",
+  "group": "snake-mouse",
+  "roles": [
+   "mouse",
+   "chase",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a long legless reptile that hisses and sheds its skin. The first will run in pursuit of the second.",
+  "target": "The mouse will chase the snake."
+ },
+ {
+  "id": "novel-7-chase-1",
+  "pair": "novel-7-chase",
+  "split": "novel",
+  "group": "snake-mouse",
+  "roles": [
+   "snake",
+   "chase",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a long legless reptile that hisses and sheds its skin. The second will run in pursuit of the first.",
+  "target": "The snake will chase the mouse."
+ },
+ {
+  "id": "novel-7-teach-0",
+  "pair": "novel-7-teach",
+  "split": "novel",
+  "group": "snake-mouse",
+  "roles": [
+   "mouse",
+   "teach",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a long legless reptile that hisses and sheds its skin. The first will give a lesson to the second.",
+  "target": "The mouse will teach the snake."
+ },
+ {
+  "id": "novel-7-teach-1",
+  "pair": "novel-7-teach",
+  "split": "novel",
+  "group": "snake-mouse",
+  "roles": [
+   "snake",
+   "teach",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a long legless reptile that hisses and sheds its skin. The second will give a lesson to the first.",
+  "target": "The snake will teach the mouse."
+ },
+ {
+  "id": "novel-8-feed-0",
+  "pair": "novel-8-feed",
+  "split": "novel",
+  "group": "snake-wolf",
+  "roles": [
+   "snake",
+   "feed",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal howls at the full moon and hunts in a pack. The first will give food to the second.",
+  "target": "The snake will feed the wolf."
+ },
+ {
+  "id": "novel-8-feed-1",
+  "pair": "novel-8-feed",
+  "split": "novel",
+  "group": "snake-wolf",
+  "roles": [
+   "wolf",
+   "feed",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal howls at the full moon and hunts in a pack. The second will give food to the first.",
+  "target": "The wolf will feed the snake."
+ },
+ {
+  "id": "novel-8-push-0",
+  "pair": "novel-8-push",
+  "split": "novel",
+  "group": "snake-wolf",
+  "roles": [
+   "wolf",
+   "push",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal is a long legless reptile that hisses and sheds its skin. The first will shove the second.",
+  "target": "The wolf will push the snake."
+ },
+ {
+  "id": "novel-8-push-1",
+  "pair": "novel-8-push",
+  "split": "novel",
+  "group": "snake-wolf",
+  "roles": [
+   "snake",
+   "push",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal is a long legless reptile that hisses and sheds its skin. The second will shove the first.",
+  "target": "The snake will push the wolf."
+ },
+ {
+  "id": "novel-9-watch-0",
+  "pair": "novel-9-watch",
+  "split": "novel",
+  "group": "snake-owl",
+  "roles": [
+   "snake",
+   "watch",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal is a nocturnal bird that hoots and rotates its head. The first will keep an eye on the second.",
+  "target": "The snake will watch the owl."
+ },
+ {
+  "id": "novel-9-watch-1",
+  "pair": "novel-9-watch",
+  "split": "novel",
+  "group": "snake-owl",
+  "roles": [
+   "owl",
+   "watch",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal is a nocturnal bird that hoots and rotates its head. The second will keep an eye on the first.",
+  "target": "The owl will watch the snake."
+ },
+ {
+  "id": "novel-9-help-0",
+  "pair": "novel-9-help",
+  "split": "novel",
+  "group": "snake-owl",
+  "roles": [
+   "owl",
+   "help",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal is a long legless reptile that hisses and sheds its skin. The first will lend a hand to the second.",
+  "target": "The owl will help the snake."
+ },
+ {
+  "id": "novel-9-help-1",
+  "pair": "novel-9-help",
+  "split": "novel",
+  "group": "snake-owl",
+  "roles": [
+   "snake",
+   "help",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal is a long legless reptile that hisses and sheds its skin. The second will lend a hand to the first.",
+  "target": "The snake will help the owl."
+ },
+ {
+  "id": "novel-10-teach-0",
+  "pair": "novel-10-teach",
+  "split": "novel",
+  "group": "snake-camel",
+  "roles": [
+   "camel",
+   "teach",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a long legless reptile that hisses and sheds its skin. The first will give a lesson to the second.",
+  "target": "The camel will teach the snake."
+ },
+ {
+  "id": "novel-10-teach-1",
+  "pair": "novel-10-teach",
+  "split": "novel",
+  "group": "snake-camel",
+  "roles": [
+   "snake",
+   "teach",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a long legless reptile that hisses and sheds its skin. The second will give a lesson to the first.",
+  "target": "The snake will teach the camel."
+ },
+ {
+  "id": "novel-10-chase-0",
+  "pair": "novel-10-chase",
+  "split": "novel",
+  "group": "snake-camel",
+  "roles": [
+   "snake",
+   "chase",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal crosses the desert with humps on its back. The first will run in pursuit of the second.",
+  "target": "The snake will chase the camel."
+ },
+ {
+  "id": "novel-10-chase-1",
+  "pair": "novel-10-chase",
+  "split": "novel",
+  "group": "snake-camel",
+  "roles": [
+   "camel",
+   "chase",
+   "snake"
+  ],
+  "prompt": "In this fable, the first animal is a long legless reptile that hisses and sheds its skin. The second animal crosses the desert with humps on its back. The second will run in pursuit of the first.",
+  "target": "The camel will chase the snake."
+ },
+ {
+  "id": "novel-11-push-0",
+  "pair": "novel-11-push",
+  "split": "novel",
+  "group": "frog-spider",
+  "roles": [
+   "spider",
+   "push",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal starts life as a tadpole and croaks on a lily pad. The first will shove the second.",
+  "target": "The spider will push the frog."
+ },
+ {
+  "id": "novel-11-push-1",
+  "pair": "novel-11-push",
+  "split": "novel",
+  "group": "frog-spider",
+  "roles": [
+   "frog",
+   "push",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal starts life as a tadpole and croaks on a lily pad. The second will shove the first.",
+  "target": "The frog will push the spider."
+ },
+ {
+  "id": "novel-11-feed-0",
+  "pair": "novel-11-feed",
+  "split": "novel",
+  "group": "frog-spider",
+  "roles": [
+   "spider",
+   "feed",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal starts life as a tadpole and croaks on a lily pad. The first will give food to the second.",
+  "target": "The spider will feed the frog."
+ },
+ {
+  "id": "novel-11-feed-1",
+  "pair": "novel-11-feed",
+  "split": "novel",
+  "group": "frog-spider",
+  "roles": [
+   "frog",
+   "feed",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal starts life as a tadpole and croaks on a lily pad. The second will give food to the first.",
+  "target": "The frog will feed the spider."
+ },
+ {
+  "id": "novel-12-help-0",
+  "pair": "novel-12-help",
+  "split": "novel",
+  "group": "frog-bee",
+  "roles": [
+   "bee",
+   "help",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal starts life as a tadpole and croaks on a lily pad. The first will lend a hand to the second.",
+  "target": "The bee will help the frog."
+ },
+ {
+  "id": "novel-12-help-1",
+  "pair": "novel-12-help",
+  "split": "novel",
+  "group": "frog-bee",
+  "roles": [
+   "frog",
+   "help",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal starts life as a tadpole and croaks on a lily pad. The second will lend a hand to the first.",
+  "target": "The frog will help the bee."
+ },
+ {
+  "id": "novel-12-watch-0",
+  "pair": "novel-12-watch",
+  "split": "novel",
+  "group": "frog-bee",
+  "roles": [
+   "bee",
+   "watch",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal starts life as a tadpole and croaks on a lily pad. The first will keep an eye on the second.",
+  "target": "The bee will watch the frog."
+ },
+ {
+  "id": "novel-12-watch-1",
+  "pair": "novel-12-watch",
+  "split": "novel",
+  "group": "frog-bee",
+  "roles": [
+   "frog",
+   "watch",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal starts life as a tadpole and croaks on a lily pad. The second will keep an eye on the first.",
+  "target": "The frog will watch the bee."
+ },
+ {
+  "id": "novel-13-chase-0",
+  "pair": "novel-13-chase",
+  "split": "novel",
+  "group": "frog-whale",
+  "roles": [
+   "whale",
+   "chase",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal starts life as a tadpole and croaks on a lily pad. The first will run in pursuit of the second.",
+  "target": "The whale will chase the frog."
+ },
+ {
+  "id": "novel-13-chase-1",
+  "pair": "novel-13-chase",
+  "split": "novel",
+  "group": "frog-whale",
+  "roles": [
+   "frog",
+   "chase",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal starts life as a tadpole and croaks on a lily pad. The second will run in pursuit of the first.",
+  "target": "The frog will chase the whale."
+ },
+ {
+  "id": "novel-13-teach-0",
+  "pair": "novel-13-teach",
+  "split": "novel",
+  "group": "frog-whale",
+  "roles": [
+   "whale",
+   "teach",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal starts life as a tadpole and croaks on a lily pad. The first will give a lesson to the second.",
+  "target": "The whale will teach the frog."
+ },
+ {
+  "id": "novel-13-teach-1",
+  "pair": "novel-13-teach",
+  "split": "novel",
+  "group": "frog-whale",
+  "roles": [
+   "frog",
+   "teach",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal starts life as a tadpole and croaks on a lily pad. The second will give a lesson to the first.",
+  "target": "The frog will teach the whale."
+ },
+ {
+  "id": "novel-14-feed-0",
+  "pair": "novel-14-feed",
+  "split": "novel",
+  "group": "frog-fish",
+  "roles": [
+   "frog",
+   "feed",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swims with fins and breathes through gills. The first will give food to the second.",
+  "target": "The frog will feed the fish."
+ },
+ {
+  "id": "novel-14-feed-1",
+  "pair": "novel-14-feed",
+  "split": "novel",
+  "group": "frog-fish",
+  "roles": [
+   "fish",
+   "feed",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swims with fins and breathes through gills. The second will give food to the first.",
+  "target": "The fish will feed the frog."
+ },
+ {
+  "id": "novel-14-push-0",
+  "pair": "novel-14-push",
+  "split": "novel",
+  "group": "frog-fish",
+  "roles": [
+   "frog",
+   "push",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swims with fins and breathes through gills. The first will shove the second.",
+  "target": "The frog will push the fish."
+ },
+ {
+  "id": "novel-14-push-1",
+  "pair": "novel-14-push",
+  "split": "novel",
+  "group": "frog-fish",
+  "roles": [
+   "fish",
+   "push",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swims with fins and breathes through gills. The second will shove the first.",
+  "target": "The fish will push the frog."
+ },
+ {
+  "id": "novel-15-watch-0",
+  "pair": "novel-15-watch",
+  "split": "novel",
+  "group": "frog-chicken",
+  "roles": [
+   "chicken",
+   "watch",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal starts life as a tadpole and croaks on a lily pad. The first will keep an eye on the second.",
+  "target": "The chicken will watch the frog."
+ },
+ {
+  "id": "novel-15-watch-1",
+  "pair": "novel-15-watch",
+  "split": "novel",
+  "group": "frog-chicken",
+  "roles": [
+   "frog",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal starts life as a tadpole and croaks on a lily pad. The second will keep an eye on the first.",
+  "target": "The frog will watch the chicken."
+ },
+ {
+  "id": "novel-15-help-0",
+  "pair": "novel-15-help",
+  "split": "novel",
+  "group": "frog-chicken",
+  "roles": [
+   "frog",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal lays eggs in a coop and clucks. The first will lend a hand to the second.",
+  "target": "The frog will help the chicken."
+ },
+ {
+  "id": "novel-15-help-1",
+  "pair": "novel-15-help",
+  "split": "novel",
+  "group": "frog-chicken",
+  "roles": [
+   "chicken",
+   "help",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal lays eggs in a coop and clucks. The second will lend a hand to the first.",
+  "target": "The chicken will help the frog."
+ },
+ {
+  "id": "novel-16-teach-0",
+  "pair": "novel-16-teach",
+  "split": "novel",
+  "group": "frog-monkey",
+  "roles": [
+   "frog",
+   "teach",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swings from branch to branch and peels bananas. The first will give a lesson to the second.",
+  "target": "The frog will teach the monkey."
+ },
+ {
+  "id": "novel-16-teach-1",
+  "pair": "novel-16-teach",
+  "split": "novel",
+  "group": "frog-monkey",
+  "roles": [
+   "monkey",
+   "teach",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal swings from branch to branch and peels bananas. The second will give a lesson to the first.",
+  "target": "The monkey will teach the frog."
+ },
+ {
+  "id": "novel-16-chase-0",
+  "pair": "novel-16-chase",
+  "split": "novel",
+  "group": "frog-monkey",
+  "roles": [
+   "monkey",
+   "chase",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal starts life as a tadpole and croaks on a lily pad. The first will run in pursuit of the second.",
+  "target": "The monkey will chase the frog."
+ },
+ {
+  "id": "novel-16-chase-1",
+  "pair": "novel-16-chase",
+  "split": "novel",
+  "group": "frog-monkey",
+  "roles": [
+   "frog",
+   "chase",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal starts life as a tadpole and croaks on a lily pad. The second will run in pursuit of the first.",
+  "target": "The frog will chase the monkey."
+ },
+ {
+  "id": "novel-17-push-0",
+  "pair": "novel-17-push",
+  "split": "novel",
+  "group": "frog-mouse",
+  "roles": [
+   "frog",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will shove the second.",
+  "target": "The frog will push the mouse."
+ },
+ {
+  "id": "novel-17-push-1",
+  "pair": "novel-17-push",
+  "split": "novel",
+  "group": "frog-mouse",
+  "roles": [
+   "mouse",
+   "push",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will shove the first.",
+  "target": "The mouse will push the frog."
+ },
+ {
+  "id": "novel-17-feed-0",
+  "pair": "novel-17-feed",
+  "split": "novel",
+  "group": "frog-mouse",
+  "roles": [
+   "mouse",
+   "feed",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal starts life as a tadpole and croaks on a lily pad. The first will give food to the second.",
+  "target": "The mouse will feed the frog."
+ },
+ {
+  "id": "novel-17-feed-1",
+  "pair": "novel-17-feed",
+  "split": "novel",
+  "group": "frog-mouse",
+  "roles": [
+   "frog",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal starts life as a tadpole and croaks on a lily pad. The second will give food to the first.",
+  "target": "The frog will feed the mouse."
+ },
+ {
+  "id": "novel-18-help-0",
+  "pair": "novel-18-help",
+  "split": "novel",
+  "group": "frog-wolf",
+  "roles": [
+   "frog",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal howls at the full moon and hunts in a pack. The first will lend a hand to the second.",
+  "target": "The frog will help the wolf."
+ },
+ {
+  "id": "novel-18-help-1",
+  "pair": "novel-18-help",
+  "split": "novel",
+  "group": "frog-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal howls at the full moon and hunts in a pack. The second will lend a hand to the first.",
+  "target": "The wolf will help the frog."
+ },
+ {
+  "id": "novel-18-watch-0",
+  "pair": "novel-18-watch",
+  "split": "novel",
+  "group": "frog-wolf",
+  "roles": [
+   "frog",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The frog will watch the wolf."
+ },
+ {
+  "id": "novel-18-watch-1",
+  "pair": "novel-18-watch",
+  "split": "novel",
+  "group": "frog-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the frog."
+ },
+ {
+  "id": "novel-19-chase-0",
+  "pair": "novel-19-chase",
+  "split": "novel",
+  "group": "frog-owl",
+  "roles": [
+   "frog",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal is a nocturnal bird that hoots and rotates its head. The first will run in pursuit of the second.",
+  "target": "The frog will chase the owl."
+ },
+ {
+  "id": "novel-19-chase-1",
+  "pair": "novel-19-chase",
+  "split": "novel",
+  "group": "frog-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal is a nocturnal bird that hoots and rotates its head. The second will run in pursuit of the first.",
+  "target": "The owl will chase the frog."
+ },
+ {
+  "id": "novel-19-teach-0",
+  "pair": "novel-19-teach",
+  "split": "novel",
+  "group": "frog-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal starts life as a tadpole and croaks on a lily pad. The first will give a lesson to the second.",
+  "target": "The owl will teach the frog."
+ },
+ {
+  "id": "novel-19-teach-1",
+  "pair": "novel-19-teach",
+  "split": "novel",
+  "group": "frog-owl",
+  "roles": [
+   "frog",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal starts life as a tadpole and croaks on a lily pad. The second will give a lesson to the first.",
+  "target": "The frog will teach the owl."
+ },
+ {
+  "id": "novel-20-feed-0",
+  "pair": "novel-20-feed",
+  "split": "novel",
+  "group": "frog-camel",
+  "roles": [
+   "frog",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal crosses the desert with humps on its back. The first will give food to the second.",
+  "target": "The frog will feed the camel."
+ },
+ {
+  "id": "novel-20-feed-1",
+  "pair": "novel-20-feed",
+  "split": "novel",
+  "group": "frog-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal crosses the desert with humps on its back. The second will give food to the first.",
+  "target": "The camel will feed the frog."
+ },
+ {
+  "id": "novel-20-push-0",
+  "pair": "novel-20-push",
+  "split": "novel",
+  "group": "frog-camel",
+  "roles": [
+   "frog",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal crosses the desert with humps on its back. The first will shove the second.",
+  "target": "The frog will push the camel."
+ },
+ {
+  "id": "novel-20-push-1",
+  "pair": "novel-20-push",
+  "split": "novel",
+  "group": "frog-camel",
+  "roles": [
+   "camel",
+   "push",
+   "frog"
+  ],
+  "prompt": "In this fable, the first animal starts life as a tadpole and croaks on a lily pad. The second animal crosses the desert with humps on its back. The second will shove the first.",
+  "target": "The camel will push the frog."
+ },
+ {
+  "id": "novel-21-watch-0",
+  "pair": "novel-21-watch",
+  "split": "novel",
+  "group": "spider-bee",
+  "roles": [
+   "bee",
+   "watch",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal spins a web and has eight legs. The first will keep an eye on the second.",
+  "target": "The bee will watch the spider."
+ },
+ {
+  "id": "novel-21-watch-1",
+  "pair": "novel-21-watch",
+  "split": "novel",
+  "group": "spider-bee",
+  "roles": [
+   "spider",
+   "watch",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal spins a web and has eight legs. The second will keep an eye on the first.",
+  "target": "The spider will watch the bee."
+ },
+ {
+  "id": "novel-21-help-0",
+  "pair": "novel-21-help",
+  "split": "novel",
+  "group": "spider-bee",
+  "roles": [
+   "spider",
+   "help",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal makes honey and lives in a hive. The first will lend a hand to the second.",
+  "target": "The spider will help the bee."
+ },
+ {
+  "id": "novel-21-help-1",
+  "pair": "novel-21-help",
+  "split": "novel",
+  "group": "spider-bee",
+  "roles": [
+   "bee",
+   "help",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal makes honey and lives in a hive. The second will lend a hand to the first.",
+  "target": "The bee will help the spider."
+ },
+ {
+  "id": "novel-22-teach-0",
+  "pair": "novel-22-teach",
+  "split": "novel",
+  "group": "spider-whale",
+  "roles": [
+   "whale",
+   "teach",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal spins a web and has eight legs. The first will give a lesson to the second.",
+  "target": "The whale will teach the spider."
+ },
+ {
+  "id": "novel-22-teach-1",
+  "pair": "novel-22-teach",
+  "split": "novel",
+  "group": "spider-whale",
+  "roles": [
+   "spider",
+   "teach",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal spins a web and has eight legs. The second will give a lesson to the first.",
+  "target": "The spider will teach the whale."
+ },
+ {
+  "id": "novel-22-chase-0",
+  "pair": "novel-22-chase",
+  "split": "novel",
+  "group": "spider-whale",
+  "roles": [
+   "whale",
+   "chase",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal spins a web and has eight legs. The first will run in pursuit of the second.",
+  "target": "The whale will chase the spider."
+ },
+ {
+  "id": "novel-22-chase-1",
+  "pair": "novel-22-chase",
+  "split": "novel",
+  "group": "spider-whale",
+  "roles": [
+   "spider",
+   "chase",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal spins a web and has eight legs. The second will run in pursuit of the first.",
+  "target": "The spider will chase the whale."
+ },
+ {
+  "id": "novel-23-push-0",
+  "pair": "novel-23-push",
+  "split": "novel",
+  "group": "spider-fish",
+  "roles": [
+   "spider",
+   "push",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal swims with fins and breathes through gills. The first will shove the second.",
+  "target": "The spider will push the fish."
+ },
+ {
+  "id": "novel-23-push-1",
+  "pair": "novel-23-push",
+  "split": "novel",
+  "group": "spider-fish",
+  "roles": [
+   "fish",
+   "push",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal swims with fins and breathes through gills. The second will shove the first.",
+  "target": "The fish will push the spider."
+ },
+ {
+  "id": "novel-23-feed-0",
+  "pair": "novel-23-feed",
+  "split": "novel",
+  "group": "spider-fish",
+  "roles": [
+   "fish",
+   "feed",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal spins a web and has eight legs. The first will give food to the second.",
+  "target": "The fish will feed the spider."
+ },
+ {
+  "id": "novel-23-feed-1",
+  "pair": "novel-23-feed",
+  "split": "novel",
+  "group": "spider-fish",
+  "roles": [
+   "spider",
+   "feed",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal spins a web and has eight legs. The second will give food to the first.",
+  "target": "The spider will feed the fish."
+ },
+ {
+  "id": "novel-24-help-0",
+  "pair": "novel-24-help",
+  "split": "novel",
+  "group": "spider-chicken",
+  "roles": [
+   "spider",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal lays eggs in a coop and clucks. The first will lend a hand to the second.",
+  "target": "The spider will help the chicken."
+ },
+ {
+  "id": "novel-24-help-1",
+  "pair": "novel-24-help",
+  "split": "novel",
+  "group": "spider-chicken",
+  "roles": [
+   "chicken",
+   "help",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal lays eggs in a coop and clucks. The second will lend a hand to the first.",
+  "target": "The chicken will help the spider."
+ },
+ {
+  "id": "novel-24-watch-0",
+  "pair": "novel-24-watch",
+  "split": "novel",
+  "group": "spider-chicken",
+  "roles": [
+   "spider",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal lays eggs in a coop and clucks. The first will keep an eye on the second.",
+  "target": "The spider will watch the chicken."
+ },
+ {
+  "id": "novel-24-watch-1",
+  "pair": "novel-24-watch",
+  "split": "novel",
+  "group": "spider-chicken",
+  "roles": [
+   "chicken",
+   "watch",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal lays eggs in a coop and clucks. The second will keep an eye on the first.",
+  "target": "The chicken will watch the spider."
+ },
+ {
+  "id": "novel-25-chase-0",
+  "pair": "novel-25-chase",
+  "split": "novel",
+  "group": "spider-monkey",
+  "roles": [
+   "spider",
+   "chase",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal swings from branch to branch and peels bananas. The first will run in pursuit of the second.",
+  "target": "The spider will chase the monkey."
+ },
+ {
+  "id": "novel-25-chase-1",
+  "pair": "novel-25-chase",
+  "split": "novel",
+  "group": "spider-monkey",
+  "roles": [
+   "monkey",
+   "chase",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal swings from branch to branch and peels bananas. The second will run in pursuit of the first.",
+  "target": "The monkey will chase the spider."
+ },
+ {
+  "id": "novel-25-teach-0",
+  "pair": "novel-25-teach",
+  "split": "novel",
+  "group": "spider-monkey",
+  "roles": [
+   "monkey",
+   "teach",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal spins a web and has eight legs. The first will give a lesson to the second.",
+  "target": "The monkey will teach the spider."
+ },
+ {
+  "id": "novel-25-teach-1",
+  "pair": "novel-25-teach",
+  "split": "novel",
+  "group": "spider-monkey",
+  "roles": [
+   "spider",
+   "teach",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal spins a web and has eight legs. The second will give a lesson to the first.",
+  "target": "The spider will teach the monkey."
+ },
+ {
+  "id": "novel-26-feed-0",
+  "pair": "novel-26-feed",
+  "split": "novel",
+  "group": "spider-mouse",
+  "roles": [
+   "spider",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will give food to the second.",
+  "target": "The spider will feed the mouse."
+ },
+ {
+  "id": "novel-26-feed-1",
+  "pair": "novel-26-feed",
+  "split": "novel",
+  "group": "spider-mouse",
+  "roles": [
+   "mouse",
+   "feed",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will give food to the first.",
+  "target": "The mouse will feed the spider."
+ },
+ {
+  "id": "novel-26-push-0",
+  "pair": "novel-26-push",
+  "split": "novel",
+  "group": "spider-mouse",
+  "roles": [
+   "mouse",
+   "push",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal spins a web and has eight legs. The first will shove the second.",
+  "target": "The mouse will push the spider."
+ },
+ {
+  "id": "novel-26-push-1",
+  "pair": "novel-26-push",
+  "split": "novel",
+  "group": "spider-mouse",
+  "roles": [
+   "spider",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal spins a web and has eight legs. The second will shove the first.",
+  "target": "The spider will push the mouse."
+ },
+ {
+  "id": "novel-27-watch-0",
+  "pair": "novel-27-watch",
+  "split": "novel",
+  "group": "spider-wolf",
+  "roles": [
+   "spider",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The spider will watch the wolf."
+ },
+ {
+  "id": "novel-27-watch-1",
+  "pair": "novel-27-watch",
+  "split": "novel",
+  "group": "spider-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the spider."
+ },
+ {
+  "id": "novel-27-help-0",
+  "pair": "novel-27-help",
+  "split": "novel",
+  "group": "spider-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal spins a web and has eight legs. The first will lend a hand to the second.",
+  "target": "The wolf will help the spider."
+ },
+ {
+  "id": "novel-27-help-1",
+  "pair": "novel-27-help",
+  "split": "novel",
+  "group": "spider-wolf",
+  "roles": [
+   "spider",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal spins a web and has eight legs. The second will lend a hand to the first.",
+  "target": "The spider will help the wolf."
+ },
+ {
+  "id": "novel-28-teach-0",
+  "pair": "novel-28-teach",
+  "split": "novel",
+  "group": "spider-owl",
+  "roles": [
+   "spider",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a nocturnal bird that hoots and rotates its head. The first will give a lesson to the second.",
+  "target": "The spider will teach the owl."
+ },
+ {
+  "id": "novel-28-teach-1",
+  "pair": "novel-28-teach",
+  "split": "novel",
+  "group": "spider-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a nocturnal bird that hoots and rotates its head. The second will give a lesson to the first.",
+  "target": "The owl will teach the spider."
+ },
+ {
+  "id": "novel-28-chase-0",
+  "pair": "novel-28-chase",
+  "split": "novel",
+  "group": "spider-owl",
+  "roles": [
+   "spider",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a nocturnal bird that hoots and rotates its head. The first will run in pursuit of the second.",
+  "target": "The spider will chase the owl."
+ },
+ {
+  "id": "novel-28-chase-1",
+  "pair": "novel-28-chase",
+  "split": "novel",
+  "group": "spider-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal is a nocturnal bird that hoots and rotates its head. The second will run in pursuit of the first.",
+  "target": "The owl will chase the spider."
+ },
+ {
+  "id": "novel-29-push-0",
+  "pair": "novel-29-push",
+  "split": "novel",
+  "group": "spider-camel",
+  "roles": [
+   "spider",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal crosses the desert with humps on its back. The first will shove the second.",
+  "target": "The spider will push the camel."
+ },
+ {
+  "id": "novel-29-push-1",
+  "pair": "novel-29-push",
+  "split": "novel",
+  "group": "spider-camel",
+  "roles": [
+   "camel",
+   "push",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal spins a web and has eight legs. The second animal crosses the desert with humps on its back. The second will shove the first.",
+  "target": "The camel will push the spider."
+ },
+ {
+  "id": "novel-29-feed-0",
+  "pair": "novel-29-feed",
+  "split": "novel",
+  "group": "spider-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "spider"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal spins a web and has eight legs. The first will give food to the second.",
+  "target": "The camel will feed the spider."
+ },
+ {
+  "id": "novel-29-feed-1",
+  "pair": "novel-29-feed",
+  "split": "novel",
+  "group": "spider-camel",
+  "roles": [
+   "spider",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal spins a web and has eight legs. The second will give food to the first.",
+  "target": "The spider will feed the camel."
+ },
+ {
+  "id": "novel-30-help-0",
+  "pair": "novel-30-help",
+  "split": "novel",
+  "group": "bee-whale",
+  "roles": [
+   "whale",
+   "help",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal makes honey and lives in a hive. The first will lend a hand to the second.",
+  "target": "The whale will help the bee."
+ },
+ {
+  "id": "novel-30-help-1",
+  "pair": "novel-30-help",
+  "split": "novel",
+  "group": "bee-whale",
+  "roles": [
+   "bee",
+   "help",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal makes honey and lives in a hive. The second will lend a hand to the first.",
+  "target": "The bee will help the whale."
+ },
+ {
+  "id": "novel-30-watch-0",
+  "pair": "novel-30-watch",
+  "split": "novel",
+  "group": "bee-whale",
+  "roles": [
+   "whale",
+   "watch",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal makes honey and lives in a hive. The first will keep an eye on the second.",
+  "target": "The whale will watch the bee."
+ },
+ {
+  "id": "novel-30-watch-1",
+  "pair": "novel-30-watch",
+  "split": "novel",
+  "group": "bee-whale",
+  "roles": [
+   "bee",
+   "watch",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal makes honey and lives in a hive. The second will keep an eye on the first.",
+  "target": "The bee will watch the whale."
+ },
+ {
+  "id": "novel-31-chase-0",
+  "pair": "novel-31-chase",
+  "split": "novel",
+  "group": "bee-fish",
+  "roles": [
+   "bee",
+   "chase",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal swims with fins and breathes through gills. The first will run in pursuit of the second.",
+  "target": "The bee will chase the fish."
+ },
+ {
+  "id": "novel-31-chase-1",
+  "pair": "novel-31-chase",
+  "split": "novel",
+  "group": "bee-fish",
+  "roles": [
+   "fish",
+   "chase",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal swims with fins and breathes through gills. The second will run in pursuit of the first.",
+  "target": "The fish will chase the bee."
+ },
+ {
+  "id": "novel-31-teach-0",
+  "pair": "novel-31-teach",
+  "split": "novel",
+  "group": "bee-fish",
+  "roles": [
+   "fish",
+   "teach",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal makes honey and lives in a hive. The first will give a lesson to the second.",
+  "target": "The fish will teach the bee."
+ },
+ {
+  "id": "novel-31-teach-1",
+  "pair": "novel-31-teach",
+  "split": "novel",
+  "group": "bee-fish",
+  "roles": [
+   "bee",
+   "teach",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal makes honey and lives in a hive. The second will give a lesson to the first.",
+  "target": "The bee will teach the fish."
+ },
+ {
+  "id": "novel-32-feed-0",
+  "pair": "novel-32-feed",
+  "split": "novel",
+  "group": "bee-chicken",
+  "roles": [
+   "chicken",
+   "feed",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal makes honey and lives in a hive. The first will give food to the second.",
+  "target": "The chicken will feed the bee."
+ },
+ {
+  "id": "novel-32-feed-1",
+  "pair": "novel-32-feed",
+  "split": "novel",
+  "group": "bee-chicken",
+  "roles": [
+   "bee",
+   "feed",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal makes honey and lives in a hive. The second will give food to the first.",
+  "target": "The bee will feed the chicken."
+ },
+ {
+  "id": "novel-32-push-0",
+  "pair": "novel-32-push",
+  "split": "novel",
+  "group": "bee-chicken",
+  "roles": [
+   "bee",
+   "push",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal lays eggs in a coop and clucks. The first will shove the second.",
+  "target": "The bee will push the chicken."
+ },
+ {
+  "id": "novel-32-push-1",
+  "pair": "novel-32-push",
+  "split": "novel",
+  "group": "bee-chicken",
+  "roles": [
+   "chicken",
+   "push",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal lays eggs in a coop and clucks. The second will shove the first.",
+  "target": "The chicken will push the bee."
+ },
+ {
+  "id": "novel-33-watch-0",
+  "pair": "novel-33-watch",
+  "split": "novel",
+  "group": "bee-monkey",
+  "roles": [
+   "monkey",
+   "watch",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal makes honey and lives in a hive. The first will keep an eye on the second.",
+  "target": "The monkey will watch the bee."
+ },
+ {
+  "id": "novel-33-watch-1",
+  "pair": "novel-33-watch",
+  "split": "novel",
+  "group": "bee-monkey",
+  "roles": [
+   "bee",
+   "watch",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal makes honey and lives in a hive. The second will keep an eye on the first.",
+  "target": "The bee will watch the monkey."
+ },
+ {
+  "id": "novel-33-help-0",
+  "pair": "novel-33-help",
+  "split": "novel",
+  "group": "bee-monkey",
+  "roles": [
+   "monkey",
+   "help",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal makes honey and lives in a hive. The first will lend a hand to the second.",
+  "target": "The monkey will help the bee."
+ },
+ {
+  "id": "novel-33-help-1",
+  "pair": "novel-33-help",
+  "split": "novel",
+  "group": "bee-monkey",
+  "roles": [
+   "bee",
+   "help",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal makes honey and lives in a hive. The second will lend a hand to the first.",
+  "target": "The bee will help the monkey."
+ },
+ {
+  "id": "novel-34-teach-0",
+  "pair": "novel-34-teach",
+  "split": "novel",
+  "group": "bee-mouse",
+  "roles": [
+   "bee",
+   "teach",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will give a lesson to the second.",
+  "target": "The bee will teach the mouse."
+ },
+ {
+  "id": "novel-34-teach-1",
+  "pair": "novel-34-teach",
+  "split": "novel",
+  "group": "bee-mouse",
+  "roles": [
+   "mouse",
+   "teach",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will give a lesson to the first.",
+  "target": "The mouse will teach the bee."
+ },
+ {
+  "id": "novel-34-chase-0",
+  "pair": "novel-34-chase",
+  "split": "novel",
+  "group": "bee-mouse",
+  "roles": [
+   "mouse",
+   "chase",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal makes honey and lives in a hive. The first will run in pursuit of the second.",
+  "target": "The mouse will chase the bee."
+ },
+ {
+  "id": "novel-34-chase-1",
+  "pair": "novel-34-chase",
+  "split": "novel",
+  "group": "bee-mouse",
+  "roles": [
+   "bee",
+   "chase",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal makes honey and lives in a hive. The second will run in pursuit of the first.",
+  "target": "The bee will chase the mouse."
+ },
+ {
+  "id": "novel-35-push-0",
+  "pair": "novel-35-push",
+  "split": "novel",
+  "group": "bee-wolf",
+  "roles": [
+   "wolf",
+   "push",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal makes honey and lives in a hive. The first will shove the second.",
+  "target": "The wolf will push the bee."
+ },
+ {
+  "id": "novel-35-push-1",
+  "pair": "novel-35-push",
+  "split": "novel",
+  "group": "bee-wolf",
+  "roles": [
+   "bee",
+   "push",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal makes honey and lives in a hive. The second will shove the first.",
+  "target": "The bee will push the wolf."
+ },
+ {
+  "id": "novel-35-feed-0",
+  "pair": "novel-35-feed",
+  "split": "novel",
+  "group": "bee-wolf",
+  "roles": [
+   "wolf",
+   "feed",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal makes honey and lives in a hive. The first will give food to the second.",
+  "target": "The wolf will feed the bee."
+ },
+ {
+  "id": "novel-35-feed-1",
+  "pair": "novel-35-feed",
+  "split": "novel",
+  "group": "bee-wolf",
+  "roles": [
+   "bee",
+   "feed",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal makes honey and lives in a hive. The second will give food to the first.",
+  "target": "The bee will feed the wolf."
+ },
+ {
+  "id": "novel-36-help-0",
+  "pair": "novel-36-help",
+  "split": "novel",
+  "group": "bee-owl",
+  "roles": [
+   "bee",
+   "help",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal is a nocturnal bird that hoots and rotates its head. The first will lend a hand to the second.",
+  "target": "The bee will help the owl."
+ },
+ {
+  "id": "novel-36-help-1",
+  "pair": "novel-36-help",
+  "split": "novel",
+  "group": "bee-owl",
+  "roles": [
+   "owl",
+   "help",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal is a nocturnal bird that hoots and rotates its head. The second will lend a hand to the first.",
+  "target": "The owl will help the bee."
+ },
+ {
+  "id": "novel-36-watch-0",
+  "pair": "novel-36-watch",
+  "split": "novel",
+  "group": "bee-owl",
+  "roles": [
+   "owl",
+   "watch",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal makes honey and lives in a hive. The first will keep an eye on the second.",
+  "target": "The owl will watch the bee."
+ },
+ {
+  "id": "novel-36-watch-1",
+  "pair": "novel-36-watch",
+  "split": "novel",
+  "group": "bee-owl",
+  "roles": [
+   "bee",
+   "watch",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal makes honey and lives in a hive. The second will keep an eye on the first.",
+  "target": "The bee will watch the owl."
+ },
+ {
+  "id": "novel-37-chase-0",
+  "pair": "novel-37-chase",
+  "split": "novel",
+  "group": "bee-camel",
+  "roles": [
+   "bee",
+   "chase",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal crosses the desert with humps on its back. The first will run in pursuit of the second.",
+  "target": "The bee will chase the camel."
+ },
+ {
+  "id": "novel-37-chase-1",
+  "pair": "novel-37-chase",
+  "split": "novel",
+  "group": "bee-camel",
+  "roles": [
+   "camel",
+   "chase",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal makes honey and lives in a hive. The second animal crosses the desert with humps on its back. The second will run in pursuit of the first.",
+  "target": "The camel will chase the bee."
+ },
+ {
+  "id": "novel-37-teach-0",
+  "pair": "novel-37-teach",
+  "split": "novel",
+  "group": "bee-camel",
+  "roles": [
+   "camel",
+   "teach",
+   "bee"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal makes honey and lives in a hive. The first will give a lesson to the second.",
+  "target": "The camel will teach the bee."
+ },
+ {
+  "id": "novel-37-teach-1",
+  "pair": "novel-37-teach",
+  "split": "novel",
+  "group": "bee-camel",
+  "roles": [
+   "bee",
+   "teach",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal makes honey and lives in a hive. The second will give a lesson to the first.",
+  "target": "The bee will teach the camel."
+ },
+ {
+  "id": "novel-38-feed-0",
+  "pair": "novel-38-feed",
+  "split": "novel",
+  "group": "whale-fish",
+  "roles": [
+   "fish",
+   "feed",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal is a huge marine mammal that breathes through a blowhole. The first will give food to the second.",
+  "target": "The fish will feed the whale."
+ },
+ {
+  "id": "novel-38-feed-1",
+  "pair": "novel-38-feed",
+  "split": "novel",
+  "group": "whale-fish",
+  "roles": [
+   "whale",
+   "feed",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal is a huge marine mammal that breathes through a blowhole. The second will give food to the first.",
+  "target": "The whale will feed the fish."
+ },
+ {
+  "id": "novel-38-push-0",
+  "pair": "novel-38-push",
+  "split": "novel",
+  "group": "whale-fish",
+  "roles": [
+   "whale",
+   "push",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal swims with fins and breathes through gills. The first will shove the second.",
+  "target": "The whale will push the fish."
+ },
+ {
+  "id": "novel-38-push-1",
+  "pair": "novel-38-push",
+  "split": "novel",
+  "group": "whale-fish",
+  "roles": [
+   "fish",
+   "push",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal swims with fins and breathes through gills. The second will shove the first.",
+  "target": "The fish will push the whale."
+ },
+ {
+  "id": "novel-39-watch-0",
+  "pair": "novel-39-watch",
+  "split": "novel",
+  "group": "whale-chicken",
+  "roles": [
+   "chicken",
+   "watch",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a huge marine mammal that breathes through a blowhole. The first will keep an eye on the second.",
+  "target": "The chicken will watch the whale."
+ },
+ {
+  "id": "novel-39-watch-1",
+  "pair": "novel-39-watch",
+  "split": "novel",
+  "group": "whale-chicken",
+  "roles": [
+   "whale",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a huge marine mammal that breathes through a blowhole. The second will keep an eye on the first.",
+  "target": "The whale will watch the chicken."
+ },
+ {
+  "id": "novel-39-help-0",
+  "pair": "novel-39-help",
+  "split": "novel",
+  "group": "whale-chicken",
+  "roles": [
+   "chicken",
+   "help",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a huge marine mammal that breathes through a blowhole. The first will lend a hand to the second.",
+  "target": "The chicken will help the whale."
+ },
+ {
+  "id": "novel-39-help-1",
+  "pair": "novel-39-help",
+  "split": "novel",
+  "group": "whale-chicken",
+  "roles": [
+   "whale",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a huge marine mammal that breathes through a blowhole. The second will lend a hand to the first.",
+  "target": "The whale will help the chicken."
+ },
+ {
+  "id": "novel-40-teach-0",
+  "pair": "novel-40-teach",
+  "split": "novel",
+  "group": "whale-monkey",
+  "roles": [
+   "monkey",
+   "teach",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a huge marine mammal that breathes through a blowhole. The first will give a lesson to the second.",
+  "target": "The monkey will teach the whale."
+ },
+ {
+  "id": "novel-40-teach-1",
+  "pair": "novel-40-teach",
+  "split": "novel",
+  "group": "whale-monkey",
+  "roles": [
+   "whale",
+   "teach",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a huge marine mammal that breathes through a blowhole. The second will give a lesson to the first.",
+  "target": "The whale will teach the monkey."
+ },
+ {
+  "id": "novel-40-chase-0",
+  "pair": "novel-40-chase",
+  "split": "novel",
+  "group": "whale-monkey",
+  "roles": [
+   "monkey",
+   "chase",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a huge marine mammal that breathes through a blowhole. The first will run in pursuit of the second.",
+  "target": "The monkey will chase the whale."
+ },
+ {
+  "id": "novel-40-chase-1",
+  "pair": "novel-40-chase",
+  "split": "novel",
+  "group": "whale-monkey",
+  "roles": [
+   "whale",
+   "chase",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a huge marine mammal that breathes through a blowhole. The second will run in pursuit of the first.",
+  "target": "The whale will chase the monkey."
+ },
+ {
+  "id": "novel-41-push-0",
+  "pair": "novel-41-push",
+  "split": "novel",
+  "group": "whale-mouse",
+  "roles": [
+   "whale",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will shove the second.",
+  "target": "The whale will push the mouse."
+ },
+ {
+  "id": "novel-41-push-1",
+  "pair": "novel-41-push",
+  "split": "novel",
+  "group": "whale-mouse",
+  "roles": [
+   "mouse",
+   "push",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will shove the first.",
+  "target": "The mouse will push the whale."
+ },
+ {
+  "id": "novel-41-feed-0",
+  "pair": "novel-41-feed",
+  "split": "novel",
+  "group": "whale-mouse",
+  "roles": [
+   "mouse",
+   "feed",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a huge marine mammal that breathes through a blowhole. The first will give food to the second.",
+  "target": "The mouse will feed the whale."
+ },
+ {
+  "id": "novel-41-feed-1",
+  "pair": "novel-41-feed",
+  "split": "novel",
+  "group": "whale-mouse",
+  "roles": [
+   "whale",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a huge marine mammal that breathes through a blowhole. The second will give food to the first.",
+  "target": "The whale will feed the mouse."
+ },
+ {
+  "id": "novel-42-help-0",
+  "pair": "novel-42-help",
+  "split": "novel",
+  "group": "whale-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal is a huge marine mammal that breathes through a blowhole. The first will lend a hand to the second.",
+  "target": "The wolf will help the whale."
+ },
+ {
+  "id": "novel-42-help-1",
+  "pair": "novel-42-help",
+  "split": "novel",
+  "group": "whale-wolf",
+  "roles": [
+   "whale",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal is a huge marine mammal that breathes through a blowhole. The second will lend a hand to the first.",
+  "target": "The whale will help the wolf."
+ },
+ {
+  "id": "novel-42-watch-0",
+  "pair": "novel-42-watch",
+  "split": "novel",
+  "group": "whale-wolf",
+  "roles": [
+   "whale",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The whale will watch the wolf."
+ },
+ {
+  "id": "novel-42-watch-1",
+  "pair": "novel-42-watch",
+  "split": "novel",
+  "group": "whale-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the whale."
+ },
+ {
+  "id": "novel-43-chase-0",
+  "pair": "novel-43-chase",
+  "split": "novel",
+  "group": "whale-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal is a huge marine mammal that breathes through a blowhole. The first will run in pursuit of the second.",
+  "target": "The owl will chase the whale."
+ },
+ {
+  "id": "novel-43-chase-1",
+  "pair": "novel-43-chase",
+  "split": "novel",
+  "group": "whale-owl",
+  "roles": [
+   "whale",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal is a huge marine mammal that breathes through a blowhole. The second will run in pursuit of the first.",
+  "target": "The whale will chase the owl."
+ },
+ {
+  "id": "novel-43-teach-0",
+  "pair": "novel-43-teach",
+  "split": "novel",
+  "group": "whale-owl",
+  "roles": [
+   "whale",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a nocturnal bird that hoots and rotates its head. The first will give a lesson to the second.",
+  "target": "The whale will teach the owl."
+ },
+ {
+  "id": "novel-43-teach-1",
+  "pair": "novel-43-teach",
+  "split": "novel",
+  "group": "whale-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal is a nocturnal bird that hoots and rotates its head. The second will give a lesson to the first.",
+  "target": "The owl will teach the whale."
+ },
+ {
+  "id": "novel-44-feed-0",
+  "pair": "novel-44-feed",
+  "split": "novel",
+  "group": "whale-camel",
+  "roles": [
+   "whale",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal crosses the desert with humps on its back. The first will give food to the second.",
+  "target": "The whale will feed the camel."
+ },
+ {
+  "id": "novel-44-feed-1",
+  "pair": "novel-44-feed",
+  "split": "novel",
+  "group": "whale-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal is a huge marine mammal that breathes through a blowhole. The second animal crosses the desert with humps on its back. The second will give food to the first.",
+  "target": "The camel will feed the whale."
+ },
+ {
+  "id": "novel-44-push-0",
+  "pair": "novel-44-push",
+  "split": "novel",
+  "group": "whale-camel",
+  "roles": [
+   "camel",
+   "push",
+   "whale"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a huge marine mammal that breathes through a blowhole. The first will shove the second.",
+  "target": "The camel will push the whale."
+ },
+ {
+  "id": "novel-44-push-1",
+  "pair": "novel-44-push",
+  "split": "novel",
+  "group": "whale-camel",
+  "roles": [
+   "whale",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a huge marine mammal that breathes through a blowhole. The second will shove the first.",
+  "target": "The whale will push the camel."
+ },
+ {
+  "id": "novel-45-watch-0",
+  "pair": "novel-45-watch",
+  "split": "novel",
+  "group": "fish-chicken",
+  "roles": [
+   "chicken",
+   "watch",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swims with fins and breathes through gills. The first will keep an eye on the second.",
+  "target": "The chicken will watch the fish."
+ },
+ {
+  "id": "novel-45-watch-1",
+  "pair": "novel-45-watch",
+  "split": "novel",
+  "group": "fish-chicken",
+  "roles": [
+   "fish",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swims with fins and breathes through gills. The second will keep an eye on the first.",
+  "target": "The fish will watch the chicken."
+ },
+ {
+  "id": "novel-45-help-0",
+  "pair": "novel-45-help",
+  "split": "novel",
+  "group": "fish-chicken",
+  "roles": [
+   "chicken",
+   "help",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swims with fins and breathes through gills. The first will lend a hand to the second.",
+  "target": "The chicken will help the fish."
+ },
+ {
+  "id": "novel-45-help-1",
+  "pair": "novel-45-help",
+  "split": "novel",
+  "group": "fish-chicken",
+  "roles": [
+   "fish",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swims with fins and breathes through gills. The second will lend a hand to the first.",
+  "target": "The fish will help the chicken."
+ },
+ {
+  "id": "novel-46-teach-0",
+  "pair": "novel-46-teach",
+  "split": "novel",
+  "group": "fish-monkey",
+  "roles": [
+   "monkey",
+   "teach",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal swims with fins and breathes through gills. The first will give a lesson to the second.",
+  "target": "The monkey will teach the fish."
+ },
+ {
+  "id": "novel-46-teach-1",
+  "pair": "novel-46-teach",
+  "split": "novel",
+  "group": "fish-monkey",
+  "roles": [
+   "fish",
+   "teach",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal swims with fins and breathes through gills. The second will give a lesson to the first.",
+  "target": "The fish will teach the monkey."
+ },
+ {
+  "id": "novel-46-chase-0",
+  "pair": "novel-46-chase",
+  "split": "novel",
+  "group": "fish-monkey",
+  "roles": [
+   "monkey",
+   "chase",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal swims with fins and breathes through gills. The first will run in pursuit of the second.",
+  "target": "The monkey will chase the fish."
+ },
+ {
+  "id": "novel-46-chase-1",
+  "pair": "novel-46-chase",
+  "split": "novel",
+  "group": "fish-monkey",
+  "roles": [
+   "fish",
+   "chase",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal swims with fins and breathes through gills. The second will run in pursuit of the first.",
+  "target": "The fish will chase the monkey."
+ },
+ {
+  "id": "novel-47-push-0",
+  "pair": "novel-47-push",
+  "split": "novel",
+  "group": "fish-mouse",
+  "roles": [
+   "fish",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will shove the second.",
+  "target": "The fish will push the mouse."
+ },
+ {
+  "id": "novel-47-push-1",
+  "pair": "novel-47-push",
+  "split": "novel",
+  "group": "fish-mouse",
+  "roles": [
+   "mouse",
+   "push",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will shove the first.",
+  "target": "The mouse will push the fish."
+ },
+ {
+  "id": "novel-47-feed-0",
+  "pair": "novel-47-feed",
+  "split": "novel",
+  "group": "fish-mouse",
+  "roles": [
+   "mouse",
+   "feed",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swims with fins and breathes through gills. The first will give food to the second.",
+  "target": "The mouse will feed the fish."
+ },
+ {
+  "id": "novel-47-feed-1",
+  "pair": "novel-47-feed",
+  "split": "novel",
+  "group": "fish-mouse",
+  "roles": [
+   "fish",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swims with fins and breathes through gills. The second will give food to the first.",
+  "target": "The fish will feed the mouse."
+ },
+ {
+  "id": "novel-48-help-0",
+  "pair": "novel-48-help",
+  "split": "novel",
+  "group": "fish-wolf",
+  "roles": [
+   "fish",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal howls at the full moon and hunts in a pack. The first will lend a hand to the second.",
+  "target": "The fish will help the wolf."
+ },
+ {
+  "id": "novel-48-help-1",
+  "pair": "novel-48-help",
+  "split": "novel",
+  "group": "fish-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal howls at the full moon and hunts in a pack. The second will lend a hand to the first.",
+  "target": "The wolf will help the fish."
+ },
+ {
+  "id": "novel-48-watch-0",
+  "pair": "novel-48-watch",
+  "split": "novel",
+  "group": "fish-wolf",
+  "roles": [
+   "fish",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The fish will watch the wolf."
+ },
+ {
+  "id": "novel-48-watch-1",
+  "pair": "novel-48-watch",
+  "split": "novel",
+  "group": "fish-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the fish."
+ },
+ {
+  "id": "novel-49-chase-0",
+  "pair": "novel-49-chase",
+  "split": "novel",
+  "group": "fish-owl",
+  "roles": [
+   "fish",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal is a nocturnal bird that hoots and rotates its head. The first will run in pursuit of the second.",
+  "target": "The fish will chase the owl."
+ },
+ {
+  "id": "novel-49-chase-1",
+  "pair": "novel-49-chase",
+  "split": "novel",
+  "group": "fish-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal swims with fins and breathes through gills. The second animal is a nocturnal bird that hoots and rotates its head. The second will run in pursuit of the first.",
+  "target": "The owl will chase the fish."
+ },
+ {
+  "id": "novel-49-teach-0",
+  "pair": "novel-49-teach",
+  "split": "novel",
+  "group": "fish-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal swims with fins and breathes through gills. The first will give a lesson to the second.",
+  "target": "The owl will teach the fish."
+ },
+ {
+  "id": "novel-49-teach-1",
+  "pair": "novel-49-teach",
+  "split": "novel",
+  "group": "fish-owl",
+  "roles": [
+   "fish",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal swims with fins and breathes through gills. The second will give a lesson to the first.",
+  "target": "The fish will teach the owl."
+ },
+ {
+  "id": "novel-50-feed-0",
+  "pair": "novel-50-feed",
+  "split": "novel",
+  "group": "fish-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal swims with fins and breathes through gills. The first will give food to the second.",
+  "target": "The camel will feed the fish."
+ },
+ {
+  "id": "novel-50-feed-1",
+  "pair": "novel-50-feed",
+  "split": "novel",
+  "group": "fish-camel",
+  "roles": [
+   "fish",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal swims with fins and breathes through gills. The second will give food to the first.",
+  "target": "The fish will feed the camel."
+ },
+ {
+  "id": "novel-50-push-0",
+  "pair": "novel-50-push",
+  "split": "novel",
+  "group": "fish-camel",
+  "roles": [
+   "camel",
+   "push",
+   "fish"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal swims with fins and breathes through gills. The first will shove the second.",
+  "target": "The camel will push the fish."
+ },
+ {
+  "id": "novel-50-push-1",
+  "pair": "novel-50-push",
+  "split": "novel",
+  "group": "fish-camel",
+  "roles": [
+   "fish",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal swims with fins and breathes through gills. The second will shove the first.",
+  "target": "The fish will push the camel."
+ },
+ {
+  "id": "novel-51-watch-0",
+  "pair": "novel-51-watch",
+  "split": "novel",
+  "group": "chicken-monkey",
+  "roles": [
+   "chicken",
+   "watch",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swings from branch to branch and peels bananas. The first will keep an eye on the second.",
+  "target": "The chicken will watch the monkey."
+ },
+ {
+  "id": "novel-51-watch-1",
+  "pair": "novel-51-watch",
+  "split": "novel",
+  "group": "chicken-monkey",
+  "roles": [
+   "monkey",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swings from branch to branch and peels bananas. The second will keep an eye on the first.",
+  "target": "The monkey will watch the chicken."
+ },
+ {
+  "id": "novel-51-help-0",
+  "pair": "novel-51-help",
+  "split": "novel",
+  "group": "chicken-monkey",
+  "roles": [
+   "chicken",
+   "help",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swings from branch to branch and peels bananas. The first will lend a hand to the second.",
+  "target": "The chicken will help the monkey."
+ },
+ {
+  "id": "novel-51-help-1",
+  "pair": "novel-51-help",
+  "split": "novel",
+  "group": "chicken-monkey",
+  "roles": [
+   "monkey",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal swings from branch to branch and peels bananas. The second will lend a hand to the first.",
+  "target": "The monkey will help the chicken."
+ },
+ {
+  "id": "novel-52-teach-0",
+  "pair": "novel-52-teach",
+  "split": "novel",
+  "group": "chicken-mouse",
+  "roles": [
+   "chicken",
+   "teach",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will give a lesson to the second.",
+  "target": "The chicken will teach the mouse."
+ },
+ {
+  "id": "novel-52-teach-1",
+  "pair": "novel-52-teach",
+  "split": "novel",
+  "group": "chicken-mouse",
+  "roles": [
+   "mouse",
+   "teach",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will give a lesson to the first.",
+  "target": "The mouse will teach the chicken."
+ },
+ {
+  "id": "novel-52-chase-0",
+  "pair": "novel-52-chase",
+  "split": "novel",
+  "group": "chicken-mouse",
+  "roles": [
+   "chicken",
+   "chase",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will run in pursuit of the second.",
+  "target": "The chicken will chase the mouse."
+ },
+ {
+  "id": "novel-52-chase-1",
+  "pair": "novel-52-chase",
+  "split": "novel",
+  "group": "chicken-mouse",
+  "roles": [
+   "mouse",
+   "chase",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will run in pursuit of the first.",
+  "target": "The mouse will chase the chicken."
+ },
+ {
+  "id": "novel-53-push-0",
+  "pair": "novel-53-push",
+  "split": "novel",
+  "group": "chicken-wolf",
+  "roles": [
+   "wolf",
+   "push",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal lays eggs in a coop and clucks. The first will shove the second.",
+  "target": "The wolf will push the chicken."
+ },
+ {
+  "id": "novel-53-push-1",
+  "pair": "novel-53-push",
+  "split": "novel",
+  "group": "chicken-wolf",
+  "roles": [
+   "chicken",
+   "push",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal lays eggs in a coop and clucks. The second will shove the first.",
+  "target": "The chicken will push the wolf."
+ },
+ {
+  "id": "novel-53-feed-0",
+  "pair": "novel-53-feed",
+  "split": "novel",
+  "group": "chicken-wolf",
+  "roles": [
+   "chicken",
+   "feed",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal howls at the full moon and hunts in a pack. The first will give food to the second.",
+  "target": "The chicken will feed the wolf."
+ },
+ {
+  "id": "novel-53-feed-1",
+  "pair": "novel-53-feed",
+  "split": "novel",
+  "group": "chicken-wolf",
+  "roles": [
+   "wolf",
+   "feed",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal howls at the full moon and hunts in a pack. The second will give food to the first.",
+  "target": "The wolf will feed the chicken."
+ },
+ {
+  "id": "novel-54-help-0",
+  "pair": "novel-54-help",
+  "split": "novel",
+  "group": "chicken-owl",
+  "roles": [
+   "chicken",
+   "help",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a nocturnal bird that hoots and rotates its head. The first will lend a hand to the second.",
+  "target": "The chicken will help the owl."
+ },
+ {
+  "id": "novel-54-help-1",
+  "pair": "novel-54-help",
+  "split": "novel",
+  "group": "chicken-owl",
+  "roles": [
+   "owl",
+   "help",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal is a nocturnal bird that hoots and rotates its head. The second will lend a hand to the first.",
+  "target": "The owl will help the chicken."
+ },
+ {
+  "id": "novel-54-watch-0",
+  "pair": "novel-54-watch",
+  "split": "novel",
+  "group": "chicken-owl",
+  "roles": [
+   "owl",
+   "watch",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal lays eggs in a coop and clucks. The first will keep an eye on the second.",
+  "target": "The owl will watch the chicken."
+ },
+ {
+  "id": "novel-54-watch-1",
+  "pair": "novel-54-watch",
+  "split": "novel",
+  "group": "chicken-owl",
+  "roles": [
+   "chicken",
+   "watch",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal lays eggs in a coop and clucks. The second will keep an eye on the first.",
+  "target": "The chicken will watch the owl."
+ },
+ {
+  "id": "novel-55-chase-0",
+  "pair": "novel-55-chase",
+  "split": "novel",
+  "group": "chicken-camel",
+  "roles": [
+   "chicken",
+   "chase",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal crosses the desert with humps on its back. The first will run in pursuit of the second.",
+  "target": "The chicken will chase the camel."
+ },
+ {
+  "id": "novel-55-chase-1",
+  "pair": "novel-55-chase",
+  "split": "novel",
+  "group": "chicken-camel",
+  "roles": [
+   "camel",
+   "chase",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal lays eggs in a coop and clucks. The second animal crosses the desert with humps on its back. The second will run in pursuit of the first.",
+  "target": "The camel will chase the chicken."
+ },
+ {
+  "id": "novel-55-teach-0",
+  "pair": "novel-55-teach",
+  "split": "novel",
+  "group": "chicken-camel",
+  "roles": [
+   "camel",
+   "teach",
+   "chicken"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal lays eggs in a coop and clucks. The first will give a lesson to the second.",
+  "target": "The camel will teach the chicken."
+ },
+ {
+  "id": "novel-55-teach-1",
+  "pair": "novel-55-teach",
+  "split": "novel",
+  "group": "chicken-camel",
+  "roles": [
+   "chicken",
+   "teach",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal lays eggs in a coop and clucks. The second will give a lesson to the first.",
+  "target": "The chicken will teach the camel."
+ },
+ {
+  "id": "novel-56-feed-0",
+  "pair": "novel-56-feed",
+  "split": "novel",
+  "group": "monkey-mouse",
+  "roles": [
+   "mouse",
+   "feed",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swings from branch to branch and peels bananas. The first will give food to the second.",
+  "target": "The mouse will feed the monkey."
+ },
+ {
+  "id": "novel-56-feed-1",
+  "pair": "novel-56-feed",
+  "split": "novel",
+  "group": "monkey-mouse",
+  "roles": [
+   "monkey",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swings from branch to branch and peels bananas. The second will give food to the first.",
+  "target": "The monkey will feed the mouse."
+ },
+ {
+  "id": "novel-56-push-0",
+  "pair": "novel-56-push",
+  "split": "novel",
+  "group": "monkey-mouse",
+  "roles": [
+   "mouse",
+   "push",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swings from branch to branch and peels bananas. The first will shove the second.",
+  "target": "The mouse will push the monkey."
+ },
+ {
+  "id": "novel-56-push-1",
+  "pair": "novel-56-push",
+  "split": "novel",
+  "group": "monkey-mouse",
+  "roles": [
+   "monkey",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal swings from branch to branch and peels bananas. The second will shove the first.",
+  "target": "The monkey will push the mouse."
+ },
+ {
+  "id": "novel-57-watch-0",
+  "pair": "novel-57-watch",
+  "split": "novel",
+  "group": "monkey-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal swings from branch to branch and peels bananas. The first will keep an eye on the second.",
+  "target": "The wolf will watch the monkey."
+ },
+ {
+  "id": "novel-57-watch-1",
+  "pair": "novel-57-watch",
+  "split": "novel",
+  "group": "monkey-wolf",
+  "roles": [
+   "monkey",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal swings from branch to branch and peels bananas. The second will keep an eye on the first.",
+  "target": "The monkey will watch the wolf."
+ },
+ {
+  "id": "novel-57-help-0",
+  "pair": "novel-57-help",
+  "split": "novel",
+  "group": "monkey-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal swings from branch to branch and peels bananas. The first will lend a hand to the second.",
+  "target": "The wolf will help the monkey."
+ },
+ {
+  "id": "novel-57-help-1",
+  "pair": "novel-57-help",
+  "split": "novel",
+  "group": "monkey-wolf",
+  "roles": [
+   "monkey",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal howls at the full moon and hunts in a pack. The second animal swings from branch to branch and peels bananas. The second will lend a hand to the first.",
+  "target": "The monkey will help the wolf."
+ },
+ {
+  "id": "novel-58-teach-0",
+  "pair": "novel-58-teach",
+  "split": "novel",
+  "group": "monkey-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal swings from branch to branch and peels bananas. The first will give a lesson to the second.",
+  "target": "The owl will teach the monkey."
+ },
+ {
+  "id": "novel-58-teach-1",
+  "pair": "novel-58-teach",
+  "split": "novel",
+  "group": "monkey-owl",
+  "roles": [
+   "monkey",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal swings from branch to branch and peels bananas. The second will give a lesson to the first.",
+  "target": "The monkey will teach the owl."
+ },
+ {
+  "id": "novel-58-chase-0",
+  "pair": "novel-58-chase",
+  "split": "novel",
+  "group": "monkey-owl",
+  "roles": [
+   "monkey",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a nocturnal bird that hoots and rotates its head. The first will run in pursuit of the second.",
+  "target": "The monkey will chase the owl."
+ },
+ {
+  "id": "novel-58-chase-1",
+  "pair": "novel-58-chase",
+  "split": "novel",
+  "group": "monkey-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal is a nocturnal bird that hoots and rotates its head. The second will run in pursuit of the first.",
+  "target": "The owl will chase the monkey."
+ },
+ {
+  "id": "novel-59-push-0",
+  "pair": "novel-59-push",
+  "split": "novel",
+  "group": "monkey-camel",
+  "roles": [
+   "monkey",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal crosses the desert with humps on its back. The first will shove the second.",
+  "target": "The monkey will push the camel."
+ },
+ {
+  "id": "novel-59-push-1",
+  "pair": "novel-59-push",
+  "split": "novel",
+  "group": "monkey-camel",
+  "roles": [
+   "camel",
+   "push",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal crosses the desert with humps on its back. The second will shove the first.",
+  "target": "The camel will push the monkey."
+ },
+ {
+  "id": "novel-59-feed-0",
+  "pair": "novel-59-feed",
+  "split": "novel",
+  "group": "monkey-camel",
+  "roles": [
+   "monkey",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal crosses the desert with humps on its back. The first will give food to the second.",
+  "target": "The monkey will feed the camel."
+ },
+ {
+  "id": "novel-59-feed-1",
+  "pair": "novel-59-feed",
+  "split": "novel",
+  "group": "monkey-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "monkey"
+  ],
+  "prompt": "In this fable, the first animal swings from branch to branch and peels bananas. The second animal crosses the desert with humps on its back. The second will give food to the first.",
+  "target": "The camel will feed the monkey."
+ },
+ {
+  "id": "novel-60-help-0",
+  "pair": "novel-60-help",
+  "split": "novel",
+  "group": "mouse-wolf",
+  "roles": [
+   "mouse",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal howls at the full moon and hunts in a pack. The first will lend a hand to the second.",
+  "target": "The mouse will help the wolf."
+ },
+ {
+  "id": "novel-60-help-1",
+  "pair": "novel-60-help",
+  "split": "novel",
+  "group": "mouse-wolf",
+  "roles": [
+   "wolf",
+   "help",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal howls at the full moon and hunts in a pack. The second will lend a hand to the first.",
+  "target": "The wolf will help the mouse."
+ },
+ {
+  "id": "novel-60-watch-0",
+  "pair": "novel-60-watch",
+  "split": "novel",
+  "group": "mouse-wolf",
+  "roles": [
+   "mouse",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The mouse will watch the wolf."
+ },
+ {
+  "id": "novel-60-watch-1",
+  "pair": "novel-60-watch",
+  "split": "novel",
+  "group": "mouse-wolf",
+  "roles": [
+   "wolf",
+   "watch",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the mouse."
+ },
+ {
+  "id": "novel-61-chase-0",
+  "pair": "novel-61-chase",
+  "split": "novel",
+  "group": "mouse-owl",
+  "roles": [
+   "mouse",
+   "chase",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a nocturnal bird that hoots and rotates its head. The first will run in pursuit of the second.",
+  "target": "The mouse will chase the owl."
+ },
+ {
+  "id": "novel-61-chase-1",
+  "pair": "novel-61-chase",
+  "split": "novel",
+  "group": "mouse-owl",
+  "roles": [
+   "owl",
+   "chase",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a nocturnal bird that hoots and rotates its head. The second will run in pursuit of the first.",
+  "target": "The owl will chase the mouse."
+ },
+ {
+  "id": "novel-61-teach-0",
+  "pair": "novel-61-teach",
+  "split": "novel",
+  "group": "mouse-owl",
+  "roles": [
+   "mouse",
+   "teach",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a nocturnal bird that hoots and rotates its head. The first will give a lesson to the second.",
+  "target": "The mouse will teach the owl."
+ },
+ {
+  "id": "novel-61-teach-1",
+  "pair": "novel-61-teach",
+  "split": "novel",
+  "group": "mouse-owl",
+  "roles": [
+   "owl",
+   "teach",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal is a nocturnal bird that hoots and rotates its head. The second will give a lesson to the first.",
+  "target": "The owl will teach the mouse."
+ },
+ {
+  "id": "novel-62-feed-0",
+  "pair": "novel-62-feed",
+  "split": "novel",
+  "group": "mouse-camel",
+  "roles": [
+   "mouse",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal crosses the desert with humps on its back. The first will give food to the second.",
+  "target": "The mouse will feed the camel."
+ },
+ {
+  "id": "novel-62-feed-1",
+  "pair": "novel-62-feed",
+  "split": "novel",
+  "group": "mouse-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal squeaks and nibbles cheese beside a tiny hole in the wall. The second animal crosses the desert with humps on its back. The second will give food to the first.",
+  "target": "The camel will feed the mouse."
+ },
+ {
+  "id": "novel-62-push-0",
+  "pair": "novel-62-push",
+  "split": "novel",
+  "group": "mouse-camel",
+  "roles": [
+   "camel",
+   "push",
+   "mouse"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The first will shove the second.",
+  "target": "The camel will push the mouse."
+ },
+ {
+  "id": "novel-62-push-1",
+  "pair": "novel-62-push",
+  "split": "novel",
+  "group": "mouse-camel",
+  "roles": [
+   "mouse",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal squeaks and nibbles cheese beside a tiny hole in the wall. The second will shove the first.",
+  "target": "The mouse will push the camel."
+ },
+ {
+  "id": "novel-63-watch-0",
+  "pair": "novel-63-watch",
+  "split": "novel",
+  "group": "wolf-owl",
+  "roles": [
+   "owl",
+   "watch",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal howls at the full moon and hunts in a pack. The first will keep an eye on the second.",
+  "target": "The owl will watch the wolf."
+ },
+ {
+  "id": "novel-63-watch-1",
+  "pair": "novel-63-watch",
+  "split": "novel",
+  "group": "wolf-owl",
+  "roles": [
+   "wolf",
+   "watch",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal howls at the full moon and hunts in a pack. The second will keep an eye on the first.",
+  "target": "The wolf will watch the owl."
+ },
+ {
+  "id": "novel-63-help-0",
+  "pair": "novel-63-help",
+  "split": "novel",
+  "group": "wolf-owl",
+  "roles": [
+   "owl",
+   "help",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal howls at the full moon and hunts in a pack. The first will lend a hand to the second.",
+  "target": "The owl will help the wolf."
+ },
+ {
+  "id": "novel-63-help-1",
+  "pair": "novel-63-help",
+  "split": "novel",
+  "group": "wolf-owl",
+  "roles": [
+   "wolf",
+   "help",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal is a nocturnal bird that hoots and rotates its head. The second animal howls at the full moon and hunts in a pack. The second will lend a hand to the first.",
+  "target": "The wolf will help the owl."
+ },
+ {
+  "id": "novel-64-teach-0",
+  "pair": "novel-64-teach",
+  "split": "novel",
+  "group": "wolf-camel",
+  "roles": [
+   "camel",
+   "teach",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal howls at the full moon and hunts in a pack. The first will give a lesson to the second.",
+  "target": "The camel will teach the wolf."
+ },
+ {
+  "id": "novel-64-teach-1",
+  "pair": "novel-64-teach",
+  "split": "novel",
+  "group": "wolf-camel",
+  "roles": [
+   "wolf",
+   "teach",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal howls at the full moon and hunts in a pack. The second will give a lesson to the first.",
+  "target": "The wolf will teach the camel."
+ },
+ {
+  "id": "novel-64-chase-0",
+  "pair": "novel-64-chase",
+  "split": "novel",
+  "group": "wolf-camel",
+  "roles": [
+   "camel",
+   "chase",
+   "wolf"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal howls at the full moon and hunts in a pack. The first will run in pursuit of the second.",
+  "target": "The camel will chase the wolf."
+ },
+ {
+  "id": "novel-64-chase-1",
+  "pair": "novel-64-chase",
+  "split": "novel",
+  "group": "wolf-camel",
+  "roles": [
+   "wolf",
+   "chase",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal howls at the full moon and hunts in a pack. The second will run in pursuit of the first.",
+  "target": "The wolf will chase the camel."
+ },
+ {
+  "id": "novel-65-push-0",
+  "pair": "novel-65-push",
+  "split": "novel",
+  "group": "owl-camel",
+  "roles": [
+   "camel",
+   "push",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a nocturnal bird that hoots and rotates its head. The first will shove the second.",
+  "target": "The camel will push the owl."
+ },
+ {
+  "id": "novel-65-push-1",
+  "pair": "novel-65-push",
+  "split": "novel",
+  "group": "owl-camel",
+  "roles": [
+   "owl",
+   "push",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a nocturnal bird that hoots and rotates its head. The second will shove the first.",
+  "target": "The owl will push the camel."
+ },
+ {
+  "id": "novel-65-feed-0",
+  "pair": "novel-65-feed",
+  "split": "novel",
+  "group": "owl-camel",
+  "roles": [
+   "camel",
+   "feed",
+   "owl"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a nocturnal bird that hoots and rotates its head. The first will give food to the second.",
+  "target": "The camel will feed the owl."
+ },
+ {
+  "id": "novel-65-feed-1",
+  "pair": "novel-65-feed",
+  "split": "novel",
+  "group": "owl-camel",
+  "roles": [
+   "owl",
+   "feed",
+   "camel"
+  ],
+  "prompt": "In this fable, the first animal crosses the desert with humps on its back. The second animal is a nocturnal bird that hoots and rotates its head. The second will give food to the first.",
+  "target": "The owl will feed the camel."
+ }
+]

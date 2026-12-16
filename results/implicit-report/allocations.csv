@@ -1,0 +1,29 @@
+id,job,state,elapsed,gpu,count,allocated_gpu_hours,host_ram,recovery
+1459088,ip-gemma-fit,FAILED,00:04:10,a6000,2,0.1389,56G,CUDA failed to initialize. Recovered in 1459862.
+1459091,ip-olmo-read,COMPLETED,00:03:34,l40s,1,0.0594,28G,
+1459092,ip-qwen-read,TIMEOUT,00:35:11,l40s,2,1.1728,48G,Timed out loading weights. Readouts completed in 1459966.
+1459655,ip-olmo-sup,COMPLETED,00:10:23,geforce_rtx_3090,1,0.1731,28G,
+1459656,ip-qwen-sup,COMPLETED,00:27:06,l40s,2,0.9033,48G,
+1459862,ip-gemma-good,COMPLETED,01:04:57,l40s,2,2.165,56G,
+1459905,ip-olmo-swap,COMPLETED,00:14:18,geforce_rtx_3090,1,0.2383,28G,
+1459906,ip-qwen-swap,TIMEOUT,01:00:17,l40s,2,2.0094,48G,Swap time limit. Resumed missing records in 1459966.
+1459951,ip-v-olmo-checks,COMPLETED,00:57:29,v100,1,0.9581,28G,
+1459952,ip-v-gemma-main,FAILED,00:14:42,v100,3,0.735,56G,Singleton calibration poem had no in-task negative. Omitted it only from the interaction fit in 1460052.
+1459953,ip-v-qwen-main,COMPLETED,02:21:40,v100,3,7.0833,56G,
+1459965,ip-olmo-new,COMPLETED,00:04:06,geforce_rtx_3090,1,0.0683,28G,
+1459966,ip-qwen-new,COMPLETED,00:43:16,l40s,2,1.4422,48G,
+1459967,ip-gemma-checks,COMPLETED,00:42:24,l40s,2,1.4133,56G,
+1460038,ip-olmo-factor,COMPLETED,00:04:22,geforce_rtx_3090,1,0.0728,28G,
+1460052,ip-v-gemma-fix,COMPLETED,02:02:09,v100,3,6.1075,56G,
+1460117,ip-olmo-novel,COMPLETED,00:01:27,geforce_rtx_3090,1,0.0242,28G,
+1460122,ip-v-qwen-roles,COMPLETED,01:52:49,v100,3,5.6408,56G,
+1460154,ip-v-gemma-roles,COMPLETED,02:28:53,v100,3,7.4442,56G,
+1460159,ip-olmo-lex,COMPLETED,00:13:07,geforce_rtx_3090,1,0.2186,28G,
+1460188,ip-v-qwen-transfer,FAILED,00:22:37,v100,2,0.7539,48G,Vocabulary upcast exceeded one card. Completed remaining stages with tiled linear operations in 1460217.
+1460217,ip-v-qwen-tiled,COMPLETED,00:44:45,v100,2,1.4917,48G,
+1461342,ip-v-gemma-voice,COMPLETED,00:23:12,v100,3,1.16,56G,
+1461343,ip-v-qwen-voice,COMPLETED,00:28:15,v100,2,0.9417,48G,
+1461344,ip-v-olmo-voice,COMPLETED,00:07:17,v100,1,0.1214,24G,
+1461352,ip-v-gemma-flip,COMPLETED,00:08:57,v100,3,0.4475,56G,
+1461353,ip-v-qwen-flip,COMPLETED,00:07:38,v100,2,0.2544,48G,
+1461354,ip-v-olmo-flip,COMPLETED,00:02:06,v100,1,0.035,24G,

@@ -1,0 +1,6 @@
+model,backend,lists,blocks,calibration_records,unique_calibration_inputs,test,official,extra,contrast,same_test,swap_original,swap_original_eligible,swap_more,swap_more_eligible,suppression,donor,double,cross,roleswap,factor_test,delegations_test,voice_test,role_reversals
+olmo,native,31,19,150,149,227,55,791,80,96,90,25,432,201,440,216,432,174,144,1440,792,,
+olmo,volta,31,19,150,149,227,55,791,,,90,26,432,203,440,216,432,174,144,1440,1168,792,66
+qwen,volta,63,13,120,120,329,54,791,34,42,90,67,432,336,440,216,432,174,144,1440,1168,792,66
+gemma,volta,59,23,99,99,243,54,791,34,42,90,56,432,366,440,216,432,174,144,1440,1168,792,66
+gemma,native,59,26,100,100,243,54,791,34,42,90,56,432,366,440,216,432,174,144,1440,1168,,

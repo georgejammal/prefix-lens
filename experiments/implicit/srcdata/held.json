@@ -1,0 +1,5642 @@
+[
+ {
+  "id": "held_cities-0-teach-0",
+  "pair": "held_cities-0-teach",
+  "split": "held_cities",
+  "group": "Argentina-Australia",
+  "roles": [
+   "Australia",
+   "teach",
+   "Argentina"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Rosario. The first will give a lesson to the second.",
+  "target": "Australia will teach Argentina."
+ },
+ {
+  "id": "held_cities-0-teach-1",
+  "pair": "held_cities-0-teach",
+  "split": "held_cities",
+  "group": "Argentina-Australia",
+  "roles": [
+   "Argentina",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Rosario. The second will give a lesson to the first.",
+  "target": "Argentina will teach Australia."
+ },
+ {
+  "id": "held_cities-0-host-0",
+  "pair": "held_cities-0-host",
+  "split": "held_cities",
+  "group": "Argentina-Australia",
+  "roles": [
+   "Australia",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Rosario. The first will welcome the second as guests.",
+  "target": "Australia will host Argentina."
+ },
+ {
+  "id": "held_cities-0-host-1",
+  "pair": "held_cities-0-host",
+  "split": "held_cities",
+  "group": "Argentina-Australia",
+  "roles": [
+   "Argentina",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Rosario. The second will welcome the first as guests.",
+  "target": "Argentina will host Australia."
+ },
+ {
+  "id": "held_cities-1-fund-0",
+  "pair": "held_cities-1-fund",
+  "split": "held_cities",
+  "group": "Argentina-Austria",
+  "roles": [
+   "Austria",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Graz",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Rosario. The first will provide financial backing to the second.",
+  "target": "Austria will fund Argentina."
+ },
+ {
+  "id": "held_cities-1-fund-1",
+  "pair": "held_cities-1-fund",
+  "split": "held_cities",
+  "group": "Argentina-Austria",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Rosario. The second will provide financial backing to the first.",
+  "target": "Argentina will fund Austria."
+ },
+ {
+  "id": "held_cities-1-help-0",
+  "pair": "held_cities-1-help",
+  "split": "held_cities",
+  "group": "Argentina-Austria",
+  "roles": [
+   "Argentina",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Graz. The first will lend a hand to the second.",
+  "target": "Argentina will help Austria."
+ },
+ {
+  "id": "held_cities-1-help-1",
+  "pair": "held_cities-1-help",
+  "split": "held_cities",
+  "group": "Argentina-Austria",
+  "roles": [
+   "Austria",
+   "help",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Graz. The second will lend a hand to the first.",
+  "target": "Austria will help Argentina."
+ },
+ {
+  "id": "held_cities-2-fund-0",
+  "pair": "held_cities-2-fund",
+  "split": "held_cities",
+  "group": "Argentina-Chile",
+  "roles": [
+   "Chile",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Rosario. The first will provide financial backing to the second.",
+  "target": "Chile will fund Argentina."
+ },
+ {
+  "id": "held_cities-2-fund-1",
+  "pair": "held_cities-2-fund",
+  "split": "held_cities",
+  "group": "Argentina-Chile",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Rosario. The second will provide financial backing to the first.",
+  "target": "Argentina will fund Chile."
+ },
+ {
+  "id": "held_cities-2-teach-0",
+  "pair": "held_cities-2-teach",
+  "split": "held_cities",
+  "group": "Argentina-Chile",
+  "roles": [
+   "Chile",
+   "teach",
+   "Argentina"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Rosario. The first will give a lesson to the second.",
+  "target": "Chile will teach Argentina."
+ },
+ {
+  "id": "held_cities-2-teach-1",
+  "pair": "held_cities-2-teach",
+  "split": "held_cities",
+  "group": "Argentina-Chile",
+  "roles": [
+   "Argentina",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Rosario. The second will give a lesson to the first.",
+  "target": "Argentina will teach Chile."
+ },
+ {
+  "id": "held_cities-3-host-0",
+  "pair": "held_cities-3-host",
+  "split": "held_cities",
+  "group": "Argentina-Denmark",
+  "roles": [
+   "Argentina",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Aarhus. The first will welcome the second as guests.",
+  "target": "Argentina will host Denmark."
+ },
+ {
+  "id": "held_cities-3-host-1",
+  "pair": "held_cities-3-host",
+  "split": "held_cities",
+  "group": "Argentina-Denmark",
+  "roles": [
+   "Denmark",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Aarhus. The second will welcome the first as guests.",
+  "target": "Denmark will host Argentina."
+ },
+ {
+  "id": "held_cities-3-help-0",
+  "pair": "held_cities-3-help",
+  "split": "held_cities",
+  "group": "Argentina-Denmark",
+  "roles": [
+   "Denmark",
+   "help",
+   "Argentina"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Rosario. The first will lend a hand to the second.",
+  "target": "Denmark will help Argentina."
+ },
+ {
+  "id": "held_cities-3-help-1",
+  "pair": "held_cities-3-help",
+  "split": "held_cities",
+  "group": "Argentina-Denmark",
+  "roles": [
+   "Argentina",
+   "help",
+   "Denmark"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Rosario. The second will lend a hand to the first.",
+  "target": "Argentina will help Denmark."
+ },
+ {
+  "id": "held_cities-4-host-0",
+  "pair": "held_cities-4-host",
+  "split": "held_cities",
+  "group": "Argentina-Egypt",
+  "roles": [
+   "Egypt",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Giza",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Rosario. The first will welcome the second as guests.",
+  "target": "Egypt will host Argentina."
+ },
+ {
+  "id": "held_cities-4-host-1",
+  "pair": "held_cities-4-host",
+  "split": "held_cities",
+  "group": "Argentina-Egypt",
+  "roles": [
+   "Argentina",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Rosario. The second will welcome the first as guests.",
+  "target": "Argentina will host Egypt."
+ },
+ {
+  "id": "held_cities-4-fund-0",
+  "pair": "held_cities-4-fund",
+  "split": "held_cities",
+  "group": "Argentina-Egypt",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Argentina will fund Egypt."
+ },
+ {
+  "id": "held_cities-4-fund-1",
+  "pair": "held_cities-4-fund",
+  "split": "held_cities",
+  "group": "Argentina-Egypt",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Argentina."
+ },
+ {
+  "id": "held_cities-5-fund-0",
+  "pair": "held_cities-5-fund",
+  "split": "held_cities",
+  "group": "Argentina-Finland",
+  "roles": [
+   "Finland",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Rosario. The first will provide financial backing to the second.",
+  "target": "Finland will fund Argentina."
+ },
+ {
+  "id": "held_cities-5-fund-1",
+  "pair": "held_cities-5-fund",
+  "split": "held_cities",
+  "group": "Argentina-Finland",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Rosario. The second will provide financial backing to the first.",
+  "target": "Argentina will fund Finland."
+ },
+ {
+  "id": "held_cities-5-help-0",
+  "pair": "held_cities-5-help",
+  "split": "held_cities",
+  "group": "Argentina-Finland",
+  "roles": [
+   "Finland",
+   "help",
+   "Argentina"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Rosario. The first will lend a hand to the second.",
+  "target": "Finland will help Argentina."
+ },
+ {
+  "id": "held_cities-5-help-1",
+  "pair": "held_cities-5-help",
+  "split": "held_cities",
+  "group": "Argentina-Finland",
+  "roles": [
+   "Argentina",
+   "help",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Rosario. The second will lend a hand to the first.",
+  "target": "Argentina will help Finland."
+ },
+ {
+  "id": "held_cities-6-fund-0",
+  "pair": "held_cities-6-fund",
+  "split": "held_cities",
+  "group": "Argentina-Hungary",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Hungary"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Debrecen. The first will provide financial backing to the second.",
+  "target": "Argentina will fund Hungary."
+ },
+ {
+  "id": "held_cities-6-fund-1",
+  "pair": "held_cities-6-fund",
+  "split": "held_cities",
+  "group": "Argentina-Hungary",
+  "roles": [
+   "Hungary",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Debrecen. The second will provide financial backing to the first.",
+  "target": "Hungary will fund Argentina."
+ },
+ {
+  "id": "held_cities-6-host-0",
+  "pair": "held_cities-6-host",
+  "split": "held_cities",
+  "group": "Argentina-Hungary",
+  "roles": [
+   "Argentina",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Debrecen. The first will welcome the second as guests.",
+  "target": "Argentina will host Hungary."
+ },
+ {
+  "id": "held_cities-6-host-1",
+  "pair": "held_cities-6-host",
+  "split": "held_cities",
+  "group": "Argentina-Hungary",
+  "roles": [
+   "Hungary",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Debrecen. The second will welcome the first as guests.",
+  "target": "Hungary will host Argentina."
+ },
+ {
+  "id": "held_cities-7-teach-0",
+  "pair": "held_cities-7-teach",
+  "split": "held_cities",
+  "group": "Argentina-Ireland",
+  "roles": [
+   "Ireland",
+   "teach",
+   "Argentina"
+  ],
+  "city_a": "Cork",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Rosario. The first will give a lesson to the second.",
+  "target": "Ireland will teach Argentina."
+ },
+ {
+  "id": "held_cities-7-teach-1",
+  "pair": "held_cities-7-teach",
+  "split": "held_cities",
+  "group": "Argentina-Ireland",
+  "roles": [
+   "Argentina",
+   "teach",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Rosario. The second will give a lesson to the first.",
+  "target": "Argentina will teach Ireland."
+ },
+ {
+  "id": "held_cities-7-fund-0",
+  "pair": "held_cities-7-fund",
+  "split": "held_cities",
+  "group": "Argentina-Ireland",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Argentina will fund Ireland."
+ },
+ {
+  "id": "held_cities-7-fund-1",
+  "pair": "held_cities-7-fund",
+  "split": "held_cities",
+  "group": "Argentina-Ireland",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Argentina."
+ },
+ {
+  "id": "held_cities-8-host-0",
+  "pair": "held_cities-8-host",
+  "split": "held_cities",
+  "group": "Argentina-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Rosario. The first will welcome the second as guests.",
+  "target": "Norway will host Argentina."
+ },
+ {
+  "id": "held_cities-8-host-1",
+  "pair": "held_cities-8-host",
+  "split": "held_cities",
+  "group": "Argentina-Norway",
+  "roles": [
+   "Argentina",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Rosario. The second will welcome the first as guests.",
+  "target": "Argentina will host Norway."
+ },
+ {
+  "id": "held_cities-8-help-0",
+  "pair": "held_cities-8-help",
+  "split": "held_cities",
+  "group": "Argentina-Norway",
+  "roles": [
+   "Argentina",
+   "help",
+   "Norway"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Bergen. The first will lend a hand to the second.",
+  "target": "Argentina will help Norway."
+ },
+ {
+  "id": "held_cities-8-help-1",
+  "pair": "held_cities-8-help",
+  "split": "held_cities",
+  "group": "Argentina-Norway",
+  "roles": [
+   "Norway",
+   "help",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Bergen. The second will lend a hand to the first.",
+  "target": "Norway will help Argentina."
+ },
+ {
+  "id": "held_cities-9-help-0",
+  "pair": "held_cities-9-help",
+  "split": "held_cities",
+  "group": "Argentina-Thailand",
+  "roles": [
+   "Argentina",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Phuket. The first will lend a hand to the second.",
+  "target": "Argentina will help Thailand."
+ },
+ {
+  "id": "held_cities-9-help-1",
+  "pair": "held_cities-9-help",
+  "split": "held_cities",
+  "group": "Argentina-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Phuket. The second will lend a hand to the first.",
+  "target": "Thailand will help Argentina."
+ },
+ {
+  "id": "held_cities-9-host-0",
+  "pair": "held_cities-9-host",
+  "split": "held_cities",
+  "group": "Argentina-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Argentina"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Rosario. The first will welcome the second as guests.",
+  "target": "Thailand will host Argentina."
+ },
+ {
+  "id": "held_cities-9-host-1",
+  "pair": "held_cities-9-host",
+  "split": "held_cities",
+  "group": "Argentina-Thailand",
+  "roles": [
+   "Argentina",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Rosario. The second will welcome the first as guests.",
+  "target": "Argentina will host Thailand."
+ },
+ {
+  "id": "held_cities-10-teach-0",
+  "pair": "held_cities-10-teach",
+  "split": "held_cities",
+  "group": "Argentina-Turkey",
+  "roles": [
+   "Turkey",
+   "teach",
+   "Argentina"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Rosario. The first will give a lesson to the second.",
+  "target": "Turkey will teach Argentina."
+ },
+ {
+  "id": "held_cities-10-teach-1",
+  "pair": "held_cities-10-teach",
+  "split": "held_cities",
+  "group": "Argentina-Turkey",
+  "roles": [
+   "Argentina",
+   "teach",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Rosario",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Rosario. The second will give a lesson to the first.",
+  "target": "Argentina will teach Turkey."
+ },
+ {
+  "id": "held_cities-10-fund-0",
+  "pair": "held_cities-10-fund",
+  "split": "held_cities",
+  "group": "Argentina-Turkey",
+  "roles": [
+   "Argentina",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Istanbul. The first will provide financial backing to the second.",
+  "target": "Argentina will fund Turkey."
+ },
+ {
+  "id": "held_cities-10-fund-1",
+  "pair": "held_cities-10-fund",
+  "split": "held_cities",
+  "group": "Argentina-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Argentina"
+  ],
+  "city_a": "Rosario",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Rosario. The second comes from Istanbul. The second will provide financial backing to the first.",
+  "target": "Turkey will fund Argentina."
+ },
+ {
+  "id": "held_cities-11-teach-0",
+  "pair": "held_cities-11-teach",
+  "split": "held_cities",
+  "group": "Australia-Austria",
+  "roles": [
+   "Austria",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Graz",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Sydney. The first will give a lesson to the second.",
+  "target": "Austria will teach Australia."
+ },
+ {
+  "id": "held_cities-11-teach-1",
+  "pair": "held_cities-11-teach",
+  "split": "held_cities",
+  "group": "Australia-Austria",
+  "roles": [
+   "Australia",
+   "teach",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Sydney. The second will give a lesson to the first.",
+  "target": "Australia will teach Austria."
+ },
+ {
+  "id": "held_cities-11-fund-0",
+  "pair": "held_cities-11-fund",
+  "split": "held_cities",
+  "group": "Australia-Austria",
+  "roles": [
+   "Australia",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Graz. The first will provide financial backing to the second.",
+  "target": "Australia will fund Austria."
+ },
+ {
+  "id": "held_cities-11-fund-1",
+  "pair": "held_cities-11-fund",
+  "split": "held_cities",
+  "group": "Australia-Austria",
+  "roles": [
+   "Austria",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Graz. The second will provide financial backing to the first.",
+  "target": "Austria will fund Australia."
+ },
+ {
+  "id": "held_cities-12-teach-0",
+  "pair": "held_cities-12-teach",
+  "split": "held_cities",
+  "group": "Australia-Chile",
+  "roles": [
+   "Chile",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Sydney. The first will give a lesson to the second.",
+  "target": "Chile will teach Australia."
+ },
+ {
+  "id": "held_cities-12-teach-1",
+  "pair": "held_cities-12-teach",
+  "split": "held_cities",
+  "group": "Australia-Chile",
+  "roles": [
+   "Australia",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Sydney. The second will give a lesson to the first.",
+  "target": "Australia will teach Chile."
+ },
+ {
+  "id": "held_cities-12-host-0",
+  "pair": "held_cities-12-host",
+  "split": "held_cities",
+  "group": "Australia-Chile",
+  "roles": [
+   "Chile",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Sydney. The first will welcome the second as guests.",
+  "target": "Chile will host Australia."
+ },
+ {
+  "id": "held_cities-12-host-1",
+  "pair": "held_cities-12-host",
+  "split": "held_cities",
+  "group": "Australia-Chile",
+  "roles": [
+   "Australia",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Sydney. The second will welcome the first as guests.",
+  "target": "Australia will host Chile."
+ },
+ {
+  "id": "held_cities-13-host-0",
+  "pair": "held_cities-13-host",
+  "split": "held_cities",
+  "group": "Australia-Denmark",
+  "roles": [
+   "Australia",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Aarhus. The first will welcome the second as guests.",
+  "target": "Australia will host Denmark."
+ },
+ {
+  "id": "held_cities-13-host-1",
+  "pair": "held_cities-13-host",
+  "split": "held_cities",
+  "group": "Australia-Denmark",
+  "roles": [
+   "Denmark",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Aarhus. The second will welcome the first as guests.",
+  "target": "Denmark will host Australia."
+ },
+ {
+  "id": "held_cities-13-fund-0",
+  "pair": "held_cities-13-fund",
+  "split": "held_cities",
+  "group": "Australia-Denmark",
+  "roles": [
+   "Australia",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Aarhus. The first will provide financial backing to the second.",
+  "target": "Australia will fund Denmark."
+ },
+ {
+  "id": "held_cities-13-fund-1",
+  "pair": "held_cities-13-fund",
+  "split": "held_cities",
+  "group": "Australia-Denmark",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Aarhus. The second will provide financial backing to the first.",
+  "target": "Denmark will fund Australia."
+ },
+ {
+  "id": "held_cities-14-fund-0",
+  "pair": "held_cities-14-fund",
+  "split": "held_cities",
+  "group": "Australia-Egypt",
+  "roles": [
+   "Australia",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Australia will fund Egypt."
+ },
+ {
+  "id": "held_cities-14-fund-1",
+  "pair": "held_cities-14-fund",
+  "split": "held_cities",
+  "group": "Australia-Egypt",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Australia."
+ },
+ {
+  "id": "held_cities-14-host-0",
+  "pair": "held_cities-14-host",
+  "split": "held_cities",
+  "group": "Australia-Egypt",
+  "roles": [
+   "Egypt",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Giza",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Sydney. The first will welcome the second as guests.",
+  "target": "Egypt will host Australia."
+ },
+ {
+  "id": "held_cities-14-host-1",
+  "pair": "held_cities-14-host",
+  "split": "held_cities",
+  "group": "Australia-Egypt",
+  "roles": [
+   "Australia",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Sydney. The second will welcome the first as guests.",
+  "target": "Australia will host Egypt."
+ },
+ {
+  "id": "held_cities-15-fund-0",
+  "pair": "held_cities-15-fund",
+  "split": "held_cities",
+  "group": "Australia-Finland",
+  "roles": [
+   "Australia",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Espoo. The first will provide financial backing to the second.",
+  "target": "Australia will fund Finland."
+ },
+ {
+  "id": "held_cities-15-fund-1",
+  "pair": "held_cities-15-fund",
+  "split": "held_cities",
+  "group": "Australia-Finland",
+  "roles": [
+   "Finland",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Espoo. The second will provide financial backing to the first.",
+  "target": "Finland will fund Australia."
+ },
+ {
+  "id": "held_cities-15-teach-0",
+  "pair": "held_cities-15-teach",
+  "split": "held_cities",
+  "group": "Australia-Finland",
+  "roles": [
+   "Australia",
+   "teach",
+   "Finland"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Espoo. The first will give a lesson to the second.",
+  "target": "Australia will teach Finland."
+ },
+ {
+  "id": "held_cities-15-teach-1",
+  "pair": "held_cities-15-teach",
+  "split": "held_cities",
+  "group": "Australia-Finland",
+  "roles": [
+   "Finland",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Espoo. The second will give a lesson to the first.",
+  "target": "Finland will teach Australia."
+ },
+ {
+  "id": "held_cities-16-host-0",
+  "pair": "held_cities-16-host",
+  "split": "held_cities",
+  "group": "Australia-Hungary",
+  "roles": [
+   "Hungary",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Sydney. The first will welcome the second as guests.",
+  "target": "Hungary will host Australia."
+ },
+ {
+  "id": "held_cities-16-host-1",
+  "pair": "held_cities-16-host",
+  "split": "held_cities",
+  "group": "Australia-Hungary",
+  "roles": [
+   "Australia",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Sydney. The second will welcome the first as guests.",
+  "target": "Australia will host Hungary."
+ },
+ {
+  "id": "held_cities-16-teach-0",
+  "pair": "held_cities-16-teach",
+  "split": "held_cities",
+  "group": "Australia-Hungary",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Sydney. The first will give a lesson to the second.",
+  "target": "Hungary will teach Australia."
+ },
+ {
+  "id": "held_cities-16-teach-1",
+  "pair": "held_cities-16-teach",
+  "split": "held_cities",
+  "group": "Australia-Hungary",
+  "roles": [
+   "Australia",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Sydney. The second will give a lesson to the first.",
+  "target": "Australia will teach Hungary."
+ },
+ {
+  "id": "held_cities-17-help-0",
+  "pair": "held_cities-17-help",
+  "split": "held_cities",
+  "group": "Australia-Ireland",
+  "roles": [
+   "Australia",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Australia will help Ireland."
+ },
+ {
+  "id": "held_cities-17-help-1",
+  "pair": "held_cities-17-help",
+  "split": "held_cities",
+  "group": "Australia-Ireland",
+  "roles": [
+   "Ireland",
+   "help",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Australia."
+ },
+ {
+  "id": "held_cities-17-fund-0",
+  "pair": "held_cities-17-fund",
+  "split": "held_cities",
+  "group": "Australia-Ireland",
+  "roles": [
+   "Australia",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Australia will fund Ireland."
+ },
+ {
+  "id": "held_cities-17-fund-1",
+  "pair": "held_cities-17-fund",
+  "split": "held_cities",
+  "group": "Australia-Ireland",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Australia."
+ },
+ {
+  "id": "held_cities-18-teach-0",
+  "pair": "held_cities-18-teach",
+  "split": "held_cities",
+  "group": "Australia-Norway",
+  "roles": [
+   "Norway",
+   "teach",
+   "Australia"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Sydney. The first will give a lesson to the second.",
+  "target": "Norway will teach Australia."
+ },
+ {
+  "id": "held_cities-18-teach-1",
+  "pair": "held_cities-18-teach",
+  "split": "held_cities",
+  "group": "Australia-Norway",
+  "roles": [
+   "Australia",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Sydney. The second will give a lesson to the first.",
+  "target": "Australia will teach Norway."
+ },
+ {
+  "id": "held_cities-18-help-0",
+  "pair": "held_cities-18-help",
+  "split": "held_cities",
+  "group": "Australia-Norway",
+  "roles": [
+   "Norway",
+   "help",
+   "Australia"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Sydney. The first will lend a hand to the second.",
+  "target": "Norway will help Australia."
+ },
+ {
+  "id": "held_cities-18-help-1",
+  "pair": "held_cities-18-help",
+  "split": "held_cities",
+  "group": "Australia-Norway",
+  "roles": [
+   "Australia",
+   "help",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Sydney. The second will lend a hand to the first.",
+  "target": "Australia will help Norway."
+ },
+ {
+  "id": "held_cities-19-fund-0",
+  "pair": "held_cities-19-fund",
+  "split": "held_cities",
+  "group": "Australia-Thailand",
+  "roles": [
+   "Australia",
+   "fund",
+   "Thailand"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Phuket. The first will provide financial backing to the second.",
+  "target": "Australia will fund Thailand."
+ },
+ {
+  "id": "held_cities-19-fund-1",
+  "pair": "held_cities-19-fund",
+  "split": "held_cities",
+  "group": "Australia-Thailand",
+  "roles": [
+   "Thailand",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Phuket. The second will provide financial backing to the first.",
+  "target": "Thailand will fund Australia."
+ },
+ {
+  "id": "held_cities-19-help-0",
+  "pair": "held_cities-19-help",
+  "split": "held_cities",
+  "group": "Australia-Thailand",
+  "roles": [
+   "Australia",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Phuket. The first will lend a hand to the second.",
+  "target": "Australia will help Thailand."
+ },
+ {
+  "id": "held_cities-19-help-1",
+  "pair": "held_cities-19-help",
+  "split": "held_cities",
+  "group": "Australia-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Phuket. The second will lend a hand to the first.",
+  "target": "Thailand will help Australia."
+ },
+ {
+  "id": "held_cities-20-fund-0",
+  "pair": "held_cities-20-fund",
+  "split": "held_cities",
+  "group": "Australia-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Australia"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Sydney. The first will provide financial backing to the second.",
+  "target": "Turkey will fund Australia."
+ },
+ {
+  "id": "held_cities-20-fund-1",
+  "pair": "held_cities-20-fund",
+  "split": "held_cities",
+  "group": "Australia-Turkey",
+  "roles": [
+   "Australia",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Sydney",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Sydney. The second will provide financial backing to the first.",
+  "target": "Australia will fund Turkey."
+ },
+ {
+  "id": "held_cities-20-host-0",
+  "pair": "held_cities-20-host",
+  "split": "held_cities",
+  "group": "Australia-Turkey",
+  "roles": [
+   "Australia",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Istanbul. The first will welcome the second as guests.",
+  "target": "Australia will host Turkey."
+ },
+ {
+  "id": "held_cities-20-host-1",
+  "pair": "held_cities-20-host",
+  "split": "held_cities",
+  "group": "Australia-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Australia"
+  ],
+  "city_a": "Sydney",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Sydney. The second comes from Istanbul. The second will welcome the first as guests.",
+  "target": "Turkey will host Australia."
+ },
+ {
+  "id": "held_cities-21-fund-0",
+  "pair": "held_cities-21-fund",
+  "split": "held_cities",
+  "group": "Austria-Chile",
+  "roles": [
+   "Austria",
+   "fund",
+   "Chile"
+  ],
+  "city_a": "Graz",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Antofagasta. The first will provide financial backing to the second.",
+  "target": "Austria will fund Chile."
+ },
+ {
+  "id": "held_cities-21-fund-1",
+  "pair": "held_cities-21-fund",
+  "split": "held_cities",
+  "group": "Austria-Chile",
+  "roles": [
+   "Chile",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Antofagasta. The second will provide financial backing to the first.",
+  "target": "Chile will fund Austria."
+ },
+ {
+  "id": "held_cities-21-host-0",
+  "pair": "held_cities-21-host",
+  "split": "held_cities",
+  "group": "Austria-Chile",
+  "roles": [
+   "Austria",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Graz",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Antofagasta. The first will welcome the second as guests.",
+  "target": "Austria will host Chile."
+ },
+ {
+  "id": "held_cities-21-host-1",
+  "pair": "held_cities-21-host",
+  "split": "held_cities",
+  "group": "Austria-Chile",
+  "roles": [
+   "Chile",
+   "host",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Antofagasta. The second will welcome the first as guests.",
+  "target": "Chile will host Austria."
+ },
+ {
+  "id": "held_cities-22-fund-0",
+  "pair": "held_cities-22-fund",
+  "split": "held_cities",
+  "group": "Austria-Denmark",
+  "roles": [
+   "Austria",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Graz",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Aarhus. The first will provide financial backing to the second.",
+  "target": "Austria will fund Denmark."
+ },
+ {
+  "id": "held_cities-22-fund-1",
+  "pair": "held_cities-22-fund",
+  "split": "held_cities",
+  "group": "Austria-Denmark",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Aarhus. The second will provide financial backing to the first.",
+  "target": "Denmark will fund Austria."
+ },
+ {
+  "id": "held_cities-22-help-0",
+  "pair": "held_cities-22-help",
+  "split": "held_cities",
+  "group": "Austria-Denmark",
+  "roles": [
+   "Austria",
+   "help",
+   "Denmark"
+  ],
+  "city_a": "Graz",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Aarhus. The first will lend a hand to the second.",
+  "target": "Austria will help Denmark."
+ },
+ {
+  "id": "held_cities-22-help-1",
+  "pair": "held_cities-22-help",
+  "split": "held_cities",
+  "group": "Austria-Denmark",
+  "roles": [
+   "Denmark",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Aarhus. The second will lend a hand to the first.",
+  "target": "Denmark will help Austria."
+ },
+ {
+  "id": "held_cities-23-help-0",
+  "pair": "held_cities-23-help",
+  "split": "held_cities",
+  "group": "Austria-Egypt",
+  "roles": [
+   "Egypt",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Giza",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Graz. The first will lend a hand to the second.",
+  "target": "Egypt will help Austria."
+ },
+ {
+  "id": "held_cities-23-help-1",
+  "pair": "held_cities-23-help",
+  "split": "held_cities",
+  "group": "Austria-Egypt",
+  "roles": [
+   "Austria",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Graz. The second will lend a hand to the first.",
+  "target": "Austria will help Egypt."
+ },
+ {
+  "id": "held_cities-23-fund-0",
+  "pair": "held_cities-23-fund",
+  "split": "held_cities",
+  "group": "Austria-Egypt",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Giza",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Graz. The first will provide financial backing to the second.",
+  "target": "Egypt will fund Austria."
+ },
+ {
+  "id": "held_cities-23-fund-1",
+  "pair": "held_cities-23-fund",
+  "split": "held_cities",
+  "group": "Austria-Egypt",
+  "roles": [
+   "Austria",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Graz. The second will provide financial backing to the first.",
+  "target": "Austria will fund Egypt."
+ },
+ {
+  "id": "held_cities-24-teach-0",
+  "pair": "held_cities-24-teach",
+  "split": "held_cities",
+  "group": "Austria-Finland",
+  "roles": [
+   "Finland",
+   "teach",
+   "Austria"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Graz. The first will give a lesson to the second.",
+  "target": "Finland will teach Austria."
+ },
+ {
+  "id": "held_cities-24-teach-1",
+  "pair": "held_cities-24-teach",
+  "split": "held_cities",
+  "group": "Austria-Finland",
+  "roles": [
+   "Austria",
+   "teach",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Graz. The second will give a lesson to the first.",
+  "target": "Austria will teach Finland."
+ },
+ {
+  "id": "held_cities-24-fund-0",
+  "pair": "held_cities-24-fund",
+  "split": "held_cities",
+  "group": "Austria-Finland",
+  "roles": [
+   "Finland",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Graz. The first will provide financial backing to the second.",
+  "target": "Finland will fund Austria."
+ },
+ {
+  "id": "held_cities-24-fund-1",
+  "pair": "held_cities-24-fund",
+  "split": "held_cities",
+  "group": "Austria-Finland",
+  "roles": [
+   "Austria",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Graz. The second will provide financial backing to the first.",
+  "target": "Austria will fund Finland."
+ },
+ {
+  "id": "held_cities-25-help-0",
+  "pair": "held_cities-25-help",
+  "split": "held_cities",
+  "group": "Austria-Hungary",
+  "roles": [
+   "Austria",
+   "help",
+   "Hungary"
+  ],
+  "city_a": "Graz",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Debrecen. The first will lend a hand to the second.",
+  "target": "Austria will help Hungary."
+ },
+ {
+  "id": "held_cities-25-help-1",
+  "pair": "held_cities-25-help",
+  "split": "held_cities",
+  "group": "Austria-Hungary",
+  "roles": [
+   "Hungary",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Debrecen. The second will lend a hand to the first.",
+  "target": "Hungary will help Austria."
+ },
+ {
+  "id": "held_cities-25-teach-0",
+  "pair": "held_cities-25-teach",
+  "split": "held_cities",
+  "group": "Austria-Hungary",
+  "roles": [
+   "Austria",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Graz",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Debrecen. The first will give a lesson to the second.",
+  "target": "Austria will teach Hungary."
+ },
+ {
+  "id": "held_cities-25-teach-1",
+  "pair": "held_cities-25-teach",
+  "split": "held_cities",
+  "group": "Austria-Hungary",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Debrecen. The second will give a lesson to the first.",
+  "target": "Hungary will teach Austria."
+ },
+ {
+  "id": "held_cities-26-help-0",
+  "pair": "held_cities-26-help",
+  "split": "held_cities",
+  "group": "Austria-Ireland",
+  "roles": [
+   "Austria",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Graz",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Austria will help Ireland."
+ },
+ {
+  "id": "held_cities-26-help-1",
+  "pair": "held_cities-26-help",
+  "split": "held_cities",
+  "group": "Austria-Ireland",
+  "roles": [
+   "Ireland",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Austria."
+ },
+ {
+  "id": "held_cities-26-host-0",
+  "pair": "held_cities-26-host",
+  "split": "held_cities",
+  "group": "Austria-Ireland",
+  "roles": [
+   "Ireland",
+   "host",
+   "Austria"
+  ],
+  "city_a": "Cork",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Graz. The first will welcome the second as guests.",
+  "target": "Ireland will host Austria."
+ },
+ {
+  "id": "held_cities-26-host-1",
+  "pair": "held_cities-26-host",
+  "split": "held_cities",
+  "group": "Austria-Ireland",
+  "roles": [
+   "Austria",
+   "host",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Graz. The second will welcome the first as guests.",
+  "target": "Austria will host Ireland."
+ },
+ {
+  "id": "held_cities-27-teach-0",
+  "pair": "held_cities-27-teach",
+  "split": "held_cities",
+  "group": "Austria-Norway",
+  "roles": [
+   "Austria",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Graz",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Bergen. The first will give a lesson to the second.",
+  "target": "Austria will teach Norway."
+ },
+ {
+  "id": "held_cities-27-teach-1",
+  "pair": "held_cities-27-teach",
+  "split": "held_cities",
+  "group": "Austria-Norway",
+  "roles": [
+   "Norway",
+   "teach",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Bergen. The second will give a lesson to the first.",
+  "target": "Norway will teach Austria."
+ },
+ {
+  "id": "held_cities-27-help-0",
+  "pair": "held_cities-27-help",
+  "split": "held_cities",
+  "group": "Austria-Norway",
+  "roles": [
+   "Austria",
+   "help",
+   "Norway"
+  ],
+  "city_a": "Graz",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Bergen. The first will lend a hand to the second.",
+  "target": "Austria will help Norway."
+ },
+ {
+  "id": "held_cities-27-help-1",
+  "pair": "held_cities-27-help",
+  "split": "held_cities",
+  "group": "Austria-Norway",
+  "roles": [
+   "Norway",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Bergen. The second will lend a hand to the first.",
+  "target": "Norway will help Austria."
+ },
+ {
+  "id": "held_cities-28-help-0",
+  "pair": "held_cities-28-help",
+  "split": "held_cities",
+  "group": "Austria-Thailand",
+  "roles": [
+   "Austria",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Graz",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Phuket. The first will lend a hand to the second.",
+  "target": "Austria will help Thailand."
+ },
+ {
+  "id": "held_cities-28-help-1",
+  "pair": "held_cities-28-help",
+  "split": "held_cities",
+  "group": "Austria-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Phuket. The second will lend a hand to the first.",
+  "target": "Thailand will help Austria."
+ },
+ {
+  "id": "held_cities-28-host-0",
+  "pair": "held_cities-28-host",
+  "split": "held_cities",
+  "group": "Austria-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Austria"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Graz. The first will welcome the second as guests.",
+  "target": "Thailand will host Austria."
+ },
+ {
+  "id": "held_cities-28-host-1",
+  "pair": "held_cities-28-host",
+  "split": "held_cities",
+  "group": "Austria-Thailand",
+  "roles": [
+   "Austria",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Graz",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Graz. The second will welcome the first as guests.",
+  "target": "Austria will host Thailand."
+ },
+ {
+  "id": "held_cities-29-help-0",
+  "pair": "held_cities-29-help",
+  "split": "held_cities",
+  "group": "Austria-Turkey",
+  "roles": [
+   "Austria",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Graz",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Istanbul. The first will lend a hand to the second.",
+  "target": "Austria will help Turkey."
+ },
+ {
+  "id": "held_cities-29-help-1",
+  "pair": "held_cities-29-help",
+  "split": "held_cities",
+  "group": "Austria-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Istanbul. The second will lend a hand to the first.",
+  "target": "Turkey will help Austria."
+ },
+ {
+  "id": "held_cities-29-fund-0",
+  "pair": "held_cities-29-fund",
+  "split": "held_cities",
+  "group": "Austria-Turkey",
+  "roles": [
+   "Austria",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Graz",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Istanbul. The first will provide financial backing to the second.",
+  "target": "Austria will fund Turkey."
+ },
+ {
+  "id": "held_cities-29-fund-1",
+  "pair": "held_cities-29-fund",
+  "split": "held_cities",
+  "group": "Austria-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Austria"
+  ],
+  "city_a": "Graz",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Graz. The second comes from Istanbul. The second will provide financial backing to the first.",
+  "target": "Turkey will fund Austria."
+ },
+ {
+  "id": "held_cities-30-teach-0",
+  "pair": "held_cities-30-teach",
+  "split": "held_cities",
+  "group": "Chile-Denmark",
+  "roles": [
+   "Chile",
+   "teach",
+   "Denmark"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Aarhus. The first will give a lesson to the second.",
+  "target": "Chile will teach Denmark."
+ },
+ {
+  "id": "held_cities-30-teach-1",
+  "pair": "held_cities-30-teach",
+  "split": "held_cities",
+  "group": "Chile-Denmark",
+  "roles": [
+   "Denmark",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Aarhus. The second will give a lesson to the first.",
+  "target": "Denmark will teach Chile."
+ },
+ {
+  "id": "held_cities-30-fund-0",
+  "pair": "held_cities-30-fund",
+  "split": "held_cities",
+  "group": "Chile-Denmark",
+  "roles": [
+   "Chile",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Aarhus. The first will provide financial backing to the second.",
+  "target": "Chile will fund Denmark."
+ },
+ {
+  "id": "held_cities-30-fund-1",
+  "pair": "held_cities-30-fund",
+  "split": "held_cities",
+  "group": "Chile-Denmark",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Aarhus. The second will provide financial backing to the first.",
+  "target": "Denmark will fund Chile."
+ },
+ {
+  "id": "held_cities-31-host-0",
+  "pair": "held_cities-31-host",
+  "split": "held_cities",
+  "group": "Chile-Egypt",
+  "roles": [
+   "Chile",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Giza. The first will welcome the second as guests.",
+  "target": "Chile will host Egypt."
+ },
+ {
+  "id": "held_cities-31-host-1",
+  "pair": "held_cities-31-host",
+  "split": "held_cities",
+  "group": "Chile-Egypt",
+  "roles": [
+   "Egypt",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Giza. The second will welcome the first as guests.",
+  "target": "Egypt will host Chile."
+ },
+ {
+  "id": "held_cities-31-teach-0",
+  "pair": "held_cities-31-teach",
+  "split": "held_cities",
+  "group": "Chile-Egypt",
+  "roles": [
+   "Egypt",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Giza",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Antofagasta. The first will give a lesson to the second.",
+  "target": "Egypt will teach Chile."
+ },
+ {
+  "id": "held_cities-31-teach-1",
+  "pair": "held_cities-31-teach",
+  "split": "held_cities",
+  "group": "Chile-Egypt",
+  "roles": [
+   "Chile",
+   "teach",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Antofagasta. The second will give a lesson to the first.",
+  "target": "Chile will teach Egypt."
+ },
+ {
+  "id": "held_cities-32-help-0",
+  "pair": "held_cities-32-help",
+  "split": "held_cities",
+  "group": "Chile-Finland",
+  "roles": [
+   "Finland",
+   "help",
+   "Chile"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Antofagasta. The first will lend a hand to the second.",
+  "target": "Finland will help Chile."
+ },
+ {
+  "id": "held_cities-32-help-1",
+  "pair": "held_cities-32-help",
+  "split": "held_cities",
+  "group": "Chile-Finland",
+  "roles": [
+   "Chile",
+   "help",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Antofagasta. The second will lend a hand to the first.",
+  "target": "Chile will help Finland."
+ },
+ {
+  "id": "held_cities-32-host-0",
+  "pair": "held_cities-32-host",
+  "split": "held_cities",
+  "group": "Chile-Finland",
+  "roles": [
+   "Finland",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Antofagasta. The first will welcome the second as guests.",
+  "target": "Finland will host Chile."
+ },
+ {
+  "id": "held_cities-32-host-1",
+  "pair": "held_cities-32-host",
+  "split": "held_cities",
+  "group": "Chile-Finland",
+  "roles": [
+   "Chile",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Antofagasta. The second will welcome the first as guests.",
+  "target": "Chile will host Finland."
+ },
+ {
+  "id": "held_cities-33-teach-0",
+  "pair": "held_cities-33-teach",
+  "split": "held_cities",
+  "group": "Chile-Hungary",
+  "roles": [
+   "Chile",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Debrecen. The first will give a lesson to the second.",
+  "target": "Chile will teach Hungary."
+ },
+ {
+  "id": "held_cities-33-teach-1",
+  "pair": "held_cities-33-teach",
+  "split": "held_cities",
+  "group": "Chile-Hungary",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Debrecen. The second will give a lesson to the first.",
+  "target": "Hungary will teach Chile."
+ },
+ {
+  "id": "held_cities-33-fund-0",
+  "pair": "held_cities-33-fund",
+  "split": "held_cities",
+  "group": "Chile-Hungary",
+  "roles": [
+   "Hungary",
+   "fund",
+   "Chile"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Antofagasta. The first will provide financial backing to the second.",
+  "target": "Hungary will fund Chile."
+ },
+ {
+  "id": "held_cities-33-fund-1",
+  "pair": "held_cities-33-fund",
+  "split": "held_cities",
+  "group": "Chile-Hungary",
+  "roles": [
+   "Chile",
+   "fund",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Antofagasta. The second will provide financial backing to the first.",
+  "target": "Chile will fund Hungary."
+ },
+ {
+  "id": "held_cities-34-teach-0",
+  "pair": "held_cities-34-teach",
+  "split": "held_cities",
+  "group": "Chile-Ireland",
+  "roles": [
+   "Chile",
+   "teach",
+   "Ireland"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Cork. The first will give a lesson to the second.",
+  "target": "Chile will teach Ireland."
+ },
+ {
+  "id": "held_cities-34-teach-1",
+  "pair": "held_cities-34-teach",
+  "split": "held_cities",
+  "group": "Chile-Ireland",
+  "roles": [
+   "Ireland",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Cork. The second will give a lesson to the first.",
+  "target": "Ireland will teach Chile."
+ },
+ {
+  "id": "held_cities-34-fund-0",
+  "pair": "held_cities-34-fund",
+  "split": "held_cities",
+  "group": "Chile-Ireland",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Chile"
+  ],
+  "city_a": "Cork",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Antofagasta. The first will provide financial backing to the second.",
+  "target": "Ireland will fund Chile."
+ },
+ {
+  "id": "held_cities-34-fund-1",
+  "pair": "held_cities-34-fund",
+  "split": "held_cities",
+  "group": "Chile-Ireland",
+  "roles": [
+   "Chile",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Antofagasta. The second will provide financial backing to the first.",
+  "target": "Chile will fund Ireland."
+ },
+ {
+  "id": "held_cities-35-teach-0",
+  "pair": "held_cities-35-teach",
+  "split": "held_cities",
+  "group": "Chile-Norway",
+  "roles": [
+   "Chile",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Bergen. The first will give a lesson to the second.",
+  "target": "Chile will teach Norway."
+ },
+ {
+  "id": "held_cities-35-teach-1",
+  "pair": "held_cities-35-teach",
+  "split": "held_cities",
+  "group": "Chile-Norway",
+  "roles": [
+   "Norway",
+   "teach",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Bergen. The second will give a lesson to the first.",
+  "target": "Norway will teach Chile."
+ },
+ {
+  "id": "held_cities-35-help-0",
+  "pair": "held_cities-35-help",
+  "split": "held_cities",
+  "group": "Chile-Norway",
+  "roles": [
+   "Chile",
+   "help",
+   "Norway"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Bergen. The first will lend a hand to the second.",
+  "target": "Chile will help Norway."
+ },
+ {
+  "id": "held_cities-35-help-1",
+  "pair": "held_cities-35-help",
+  "split": "held_cities",
+  "group": "Chile-Norway",
+  "roles": [
+   "Norway",
+   "help",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Bergen. The second will lend a hand to the first.",
+  "target": "Norway will help Chile."
+ },
+ {
+  "id": "held_cities-36-help-0",
+  "pair": "held_cities-36-help",
+  "split": "held_cities",
+  "group": "Chile-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Chile"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Antofagasta. The first will lend a hand to the second.",
+  "target": "Thailand will help Chile."
+ },
+ {
+  "id": "held_cities-36-help-1",
+  "pair": "held_cities-36-help",
+  "split": "held_cities",
+  "group": "Chile-Thailand",
+  "roles": [
+   "Chile",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Antofagasta. The second will lend a hand to the first.",
+  "target": "Chile will help Thailand."
+ },
+ {
+  "id": "held_cities-36-host-0",
+  "pair": "held_cities-36-host",
+  "split": "held_cities",
+  "group": "Chile-Thailand",
+  "roles": [
+   "Chile",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Phuket. The first will welcome the second as guests.",
+  "target": "Chile will host Thailand."
+ },
+ {
+  "id": "held_cities-36-host-1",
+  "pair": "held_cities-36-host",
+  "split": "held_cities",
+  "group": "Chile-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Phuket. The second will welcome the first as guests.",
+  "target": "Thailand will host Chile."
+ },
+ {
+  "id": "held_cities-37-host-0",
+  "pair": "held_cities-37-host",
+  "split": "held_cities",
+  "group": "Chile-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Chile"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Antofagasta. The first will welcome the second as guests.",
+  "target": "Turkey will host Chile."
+ },
+ {
+  "id": "held_cities-37-host-1",
+  "pair": "held_cities-37-host",
+  "split": "held_cities",
+  "group": "Chile-Turkey",
+  "roles": [
+   "Chile",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Antofagasta",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Antofagasta. The second will welcome the first as guests.",
+  "target": "Chile will host Turkey."
+ },
+ {
+  "id": "held_cities-37-help-0",
+  "pair": "held_cities-37-help",
+  "split": "held_cities",
+  "group": "Chile-Turkey",
+  "roles": [
+   "Chile",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Istanbul. The first will lend a hand to the second.",
+  "target": "Chile will help Turkey."
+ },
+ {
+  "id": "held_cities-37-help-1",
+  "pair": "held_cities-37-help",
+  "split": "held_cities",
+  "group": "Chile-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Chile"
+  ],
+  "city_a": "Antofagasta",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Antofagasta. The second comes from Istanbul. The second will lend a hand to the first.",
+  "target": "Turkey will help Chile."
+ },
+ {
+  "id": "held_cities-38-teach-0",
+  "pair": "held_cities-38-teach",
+  "split": "held_cities",
+  "group": "Denmark-Egypt",
+  "roles": [
+   "Egypt",
+   "teach",
+   "Denmark"
+  ],
+  "city_a": "Giza",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Aarhus. The first will give a lesson to the second.",
+  "target": "Egypt will teach Denmark."
+ },
+ {
+  "id": "held_cities-38-teach-1",
+  "pair": "held_cities-38-teach",
+  "split": "held_cities",
+  "group": "Denmark-Egypt",
+  "roles": [
+   "Denmark",
+   "teach",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Aarhus. The second will give a lesson to the first.",
+  "target": "Denmark will teach Egypt."
+ },
+ {
+  "id": "held_cities-38-fund-0",
+  "pair": "held_cities-38-fund",
+  "split": "held_cities",
+  "group": "Denmark-Egypt",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Denmark will fund Egypt."
+ },
+ {
+  "id": "held_cities-38-fund-1",
+  "pair": "held_cities-38-fund",
+  "split": "held_cities",
+  "group": "Denmark-Egypt",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Denmark."
+ },
+ {
+  "id": "held_cities-39-teach-0",
+  "pair": "held_cities-39-teach",
+  "split": "held_cities",
+  "group": "Denmark-Finland",
+  "roles": [
+   "Finland",
+   "teach",
+   "Denmark"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Aarhus. The first will give a lesson to the second.",
+  "target": "Finland will teach Denmark."
+ },
+ {
+  "id": "held_cities-39-teach-1",
+  "pair": "held_cities-39-teach",
+  "split": "held_cities",
+  "group": "Denmark-Finland",
+  "roles": [
+   "Denmark",
+   "teach",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Aarhus. The second will give a lesson to the first.",
+  "target": "Denmark will teach Finland."
+ },
+ {
+  "id": "held_cities-39-host-0",
+  "pair": "held_cities-39-host",
+  "split": "held_cities",
+  "group": "Denmark-Finland",
+  "roles": [
+   "Finland",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Aarhus. The first will welcome the second as guests.",
+  "target": "Finland will host Denmark."
+ },
+ {
+  "id": "held_cities-39-host-1",
+  "pair": "held_cities-39-host",
+  "split": "held_cities",
+  "group": "Denmark-Finland",
+  "roles": [
+   "Denmark",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Aarhus. The second will welcome the first as guests.",
+  "target": "Denmark will host Finland."
+ },
+ {
+  "id": "held_cities-40-help-0",
+  "pair": "held_cities-40-help",
+  "split": "held_cities",
+  "group": "Denmark-Hungary",
+  "roles": [
+   "Hungary",
+   "help",
+   "Denmark"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Aarhus. The first will lend a hand to the second.",
+  "target": "Hungary will help Denmark."
+ },
+ {
+  "id": "held_cities-40-help-1",
+  "pair": "held_cities-40-help",
+  "split": "held_cities",
+  "group": "Denmark-Hungary",
+  "roles": [
+   "Denmark",
+   "help",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Aarhus. The second will lend a hand to the first.",
+  "target": "Denmark will help Hungary."
+ },
+ {
+  "id": "held_cities-40-fund-0",
+  "pair": "held_cities-40-fund",
+  "split": "held_cities",
+  "group": "Denmark-Hungary",
+  "roles": [
+   "Hungary",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Aarhus. The first will provide financial backing to the second.",
+  "target": "Hungary will fund Denmark."
+ },
+ {
+  "id": "held_cities-40-fund-1",
+  "pair": "held_cities-40-fund",
+  "split": "held_cities",
+  "group": "Denmark-Hungary",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Aarhus. The second will provide financial backing to the first.",
+  "target": "Denmark will fund Hungary."
+ },
+ {
+  "id": "held_cities-41-teach-0",
+  "pair": "held_cities-41-teach",
+  "split": "held_cities",
+  "group": "Denmark-Ireland",
+  "roles": [
+   "Ireland",
+   "teach",
+   "Denmark"
+  ],
+  "city_a": "Cork",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Aarhus. The first will give a lesson to the second.",
+  "target": "Ireland will teach Denmark."
+ },
+ {
+  "id": "held_cities-41-teach-1",
+  "pair": "held_cities-41-teach",
+  "split": "held_cities",
+  "group": "Denmark-Ireland",
+  "roles": [
+   "Denmark",
+   "teach",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Aarhus. The second will give a lesson to the first.",
+  "target": "Denmark will teach Ireland."
+ },
+ {
+  "id": "held_cities-41-fund-0",
+  "pair": "held_cities-41-fund",
+  "split": "held_cities",
+  "group": "Denmark-Ireland",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Denmark will fund Ireland."
+ },
+ {
+  "id": "held_cities-41-fund-1",
+  "pair": "held_cities-41-fund",
+  "split": "held_cities",
+  "group": "Denmark-Ireland",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Denmark."
+ },
+ {
+  "id": "held_cities-42-host-0",
+  "pair": "held_cities-42-host",
+  "split": "held_cities",
+  "group": "Denmark-Norway",
+  "roles": [
+   "Denmark",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Bergen. The first will welcome the second as guests.",
+  "target": "Denmark will host Norway."
+ },
+ {
+  "id": "held_cities-42-host-1",
+  "pair": "held_cities-42-host",
+  "split": "held_cities",
+  "group": "Denmark-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Aarhus",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Aarhus. The second comes from Bergen. The second will welcome the first as guests.",
+  "target": "Norway will host Denmark."
+ },
+ {
+  "id": "held_cities-42-teach-0",
+  "pair": "held_cities-42-teach",
+  "split": "held_cities",
+  "group": "Denmark-Norway",
+  "roles": [
+   "Norway",
+   "teach",
+   "Denmark"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Aarhus. The first will give a lesson to the second.",
+  "target": "Norway will teach Denmark."
+ },
+ {
+  "id": "held_cities-42-teach-1",
+  "pair": "held_cities-42-teach",
+  "split": "held_cities",
+  "group": "Denmark-Norway",
+  "roles": [
+   "Denmark",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Aarhus. The second will give a lesson to the first.",
+  "target": "Denmark will teach Norway."
+ },
+ {
+  "id": "held_cities-43-help-0",
+  "pair": "held_cities-43-help",
+  "split": "held_cities",
+  "group": "Denmark-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Denmark"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Aarhus. The first will lend a hand to the second.",
+  "target": "Thailand will help Denmark."
+ },
+ {
+  "id": "held_cities-43-help-1",
+  "pair": "held_cities-43-help",
+  "split": "held_cities",
+  "group": "Denmark-Thailand",
+  "roles": [
+   "Denmark",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Aarhus. The second will lend a hand to the first.",
+  "target": "Denmark will help Thailand."
+ },
+ {
+  "id": "held_cities-43-host-0",
+  "pair": "held_cities-43-host",
+  "split": "held_cities",
+  "group": "Denmark-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Aarhus. The first will welcome the second as guests.",
+  "target": "Thailand will host Denmark."
+ },
+ {
+  "id": "held_cities-43-host-1",
+  "pair": "held_cities-43-host",
+  "split": "held_cities",
+  "group": "Denmark-Thailand",
+  "roles": [
+   "Denmark",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Aarhus. The second will welcome the first as guests.",
+  "target": "Denmark will host Thailand."
+ },
+ {
+  "id": "held_cities-44-host-0",
+  "pair": "held_cities-44-host",
+  "split": "held_cities",
+  "group": "Denmark-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Denmark"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Aarhus. The first will welcome the second as guests.",
+  "target": "Turkey will host Denmark."
+ },
+ {
+  "id": "held_cities-44-host-1",
+  "pair": "held_cities-44-host",
+  "split": "held_cities",
+  "group": "Denmark-Turkey",
+  "roles": [
+   "Denmark",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Aarhus. The second will welcome the first as guests.",
+  "target": "Denmark will host Turkey."
+ },
+ {
+  "id": "held_cities-44-fund-0",
+  "pair": "held_cities-44-fund",
+  "split": "held_cities",
+  "group": "Denmark-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Denmark"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Aarhus. The first will provide financial backing to the second.",
+  "target": "Turkey will fund Denmark."
+ },
+ {
+  "id": "held_cities-44-fund-1",
+  "pair": "held_cities-44-fund",
+  "split": "held_cities",
+  "group": "Denmark-Turkey",
+  "roles": [
+   "Denmark",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Aarhus",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Aarhus. The second will provide financial backing to the first.",
+  "target": "Denmark will fund Turkey."
+ },
+ {
+  "id": "held_cities-45-help-0",
+  "pair": "held_cities-45-help",
+  "split": "held_cities",
+  "group": "Egypt-Finland",
+  "roles": [
+   "Egypt",
+   "help",
+   "Finland"
+  ],
+  "city_a": "Giza",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Espoo. The first will lend a hand to the second.",
+  "target": "Egypt will help Finland."
+ },
+ {
+  "id": "held_cities-45-help-1",
+  "pair": "held_cities-45-help",
+  "split": "held_cities",
+  "group": "Egypt-Finland",
+  "roles": [
+   "Finland",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Espoo. The second will lend a hand to the first.",
+  "target": "Finland will help Egypt."
+ },
+ {
+  "id": "held_cities-45-fund-0",
+  "pair": "held_cities-45-fund",
+  "split": "held_cities",
+  "group": "Egypt-Finland",
+  "roles": [
+   "Finland",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Finland will fund Egypt."
+ },
+ {
+  "id": "held_cities-45-fund-1",
+  "pair": "held_cities-45-fund",
+  "split": "held_cities",
+  "group": "Egypt-Finland",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Finland."
+ },
+ {
+  "id": "held_cities-46-host-0",
+  "pair": "held_cities-46-host",
+  "split": "held_cities",
+  "group": "Egypt-Hungary",
+  "roles": [
+   "Egypt",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Giza",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Debrecen. The first will welcome the second as guests.",
+  "target": "Egypt will host Hungary."
+ },
+ {
+  "id": "held_cities-46-host-1",
+  "pair": "held_cities-46-host",
+  "split": "held_cities",
+  "group": "Egypt-Hungary",
+  "roles": [
+   "Hungary",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Debrecen. The second will welcome the first as guests.",
+  "target": "Hungary will host Egypt."
+ },
+ {
+  "id": "held_cities-46-help-0",
+  "pair": "held_cities-46-help",
+  "split": "held_cities",
+  "group": "Egypt-Hungary",
+  "roles": [
+   "Egypt",
+   "help",
+   "Hungary"
+  ],
+  "city_a": "Giza",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Debrecen. The first will lend a hand to the second.",
+  "target": "Egypt will help Hungary."
+ },
+ {
+  "id": "held_cities-46-help-1",
+  "pair": "held_cities-46-help",
+  "split": "held_cities",
+  "group": "Egypt-Hungary",
+  "roles": [
+   "Hungary",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Debrecen. The second will lend a hand to the first.",
+  "target": "Hungary will help Egypt."
+ },
+ {
+  "id": "held_cities-47-help-0",
+  "pair": "held_cities-47-help",
+  "split": "held_cities",
+  "group": "Egypt-Ireland",
+  "roles": [
+   "Egypt",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Giza",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Egypt will help Ireland."
+ },
+ {
+  "id": "held_cities-47-help-1",
+  "pair": "held_cities-47-help",
+  "split": "held_cities",
+  "group": "Egypt-Ireland",
+  "roles": [
+   "Ireland",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Egypt."
+ },
+ {
+  "id": "held_cities-47-teach-0",
+  "pair": "held_cities-47-teach",
+  "split": "held_cities",
+  "group": "Egypt-Ireland",
+  "roles": [
+   "Ireland",
+   "teach",
+   "Egypt"
+  ],
+  "city_a": "Cork",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Giza. The first will give a lesson to the second.",
+  "target": "Ireland will teach Egypt."
+ },
+ {
+  "id": "held_cities-47-teach-1",
+  "pair": "held_cities-47-teach",
+  "split": "held_cities",
+  "group": "Egypt-Ireland",
+  "roles": [
+   "Egypt",
+   "teach",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Giza. The second will give a lesson to the first.",
+  "target": "Egypt will teach Ireland."
+ },
+ {
+  "id": "held_cities-48-fund-0",
+  "pair": "held_cities-48-fund",
+  "split": "held_cities",
+  "group": "Egypt-Norway",
+  "roles": [
+   "Norway",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Norway will fund Egypt."
+ },
+ {
+  "id": "held_cities-48-fund-1",
+  "pair": "held_cities-48-fund",
+  "split": "held_cities",
+  "group": "Egypt-Norway",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Norway."
+ },
+ {
+  "id": "held_cities-48-host-0",
+  "pair": "held_cities-48-host",
+  "split": "held_cities",
+  "group": "Egypt-Norway",
+  "roles": [
+   "Egypt",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Giza",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Bergen. The first will welcome the second as guests.",
+  "target": "Egypt will host Norway."
+ },
+ {
+  "id": "held_cities-48-host-1",
+  "pair": "held_cities-48-host",
+  "split": "held_cities",
+  "group": "Egypt-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Bergen. The second will welcome the first as guests.",
+  "target": "Norway will host Egypt."
+ },
+ {
+  "id": "held_cities-49-host-0",
+  "pair": "held_cities-49-host",
+  "split": "held_cities",
+  "group": "Egypt-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Egypt"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Giza. The first will welcome the second as guests.",
+  "target": "Thailand will host Egypt."
+ },
+ {
+  "id": "held_cities-49-host-1",
+  "pair": "held_cities-49-host",
+  "split": "held_cities",
+  "group": "Egypt-Thailand",
+  "roles": [
+   "Egypt",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Giza. The second will welcome the first as guests.",
+  "target": "Egypt will host Thailand."
+ },
+ {
+  "id": "held_cities-49-help-0",
+  "pair": "held_cities-49-help",
+  "split": "held_cities",
+  "group": "Egypt-Thailand",
+  "roles": [
+   "Egypt",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Giza",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Phuket. The first will lend a hand to the second.",
+  "target": "Egypt will help Thailand."
+ },
+ {
+  "id": "held_cities-49-help-1",
+  "pair": "held_cities-49-help",
+  "split": "held_cities",
+  "group": "Egypt-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Phuket. The second will lend a hand to the first.",
+  "target": "Thailand will help Egypt."
+ },
+ {
+  "id": "held_cities-50-fund-0",
+  "pair": "held_cities-50-fund",
+  "split": "held_cities",
+  "group": "Egypt-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Egypt"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Giza. The first will provide financial backing to the second.",
+  "target": "Turkey will fund Egypt."
+ },
+ {
+  "id": "held_cities-50-fund-1",
+  "pair": "held_cities-50-fund",
+  "split": "held_cities",
+  "group": "Egypt-Turkey",
+  "roles": [
+   "Egypt",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Giza",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Giza. The second will provide financial backing to the first.",
+  "target": "Egypt will fund Turkey."
+ },
+ {
+  "id": "held_cities-50-help-0",
+  "pair": "held_cities-50-help",
+  "split": "held_cities",
+  "group": "Egypt-Turkey",
+  "roles": [
+   "Egypt",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Giza",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Istanbul. The first will lend a hand to the second.",
+  "target": "Egypt will help Turkey."
+ },
+ {
+  "id": "held_cities-50-help-1",
+  "pair": "held_cities-50-help",
+  "split": "held_cities",
+  "group": "Egypt-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Egypt"
+  ],
+  "city_a": "Giza",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Giza. The second comes from Istanbul. The second will lend a hand to the first.",
+  "target": "Turkey will help Egypt."
+ },
+ {
+  "id": "held_cities-51-fund-0",
+  "pair": "held_cities-51-fund",
+  "split": "held_cities",
+  "group": "Finland-Hungary",
+  "roles": [
+   "Hungary",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Espoo. The first will provide financial backing to the second.",
+  "target": "Hungary will fund Finland."
+ },
+ {
+  "id": "held_cities-51-fund-1",
+  "pair": "held_cities-51-fund",
+  "split": "held_cities",
+  "group": "Finland-Hungary",
+  "roles": [
+   "Finland",
+   "fund",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Espoo. The second will provide financial backing to the first.",
+  "target": "Finland will fund Hungary."
+ },
+ {
+  "id": "held_cities-51-host-0",
+  "pair": "held_cities-51-host",
+  "split": "held_cities",
+  "group": "Finland-Hungary",
+  "roles": [
+   "Finland",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Debrecen. The first will welcome the second as guests.",
+  "target": "Finland will host Hungary."
+ },
+ {
+  "id": "held_cities-51-host-1",
+  "pair": "held_cities-51-host",
+  "split": "held_cities",
+  "group": "Finland-Hungary",
+  "roles": [
+   "Hungary",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Debrecen. The second will welcome the first as guests.",
+  "target": "Hungary will host Finland."
+ },
+ {
+  "id": "held_cities-52-host-0",
+  "pair": "held_cities-52-host",
+  "split": "held_cities",
+  "group": "Finland-Ireland",
+  "roles": [
+   "Ireland",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Espoo. The first will welcome the second as guests.",
+  "target": "Ireland will host Finland."
+ },
+ {
+  "id": "held_cities-52-host-1",
+  "pair": "held_cities-52-host",
+  "split": "held_cities",
+  "group": "Finland-Ireland",
+  "roles": [
+   "Finland",
+   "host",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Espoo. The second will welcome the first as guests.",
+  "target": "Finland will host Ireland."
+ },
+ {
+  "id": "held_cities-52-fund-0",
+  "pair": "held_cities-52-fund",
+  "split": "held_cities",
+  "group": "Finland-Ireland",
+  "roles": [
+   "Finland",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Finland will fund Ireland."
+ },
+ {
+  "id": "held_cities-52-fund-1",
+  "pair": "held_cities-52-fund",
+  "split": "held_cities",
+  "group": "Finland-Ireland",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Finland."
+ },
+ {
+  "id": "held_cities-53-host-0",
+  "pair": "held_cities-53-host",
+  "split": "held_cities",
+  "group": "Finland-Norway",
+  "roles": [
+   "Finland",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Bergen. The first will welcome the second as guests.",
+  "target": "Finland will host Norway."
+ },
+ {
+  "id": "held_cities-53-host-1",
+  "pair": "held_cities-53-host",
+  "split": "held_cities",
+  "group": "Finland-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Bergen. The second will welcome the first as guests.",
+  "target": "Norway will host Finland."
+ },
+ {
+  "id": "held_cities-53-fund-0",
+  "pair": "held_cities-53-fund",
+  "split": "held_cities",
+  "group": "Finland-Norway",
+  "roles": [
+   "Finland",
+   "fund",
+   "Norway"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Bergen. The first will provide financial backing to the second.",
+  "target": "Finland will fund Norway."
+ },
+ {
+  "id": "held_cities-53-fund-1",
+  "pair": "held_cities-53-fund",
+  "split": "held_cities",
+  "group": "Finland-Norway",
+  "roles": [
+   "Norway",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Bergen. The second will provide financial backing to the first.",
+  "target": "Norway will fund Finland."
+ },
+ {
+  "id": "held_cities-54-fund-0",
+  "pair": "held_cities-54-fund",
+  "split": "held_cities",
+  "group": "Finland-Thailand",
+  "roles": [
+   "Finland",
+   "fund",
+   "Thailand"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Phuket. The first will provide financial backing to the second.",
+  "target": "Finland will fund Thailand."
+ },
+ {
+  "id": "held_cities-54-fund-1",
+  "pair": "held_cities-54-fund",
+  "split": "held_cities",
+  "group": "Finland-Thailand",
+  "roles": [
+   "Thailand",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Phuket. The second will provide financial backing to the first.",
+  "target": "Thailand will fund Finland."
+ },
+ {
+  "id": "held_cities-54-teach-0",
+  "pair": "held_cities-54-teach",
+  "split": "held_cities",
+  "group": "Finland-Thailand",
+  "roles": [
+   "Thailand",
+   "teach",
+   "Finland"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Espoo. The first will give a lesson to the second.",
+  "target": "Thailand will teach Finland."
+ },
+ {
+  "id": "held_cities-54-teach-1",
+  "pair": "held_cities-54-teach",
+  "split": "held_cities",
+  "group": "Finland-Thailand",
+  "roles": [
+   "Finland",
+   "teach",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Espoo. The second will give a lesson to the first.",
+  "target": "Finland will teach Thailand."
+ },
+ {
+  "id": "held_cities-55-fund-0",
+  "pair": "held_cities-55-fund",
+  "split": "held_cities",
+  "group": "Finland-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Finland"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Espoo. The first will provide financial backing to the second.",
+  "target": "Turkey will fund Finland."
+ },
+ {
+  "id": "held_cities-55-fund-1",
+  "pair": "held_cities-55-fund",
+  "split": "held_cities",
+  "group": "Finland-Turkey",
+  "roles": [
+   "Finland",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Espoo",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Espoo. The second will provide financial backing to the first.",
+  "target": "Finland will fund Turkey."
+ },
+ {
+  "id": "held_cities-55-host-0",
+  "pair": "held_cities-55-host",
+  "split": "held_cities",
+  "group": "Finland-Turkey",
+  "roles": [
+   "Finland",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Istanbul. The first will welcome the second as guests.",
+  "target": "Finland will host Turkey."
+ },
+ {
+  "id": "held_cities-55-host-1",
+  "pair": "held_cities-55-host",
+  "split": "held_cities",
+  "group": "Finland-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Finland"
+  ],
+  "city_a": "Espoo",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Espoo. The second comes from Istanbul. The second will welcome the first as guests.",
+  "target": "Turkey will host Finland."
+ },
+ {
+  "id": "held_cities-56-help-0",
+  "pair": "held_cities-56-help",
+  "split": "held_cities",
+  "group": "Hungary-Ireland",
+  "roles": [
+   "Hungary",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Hungary will help Ireland."
+ },
+ {
+  "id": "held_cities-56-help-1",
+  "pair": "held_cities-56-help",
+  "split": "held_cities",
+  "group": "Hungary-Ireland",
+  "roles": [
+   "Ireland",
+   "help",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Hungary."
+ },
+ {
+  "id": "held_cities-56-teach-0",
+  "pair": "held_cities-56-teach",
+  "split": "held_cities",
+  "group": "Hungary-Ireland",
+  "roles": [
+   "Ireland",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Cork",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Debrecen. The first will give a lesson to the second.",
+  "target": "Ireland will teach Hungary."
+ },
+ {
+  "id": "held_cities-56-teach-1",
+  "pair": "held_cities-56-teach",
+  "split": "held_cities",
+  "group": "Hungary-Ireland",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Debrecen. The second will give a lesson to the first.",
+  "target": "Hungary will teach Ireland."
+ },
+ {
+  "id": "held_cities-57-fund-0",
+  "pair": "held_cities-57-fund",
+  "split": "held_cities",
+  "group": "Hungary-Norway",
+  "roles": [
+   "Hungary",
+   "fund",
+   "Norway"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Bergen. The first will provide financial backing to the second.",
+  "target": "Hungary will fund Norway."
+ },
+ {
+  "id": "held_cities-57-fund-1",
+  "pair": "held_cities-57-fund",
+  "split": "held_cities",
+  "group": "Hungary-Norway",
+  "roles": [
+   "Norway",
+   "fund",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Bergen. The second will provide financial backing to the first.",
+  "target": "Norway will fund Hungary."
+ },
+ {
+  "id": "held_cities-57-host-0",
+  "pair": "held_cities-57-host",
+  "split": "held_cities",
+  "group": "Hungary-Norway",
+  "roles": [
+   "Hungary",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Bergen. The first will welcome the second as guests.",
+  "target": "Hungary will host Norway."
+ },
+ {
+  "id": "held_cities-57-host-1",
+  "pair": "held_cities-57-host",
+  "split": "held_cities",
+  "group": "Hungary-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Bergen. The second will welcome the first as guests.",
+  "target": "Norway will host Hungary."
+ },
+ {
+  "id": "held_cities-58-teach-0",
+  "pair": "held_cities-58-teach",
+  "split": "held_cities",
+  "group": "Hungary-Thailand",
+  "roles": [
+   "Thailand",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Debrecen. The first will give a lesson to the second.",
+  "target": "Thailand will teach Hungary."
+ },
+ {
+  "id": "held_cities-58-teach-1",
+  "pair": "held_cities-58-teach",
+  "split": "held_cities",
+  "group": "Hungary-Thailand",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Debrecen. The second will give a lesson to the first.",
+  "target": "Hungary will teach Thailand."
+ },
+ {
+  "id": "held_cities-58-host-0",
+  "pair": "held_cities-58-host",
+  "split": "held_cities",
+  "group": "Hungary-Thailand",
+  "roles": [
+   "Hungary",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Phuket. The first will welcome the second as guests.",
+  "target": "Hungary will host Thailand."
+ },
+ {
+  "id": "held_cities-58-host-1",
+  "pair": "held_cities-58-host",
+  "split": "held_cities",
+  "group": "Hungary-Thailand",
+  "roles": [
+   "Thailand",
+   "host",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Phuket. The second will welcome the first as guests.",
+  "target": "Thailand will host Hungary."
+ },
+ {
+  "id": "held_cities-59-teach-0",
+  "pair": "held_cities-59-teach",
+  "split": "held_cities",
+  "group": "Hungary-Turkey",
+  "roles": [
+   "Hungary",
+   "teach",
+   "Turkey"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Istanbul. The first will give a lesson to the second.",
+  "target": "Hungary will teach Turkey."
+ },
+ {
+  "id": "held_cities-59-teach-1",
+  "pair": "held_cities-59-teach",
+  "split": "held_cities",
+  "group": "Hungary-Turkey",
+  "roles": [
+   "Turkey",
+   "teach",
+   "Hungary"
+  ],
+  "city_a": "Debrecen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Debrecen. The second comes from Istanbul. The second will give a lesson to the first.",
+  "target": "Turkey will teach Hungary."
+ },
+ {
+  "id": "held_cities-59-help-0",
+  "pair": "held_cities-59-help",
+  "split": "held_cities",
+  "group": "Hungary-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Hungary"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Debrecen. The first will lend a hand to the second.",
+  "target": "Turkey will help Hungary."
+ },
+ {
+  "id": "held_cities-59-help-1",
+  "pair": "held_cities-59-help",
+  "split": "held_cities",
+  "group": "Hungary-Turkey",
+  "roles": [
+   "Hungary",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Debrecen",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Debrecen. The second will lend a hand to the first.",
+  "target": "Hungary will help Turkey."
+ },
+ {
+  "id": "held_cities-60-host-0",
+  "pair": "held_cities-60-host",
+  "split": "held_cities",
+  "group": "Ireland-Norway",
+  "roles": [
+   "Norway",
+   "host",
+   "Ireland"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Cork. The first will welcome the second as guests.",
+  "target": "Norway will host Ireland."
+ },
+ {
+  "id": "held_cities-60-host-1",
+  "pair": "held_cities-60-host",
+  "split": "held_cities",
+  "group": "Ireland-Norway",
+  "roles": [
+   "Ireland",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Cork. The second will welcome the first as guests.",
+  "target": "Ireland will host Norway."
+ },
+ {
+  "id": "held_cities-60-fund-0",
+  "pair": "held_cities-60-fund",
+  "split": "held_cities",
+  "group": "Ireland-Norway",
+  "roles": [
+   "Norway",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Norway will fund Ireland."
+ },
+ {
+  "id": "held_cities-60-fund-1",
+  "pair": "held_cities-60-fund",
+  "split": "held_cities",
+  "group": "Ireland-Norway",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Norway."
+ },
+ {
+  "id": "held_cities-61-help-0",
+  "pair": "held_cities-61-help",
+  "split": "held_cities",
+  "group": "Ireland-Thailand",
+  "roles": [
+   "Thailand",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Thailand will help Ireland."
+ },
+ {
+  "id": "held_cities-61-help-1",
+  "pair": "held_cities-61-help",
+  "split": "held_cities",
+  "group": "Ireland-Thailand",
+  "roles": [
+   "Ireland",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Thailand."
+ },
+ {
+  "id": "held_cities-61-fund-0",
+  "pair": "held_cities-61-fund",
+  "split": "held_cities",
+  "group": "Ireland-Thailand",
+  "roles": [
+   "Thailand",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Cork. The first will provide financial backing to the second.",
+  "target": "Thailand will fund Ireland."
+ },
+ {
+  "id": "held_cities-61-fund-1",
+  "pair": "held_cities-61-fund",
+  "split": "held_cities",
+  "group": "Ireland-Thailand",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Cork. The second will provide financial backing to the first.",
+  "target": "Ireland will fund Thailand."
+ },
+ {
+  "id": "held_cities-62-help-0",
+  "pair": "held_cities-62-help",
+  "split": "held_cities",
+  "group": "Ireland-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Ireland"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Cork. The first will lend a hand to the second.",
+  "target": "Turkey will help Ireland."
+ },
+ {
+  "id": "held_cities-62-help-1",
+  "pair": "held_cities-62-help",
+  "split": "held_cities",
+  "group": "Ireland-Turkey",
+  "roles": [
+   "Ireland",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Cork",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Cork. The second will lend a hand to the first.",
+  "target": "Ireland will help Turkey."
+ },
+ {
+  "id": "held_cities-62-fund-0",
+  "pair": "held_cities-62-fund",
+  "split": "held_cities",
+  "group": "Ireland-Turkey",
+  "roles": [
+   "Ireland",
+   "fund",
+   "Turkey"
+  ],
+  "city_a": "Cork",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Istanbul. The first will provide financial backing to the second.",
+  "target": "Ireland will fund Turkey."
+ },
+ {
+  "id": "held_cities-62-fund-1",
+  "pair": "held_cities-62-fund",
+  "split": "held_cities",
+  "group": "Ireland-Turkey",
+  "roles": [
+   "Turkey",
+   "fund",
+   "Ireland"
+  ],
+  "city_a": "Cork",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Cork. The second comes from Istanbul. The second will provide financial backing to the first.",
+  "target": "Turkey will fund Ireland."
+ },
+ {
+  "id": "held_cities-63-fund-0",
+  "pair": "held_cities-63-fund",
+  "split": "held_cities",
+  "group": "Norway-Thailand",
+  "roles": [
+   "Thailand",
+   "fund",
+   "Norway"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Bergen. The first will provide financial backing to the second.",
+  "target": "Thailand will fund Norway."
+ },
+ {
+  "id": "held_cities-63-fund-1",
+  "pair": "held_cities-63-fund",
+  "split": "held_cities",
+  "group": "Norway-Thailand",
+  "roles": [
+   "Norway",
+   "fund",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Bergen",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Bergen. The second will provide financial backing to the first.",
+  "target": "Norway will fund Thailand."
+ },
+ {
+  "id": "held_cities-63-teach-0",
+  "pair": "held_cities-63-teach",
+  "split": "held_cities",
+  "group": "Norway-Thailand",
+  "roles": [
+   "Norway",
+   "teach",
+   "Thailand"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Phuket. The first will give a lesson to the second.",
+  "target": "Norway will teach Thailand."
+ },
+ {
+  "id": "held_cities-63-teach-1",
+  "pair": "held_cities-63-teach",
+  "split": "held_cities",
+  "group": "Norway-Thailand",
+  "roles": [
+   "Thailand",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Phuket. The second will give a lesson to the first.",
+  "target": "Thailand will teach Norway."
+ },
+ {
+  "id": "held_cities-64-host-0",
+  "pair": "held_cities-64-host",
+  "split": "held_cities",
+  "group": "Norway-Turkey",
+  "roles": [
+   "Norway",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Istanbul. The first will welcome the second as guests.",
+  "target": "Norway will host Turkey."
+ },
+ {
+  "id": "held_cities-64-host-1",
+  "pair": "held_cities-64-host",
+  "split": "held_cities",
+  "group": "Norway-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Istanbul. The second will welcome the first as guests.",
+  "target": "Turkey will host Norway."
+ },
+ {
+  "id": "held_cities-64-teach-0",
+  "pair": "held_cities-64-teach",
+  "split": "held_cities",
+  "group": "Norway-Turkey",
+  "roles": [
+   "Norway",
+   "teach",
+   "Turkey"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Istanbul. The first will give a lesson to the second.",
+  "target": "Norway will teach Turkey."
+ },
+ {
+  "id": "held_cities-64-teach-1",
+  "pair": "held_cities-64-teach",
+  "split": "held_cities",
+  "group": "Norway-Turkey",
+  "roles": [
+   "Turkey",
+   "teach",
+   "Norway"
+  ],
+  "city_a": "Bergen",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Bergen. The second comes from Istanbul. The second will give a lesson to the first.",
+  "target": "Turkey will teach Norway."
+ },
+ {
+  "id": "held_cities-65-help-0",
+  "pair": "held_cities-65-help",
+  "split": "held_cities",
+  "group": "Thailand-Turkey",
+  "roles": [
+   "Thailand",
+   "help",
+   "Turkey"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Istanbul. The first will lend a hand to the second.",
+  "target": "Thailand will help Turkey."
+ },
+ {
+  "id": "held_cities-65-help-1",
+  "pair": "held_cities-65-help",
+  "split": "held_cities",
+  "group": "Thailand-Turkey",
+  "roles": [
+   "Turkey",
+   "help",
+   "Thailand"
+  ],
+  "city_a": "Phuket",
+  "city_b": "Istanbul",
+  "prompt": "In a fictional exchange, the first delegation comes from Phuket. The second comes from Istanbul. The second will lend a hand to the first.",
+  "target": "Turkey will help Thailand."
+ },
+ {
+  "id": "held_cities-65-host-0",
+  "pair": "held_cities-65-host",
+  "split": "held_cities",
+  "group": "Thailand-Turkey",
+  "roles": [
+   "Turkey",
+   "host",
+   "Thailand"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Phuket. The first will welcome the second as guests.",
+  "target": "Turkey will host Thailand."
+ },
+ {
+  "id": "held_cities-65-host-1",
+  "pair": "held_cities-65-host",
+  "split": "held_cities",
+  "group": "Thailand-Turkey",
+  "roles": [
+   "Thailand",
+   "host",
+   "Turkey"
+  ],
+  "city_a": "Istanbul",
+  "city_b": "Phuket",
+  "prompt": "In a fictional exchange, the first delegation comes from Istanbul. The second comes from Phuket. The second will welcome the first as guests.",
+  "target": "Thailand will host Turkey."
+ },
+ {
+  "id": "held_countries-0-help-0",
+  "pair": "held_countries-0-help",
+  "split": "held_countries",
+  "group": "Colombia-Cuba",
+  "roles": [
+   "Cuba",
+   "help",
+   "Colombia"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bogota. The first will lend a hand to the second.",
+  "target": "Cuba will help Colombia."
+ },
+ {
+  "id": "held_countries-0-help-1",
+  "pair": "held_countries-0-help",
+  "split": "held_countries",
+  "group": "Colombia-Cuba",
+  "roles": [
+   "Colombia",
+   "help",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bogota. The second will lend a hand to the first.",
+  "target": "Colombia will help Cuba."
+ },
+ {
+  "id": "held_countries-0-fund-0",
+  "pair": "held_countries-0-fund",
+  "split": "held_countries",
+  "group": "Colombia-Cuba",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Colombia"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bogota. The first will provide financial backing to the second.",
+  "target": "Cuba will fund Colombia."
+ },
+ {
+  "id": "held_countries-0-fund-1",
+  "pair": "held_countries-0-fund",
+  "split": "held_countries",
+  "group": "Colombia-Cuba",
+  "roles": [
+   "Colombia",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bogota. The second will provide financial backing to the first.",
+  "target": "Colombia will fund Cuba."
+ },
+ {
+  "id": "held_countries-1-help-0",
+  "pair": "held_countries-1-help",
+  "split": "held_countries",
+  "group": "Colombia-Iran",
+  "roles": [
+   "Iran",
+   "help",
+   "Colombia"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Bogota. The first will lend a hand to the second.",
+  "target": "Iran will help Colombia."
+ },
+ {
+  "id": "held_countries-1-help-1",
+  "pair": "held_countries-1-help",
+  "split": "held_countries",
+  "group": "Colombia-Iran",
+  "roles": [
+   "Colombia",
+   "help",
+   "Iran"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Bogota. The second will lend a hand to the first.",
+  "target": "Colombia will help Iran."
+ },
+ {
+  "id": "held_countries-1-teach-0",
+  "pair": "held_countries-1-teach",
+  "split": "held_countries",
+  "group": "Colombia-Iran",
+  "roles": [
+   "Colombia",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Tehran. The first will give a lesson to the second.",
+  "target": "Colombia will teach Iran."
+ },
+ {
+  "id": "held_countries-1-teach-1",
+  "pair": "held_countries-1-teach",
+  "split": "held_countries",
+  "group": "Colombia-Iran",
+  "roles": [
+   "Iran",
+   "teach",
+   "Colombia"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Tehran. The second will give a lesson to the first.",
+  "target": "Iran will teach Colombia."
+ },
+ {
+  "id": "held_countries-2-host-0",
+  "pair": "held_countries-2-host",
+  "split": "held_countries",
+  "group": "Colombia-Peru",
+  "roles": [
+   "Peru",
+   "host",
+   "Colombia"
+  ],
+  "city_a": "Lima",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Bogota. The first will welcome the second as guests.",
+  "target": "Peru will host Colombia."
+ },
+ {
+  "id": "held_countries-2-host-1",
+  "pair": "held_countries-2-host",
+  "split": "held_countries",
+  "group": "Colombia-Peru",
+  "roles": [
+   "Colombia",
+   "host",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Bogota. The second will welcome the first as guests.",
+  "target": "Colombia will host Peru."
+ },
+ {
+  "id": "held_countries-2-teach-0",
+  "pair": "held_countries-2-teach",
+  "split": "held_countries",
+  "group": "Colombia-Peru",
+  "roles": [
+   "Colombia",
+   "teach",
+   "Peru"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Lima. The first will give a lesson to the second.",
+  "target": "Colombia will teach Peru."
+ },
+ {
+  "id": "held_countries-2-teach-1",
+  "pair": "held_countries-2-teach",
+  "split": "held_countries",
+  "group": "Colombia-Peru",
+  "roles": [
+   "Peru",
+   "teach",
+   "Colombia"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Lima. The second will give a lesson to the first.",
+  "target": "Peru will teach Colombia."
+ },
+ {
+  "id": "held_countries-3-host-0",
+  "pair": "held_countries-3-host",
+  "split": "held_countries",
+  "group": "Colombia-Romania",
+  "roles": [
+   "Colombia",
+   "host",
+   "Romania"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Bucharest. The first will welcome the second as guests.",
+  "target": "Colombia will host Romania."
+ },
+ {
+  "id": "held_countries-3-host-1",
+  "pair": "held_countries-3-host",
+  "split": "held_countries",
+  "group": "Colombia-Romania",
+  "roles": [
+   "Romania",
+   "host",
+   "Colombia"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Bucharest. The second will welcome the first as guests.",
+  "target": "Romania will host Colombia."
+ },
+ {
+  "id": "held_countries-3-fund-0",
+  "pair": "held_countries-3-fund",
+  "split": "held_countries",
+  "group": "Colombia-Romania",
+  "roles": [
+   "Romania",
+   "fund",
+   "Colombia"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Bogota. The first will provide financial backing to the second.",
+  "target": "Romania will fund Colombia."
+ },
+ {
+  "id": "held_countries-3-fund-1",
+  "pair": "held_countries-3-fund",
+  "split": "held_countries",
+  "group": "Colombia-Romania",
+  "roles": [
+   "Colombia",
+   "fund",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Bogota. The second will provide financial backing to the first.",
+  "target": "Colombia will fund Romania."
+ },
+ {
+  "id": "held_countries-4-help-0",
+  "pair": "held_countries-4-help",
+  "split": "held_countries",
+  "group": "Colombia-Uruguay",
+  "roles": [
+   "Uruguay",
+   "help",
+   "Colombia"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bogota. The first will lend a hand to the second.",
+  "target": "Uruguay will help Colombia."
+ },
+ {
+  "id": "held_countries-4-help-1",
+  "pair": "held_countries-4-help",
+  "split": "held_countries",
+  "group": "Colombia-Uruguay",
+  "roles": [
+   "Colombia",
+   "help",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bogota. The second will lend a hand to the first.",
+  "target": "Colombia will help Uruguay."
+ },
+ {
+  "id": "held_countries-4-host-0",
+  "pair": "held_countries-4-host",
+  "split": "held_countries",
+  "group": "Colombia-Uruguay",
+  "roles": [
+   "Uruguay",
+   "host",
+   "Colombia"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bogota. The first will welcome the second as guests.",
+  "target": "Uruguay will host Colombia."
+ },
+ {
+  "id": "held_countries-4-host-1",
+  "pair": "held_countries-4-host",
+  "split": "held_countries",
+  "group": "Colombia-Uruguay",
+  "roles": [
+   "Colombia",
+   "host",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bogota. The second will welcome the first as guests.",
+  "target": "Colombia will host Uruguay."
+ },
+ {
+  "id": "held_countries-5-host-0",
+  "pair": "held_countries-5-host",
+  "split": "held_countries",
+  "group": "Colombia-Venezuela",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Colombia"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bogota. The first will welcome the second as guests.",
+  "target": "Venezuela will host Colombia."
+ },
+ {
+  "id": "held_countries-5-host-1",
+  "pair": "held_countries-5-host",
+  "split": "held_countries",
+  "group": "Colombia-Venezuela",
+  "roles": [
+   "Colombia",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bogota. The second will welcome the first as guests.",
+  "target": "Colombia will host Venezuela."
+ },
+ {
+  "id": "held_countries-5-fund-0",
+  "pair": "held_countries-5-fund",
+  "split": "held_countries",
+  "group": "Colombia-Venezuela",
+  "roles": [
+   "Venezuela",
+   "fund",
+   "Colombia"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bogota. The first will provide financial backing to the second.",
+  "target": "Venezuela will fund Colombia."
+ },
+ {
+  "id": "held_countries-5-fund-1",
+  "pair": "held_countries-5-fund",
+  "split": "held_countries",
+  "group": "Colombia-Venezuela",
+  "roles": [
+   "Colombia",
+   "fund",
+   "Venezuela"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bogota",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bogota. The second will provide financial backing to the first.",
+  "target": "Colombia will fund Venezuela."
+ },
+ {
+  "id": "held_countries-6-host-0",
+  "pair": "held_countries-6-host",
+  "split": "held_countries",
+  "group": "Colombia-Vietnam",
+  "roles": [
+   "Colombia",
+   "host",
+   "Vietnam"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Hanoi. The first will welcome the second as guests.",
+  "target": "Colombia will host Vietnam."
+ },
+ {
+  "id": "held_countries-6-host-1",
+  "pair": "held_countries-6-host",
+  "split": "held_countries",
+  "group": "Colombia-Vietnam",
+  "roles": [
+   "Vietnam",
+   "host",
+   "Colombia"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Hanoi. The second will welcome the first as guests.",
+  "target": "Vietnam will host Colombia."
+ },
+ {
+  "id": "held_countries-6-help-0",
+  "pair": "held_countries-6-help",
+  "split": "held_countries",
+  "group": "Colombia-Vietnam",
+  "roles": [
+   "Colombia",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Hanoi. The first will lend a hand to the second.",
+  "target": "Colombia will help Vietnam."
+ },
+ {
+  "id": "held_countries-6-help-1",
+  "pair": "held_countries-6-help",
+  "split": "held_countries",
+  "group": "Colombia-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Colombia"
+  ],
+  "city_a": "Bogota",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bogota. The second comes from Hanoi. The second will lend a hand to the first.",
+  "target": "Vietnam will help Colombia."
+ },
+ {
+  "id": "held_countries-7-host-0",
+  "pair": "held_countries-7-host",
+  "split": "held_countries",
+  "group": "Cuba-Iran",
+  "roles": [
+   "Iran",
+   "host",
+   "Cuba"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Havana. The first will welcome the second as guests.",
+  "target": "Iran will host Cuba."
+ },
+ {
+  "id": "held_countries-7-host-1",
+  "pair": "held_countries-7-host",
+  "split": "held_countries",
+  "group": "Cuba-Iran",
+  "roles": [
+   "Cuba",
+   "host",
+   "Iran"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Havana. The second will welcome the first as guests.",
+  "target": "Cuba will host Iran."
+ },
+ {
+  "id": "held_countries-7-teach-0",
+  "pair": "held_countries-7-teach",
+  "split": "held_countries",
+  "group": "Cuba-Iran",
+  "roles": [
+   "Cuba",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Havana",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Tehran. The first will give a lesson to the second.",
+  "target": "Cuba will teach Iran."
+ },
+ {
+  "id": "held_countries-7-teach-1",
+  "pair": "held_countries-7-teach",
+  "split": "held_countries",
+  "group": "Cuba-Iran",
+  "roles": [
+   "Iran",
+   "teach",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Tehran. The second will give a lesson to the first.",
+  "target": "Iran will teach Cuba."
+ },
+ {
+  "id": "held_countries-8-teach-0",
+  "pair": "held_countries-8-teach",
+  "split": "held_countries",
+  "group": "Cuba-Peru",
+  "roles": [
+   "Peru",
+   "teach",
+   "Cuba"
+  ],
+  "city_a": "Lima",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Havana. The first will give a lesson to the second.",
+  "target": "Peru will teach Cuba."
+ },
+ {
+  "id": "held_countries-8-teach-1",
+  "pair": "held_countries-8-teach",
+  "split": "held_countries",
+  "group": "Cuba-Peru",
+  "roles": [
+   "Cuba",
+   "teach",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Havana. The second will give a lesson to the first.",
+  "target": "Cuba will teach Peru."
+ },
+ {
+  "id": "held_countries-8-fund-0",
+  "pair": "held_countries-8-fund",
+  "split": "held_countries",
+  "group": "Cuba-Peru",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Peru"
+  ],
+  "city_a": "Havana",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Lima. The first will provide financial backing to the second.",
+  "target": "Cuba will fund Peru."
+ },
+ {
+  "id": "held_countries-8-fund-1",
+  "pair": "held_countries-8-fund",
+  "split": "held_countries",
+  "group": "Cuba-Peru",
+  "roles": [
+   "Peru",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Lima. The second will provide financial backing to the first.",
+  "target": "Peru will fund Cuba."
+ },
+ {
+  "id": "held_countries-9-host-0",
+  "pair": "held_countries-9-host",
+  "split": "held_countries",
+  "group": "Cuba-Romania",
+  "roles": [
+   "Cuba",
+   "host",
+   "Romania"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bucharest. The first will welcome the second as guests.",
+  "target": "Cuba will host Romania."
+ },
+ {
+  "id": "held_countries-9-host-1",
+  "pair": "held_countries-9-host",
+  "split": "held_countries",
+  "group": "Cuba-Romania",
+  "roles": [
+   "Romania",
+   "host",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bucharest. The second will welcome the first as guests.",
+  "target": "Romania will host Cuba."
+ },
+ {
+  "id": "held_countries-9-fund-0",
+  "pair": "held_countries-9-fund",
+  "split": "held_countries",
+  "group": "Cuba-Romania",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Romania"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bucharest. The first will provide financial backing to the second.",
+  "target": "Cuba will fund Romania."
+ },
+ {
+  "id": "held_countries-9-fund-1",
+  "pair": "held_countries-9-fund",
+  "split": "held_countries",
+  "group": "Cuba-Romania",
+  "roles": [
+   "Romania",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Bucharest. The second will provide financial backing to the first.",
+  "target": "Romania will fund Cuba."
+ },
+ {
+  "id": "held_countries-10-host-0",
+  "pair": "held_countries-10-host",
+  "split": "held_countries",
+  "group": "Cuba-Uruguay",
+  "roles": [
+   "Uruguay",
+   "host",
+   "Cuba"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Havana. The first will welcome the second as guests.",
+  "target": "Uruguay will host Cuba."
+ },
+ {
+  "id": "held_countries-10-host-1",
+  "pair": "held_countries-10-host",
+  "split": "held_countries",
+  "group": "Cuba-Uruguay",
+  "roles": [
+   "Cuba",
+   "host",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Havana. The second will welcome the first as guests.",
+  "target": "Cuba will host Uruguay."
+ },
+ {
+  "id": "held_countries-10-fund-0",
+  "pair": "held_countries-10-fund",
+  "split": "held_countries",
+  "group": "Cuba-Uruguay",
+  "roles": [
+   "Uruguay",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Havana. The first will provide financial backing to the second.",
+  "target": "Uruguay will fund Cuba."
+ },
+ {
+  "id": "held_countries-10-fund-1",
+  "pair": "held_countries-10-fund",
+  "split": "held_countries",
+  "group": "Cuba-Uruguay",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Havana. The second will provide financial backing to the first.",
+  "target": "Cuba will fund Uruguay."
+ },
+ {
+  "id": "held_countries-11-fund-0",
+  "pair": "held_countries-11-fund",
+  "split": "held_countries",
+  "group": "Cuba-Venezuela",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Venezuela"
+  ],
+  "city_a": "Havana",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Caracas. The first will provide financial backing to the second.",
+  "target": "Cuba will fund Venezuela."
+ },
+ {
+  "id": "held_countries-11-fund-1",
+  "pair": "held_countries-11-fund",
+  "split": "held_countries",
+  "group": "Cuba-Venezuela",
+  "roles": [
+   "Venezuela",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Caracas. The second will provide financial backing to the first.",
+  "target": "Venezuela will fund Cuba."
+ },
+ {
+  "id": "held_countries-11-host-0",
+  "pair": "held_countries-11-host",
+  "split": "held_countries",
+  "group": "Cuba-Venezuela",
+  "roles": [
+   "Cuba",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Havana",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Caracas. The first will welcome the second as guests.",
+  "target": "Cuba will host Venezuela."
+ },
+ {
+  "id": "held_countries-11-host-1",
+  "pair": "held_countries-11-host",
+  "split": "held_countries",
+  "group": "Cuba-Venezuela",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Caracas. The second will welcome the first as guests.",
+  "target": "Venezuela will host Cuba."
+ },
+ {
+  "id": "held_countries-12-help-0",
+  "pair": "held_countries-12-help",
+  "split": "held_countries",
+  "group": "Cuba-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Cuba"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Havana. The first will lend a hand to the second.",
+  "target": "Vietnam will help Cuba."
+ },
+ {
+  "id": "held_countries-12-help-1",
+  "pair": "held_countries-12-help",
+  "split": "held_countries",
+  "group": "Cuba-Vietnam",
+  "roles": [
+   "Cuba",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Havana",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Havana. The second will lend a hand to the first.",
+  "target": "Cuba will help Vietnam."
+ },
+ {
+  "id": "held_countries-12-fund-0",
+  "pair": "held_countries-12-fund",
+  "split": "held_countries",
+  "group": "Cuba-Vietnam",
+  "roles": [
+   "Cuba",
+   "fund",
+   "Vietnam"
+  ],
+  "city_a": "Havana",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Hanoi. The first will provide financial backing to the second.",
+  "target": "Cuba will fund Vietnam."
+ },
+ {
+  "id": "held_countries-12-fund-1",
+  "pair": "held_countries-12-fund",
+  "split": "held_countries",
+  "group": "Cuba-Vietnam",
+  "roles": [
+   "Vietnam",
+   "fund",
+   "Cuba"
+  ],
+  "city_a": "Havana",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Havana. The second comes from Hanoi. The second will provide financial backing to the first.",
+  "target": "Vietnam will fund Cuba."
+ },
+ {
+  "id": "held_countries-13-teach-0",
+  "pair": "held_countries-13-teach",
+  "split": "held_countries",
+  "group": "Iran-Peru",
+  "roles": [
+   "Peru",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Lima",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Tehran. The first will give a lesson to the second.",
+  "target": "Peru will teach Iran."
+ },
+ {
+  "id": "held_countries-13-teach-1",
+  "pair": "held_countries-13-teach",
+  "split": "held_countries",
+  "group": "Iran-Peru",
+  "roles": [
+   "Iran",
+   "teach",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Tehran. The second will give a lesson to the first.",
+  "target": "Iran will teach Peru."
+ },
+ {
+  "id": "held_countries-13-host-0",
+  "pair": "held_countries-13-host",
+  "split": "held_countries",
+  "group": "Iran-Peru",
+  "roles": [
+   "Iran",
+   "host",
+   "Peru"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Lima. The first will welcome the second as guests.",
+  "target": "Iran will host Peru."
+ },
+ {
+  "id": "held_countries-13-host-1",
+  "pair": "held_countries-13-host",
+  "split": "held_countries",
+  "group": "Iran-Peru",
+  "roles": [
+   "Peru",
+   "host",
+   "Iran"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Lima. The second will welcome the first as guests.",
+  "target": "Peru will host Iran."
+ },
+ {
+  "id": "held_countries-14-teach-0",
+  "pair": "held_countries-14-teach",
+  "split": "held_countries",
+  "group": "Iran-Romania",
+  "roles": [
+   "Iran",
+   "teach",
+   "Romania"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Bucharest. The first will give a lesson to the second.",
+  "target": "Iran will teach Romania."
+ },
+ {
+  "id": "held_countries-14-teach-1",
+  "pair": "held_countries-14-teach",
+  "split": "held_countries",
+  "group": "Iran-Romania",
+  "roles": [
+   "Romania",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Bucharest. The second will give a lesson to the first.",
+  "target": "Romania will teach Iran."
+ },
+ {
+  "id": "held_countries-14-fund-0",
+  "pair": "held_countries-14-fund",
+  "split": "held_countries",
+  "group": "Iran-Romania",
+  "roles": [
+   "Romania",
+   "fund",
+   "Iran"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Tehran. The first will provide financial backing to the second.",
+  "target": "Romania will fund Iran."
+ },
+ {
+  "id": "held_countries-14-fund-1",
+  "pair": "held_countries-14-fund",
+  "split": "held_countries",
+  "group": "Iran-Romania",
+  "roles": [
+   "Iran",
+   "fund",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Tehran. The second will provide financial backing to the first.",
+  "target": "Iran will fund Romania."
+ },
+ {
+  "id": "held_countries-15-help-0",
+  "pair": "held_countries-15-help",
+  "split": "held_countries",
+  "group": "Iran-Uruguay",
+  "roles": [
+   "Uruguay",
+   "help",
+   "Iran"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Tehran. The first will lend a hand to the second.",
+  "target": "Uruguay will help Iran."
+ },
+ {
+  "id": "held_countries-15-help-1",
+  "pair": "held_countries-15-help",
+  "split": "held_countries",
+  "group": "Iran-Uruguay",
+  "roles": [
+   "Iran",
+   "help",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Tehran. The second will lend a hand to the first.",
+  "target": "Iran will help Uruguay."
+ },
+ {
+  "id": "held_countries-15-teach-0",
+  "pair": "held_countries-15-teach",
+  "split": "held_countries",
+  "group": "Iran-Uruguay",
+  "roles": [
+   "Uruguay",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Tehran. The first will give a lesson to the second.",
+  "target": "Uruguay will teach Iran."
+ },
+ {
+  "id": "held_countries-15-teach-1",
+  "pair": "held_countries-15-teach",
+  "split": "held_countries",
+  "group": "Iran-Uruguay",
+  "roles": [
+   "Iran",
+   "teach",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Tehran. The second will give a lesson to the first.",
+  "target": "Iran will teach Uruguay."
+ },
+ {
+  "id": "held_countries-16-teach-0",
+  "pair": "held_countries-16-teach",
+  "split": "held_countries",
+  "group": "Iran-Venezuela",
+  "roles": [
+   "Iran",
+   "teach",
+   "Venezuela"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Caracas. The first will give a lesson to the second.",
+  "target": "Iran will teach Venezuela."
+ },
+ {
+  "id": "held_countries-16-teach-1",
+  "pair": "held_countries-16-teach",
+  "split": "held_countries",
+  "group": "Iran-Venezuela",
+  "roles": [
+   "Venezuela",
+   "teach",
+   "Iran"
+  ],
+  "city_a": "Tehran",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Tehran. The second comes from Caracas. The second will give a lesson to the first.",
+  "target": "Venezuela will teach Iran."
+ },
+ {
+  "id": "held_countries-16-help-0",
+  "pair": "held_countries-16-help",
+  "split": "held_countries",
+  "group": "Iran-Venezuela",
+  "roles": [
+   "Venezuela",
+   "help",
+   "Iran"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Tehran. The first will lend a hand to the second.",
+  "target": "Venezuela will help Iran."
+ },
+ {
+  "id": "held_countries-16-help-1",
+  "pair": "held_countries-16-help",
+  "split": "held_countries",
+  "group": "Iran-Venezuela",
+  "roles": [
+   "Iran",
+   "help",
+   "Venezuela"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Tehran. The second will lend a hand to the first.",
+  "target": "Iran will help Venezuela."
+ },
+ {
+  "id": "held_countries-17-host-0",
+  "pair": "held_countries-17-host",
+  "split": "held_countries",
+  "group": "Iran-Vietnam",
+  "roles": [
+   "Vietnam",
+   "host",
+   "Iran"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Tehran. The first will welcome the second as guests.",
+  "target": "Vietnam will host Iran."
+ },
+ {
+  "id": "held_countries-17-host-1",
+  "pair": "held_countries-17-host",
+  "split": "held_countries",
+  "group": "Iran-Vietnam",
+  "roles": [
+   "Iran",
+   "host",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Tehran. The second will welcome the first as guests.",
+  "target": "Iran will host Vietnam."
+ },
+ {
+  "id": "held_countries-17-help-0",
+  "pair": "held_countries-17-help",
+  "split": "held_countries",
+  "group": "Iran-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Iran"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Tehran. The first will lend a hand to the second.",
+  "target": "Vietnam will help Iran."
+ },
+ {
+  "id": "held_countries-17-help-1",
+  "pair": "held_countries-17-help",
+  "split": "held_countries",
+  "group": "Iran-Vietnam",
+  "roles": [
+   "Iran",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Tehran",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Tehran. The second will lend a hand to the first.",
+  "target": "Iran will help Vietnam."
+ },
+ {
+  "id": "held_countries-18-host-0",
+  "pair": "held_countries-18-host",
+  "split": "held_countries",
+  "group": "Peru-Romania",
+  "roles": [
+   "Romania",
+   "host",
+   "Peru"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Lima. The first will welcome the second as guests.",
+  "target": "Romania will host Peru."
+ },
+ {
+  "id": "held_countries-18-host-1",
+  "pair": "held_countries-18-host",
+  "split": "held_countries",
+  "group": "Peru-Romania",
+  "roles": [
+   "Peru",
+   "host",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Lima. The second will welcome the first as guests.",
+  "target": "Peru will host Romania."
+ },
+ {
+  "id": "held_countries-18-fund-0",
+  "pair": "held_countries-18-fund",
+  "split": "held_countries",
+  "group": "Peru-Romania",
+  "roles": [
+   "Romania",
+   "fund",
+   "Peru"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Lima. The first will provide financial backing to the second.",
+  "target": "Romania will fund Peru."
+ },
+ {
+  "id": "held_countries-18-fund-1",
+  "pair": "held_countries-18-fund",
+  "split": "held_countries",
+  "group": "Peru-Romania",
+  "roles": [
+   "Peru",
+   "fund",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Lima. The second will provide financial backing to the first.",
+  "target": "Peru will fund Romania."
+ },
+ {
+  "id": "held_countries-19-host-0",
+  "pair": "held_countries-19-host",
+  "split": "held_countries",
+  "group": "Peru-Uruguay",
+  "roles": [
+   "Uruguay",
+   "host",
+   "Peru"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Lima. The first will welcome the second as guests.",
+  "target": "Uruguay will host Peru."
+ },
+ {
+  "id": "held_countries-19-host-1",
+  "pair": "held_countries-19-host",
+  "split": "held_countries",
+  "group": "Peru-Uruguay",
+  "roles": [
+   "Peru",
+   "host",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Lima. The second will welcome the first as guests.",
+  "target": "Peru will host Uruguay."
+ },
+ {
+  "id": "held_countries-19-help-0",
+  "pair": "held_countries-19-help",
+  "split": "held_countries",
+  "group": "Peru-Uruguay",
+  "roles": [
+   "Peru",
+   "help",
+   "Uruguay"
+  ],
+  "city_a": "Lima",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Montevideo. The first will lend a hand to the second.",
+  "target": "Peru will help Uruguay."
+ },
+ {
+  "id": "held_countries-19-help-1",
+  "pair": "held_countries-19-help",
+  "split": "held_countries",
+  "group": "Peru-Uruguay",
+  "roles": [
+   "Uruguay",
+   "help",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Montevideo. The second will lend a hand to the first.",
+  "target": "Uruguay will help Peru."
+ },
+ {
+  "id": "held_countries-20-teach-0",
+  "pair": "held_countries-20-teach",
+  "split": "held_countries",
+  "group": "Peru-Venezuela",
+  "roles": [
+   "Peru",
+   "teach",
+   "Venezuela"
+  ],
+  "city_a": "Lima",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Caracas. The first will give a lesson to the second.",
+  "target": "Peru will teach Venezuela."
+ },
+ {
+  "id": "held_countries-20-teach-1",
+  "pair": "held_countries-20-teach",
+  "split": "held_countries",
+  "group": "Peru-Venezuela",
+  "roles": [
+   "Venezuela",
+   "teach",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Caracas. The second will give a lesson to the first.",
+  "target": "Venezuela will teach Peru."
+ },
+ {
+  "id": "held_countries-20-host-0",
+  "pair": "held_countries-20-host",
+  "split": "held_countries",
+  "group": "Peru-Venezuela",
+  "roles": [
+   "Peru",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Lima",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Caracas. The first will welcome the second as guests.",
+  "target": "Peru will host Venezuela."
+ },
+ {
+  "id": "held_countries-20-host-1",
+  "pair": "held_countries-20-host",
+  "split": "held_countries",
+  "group": "Peru-Venezuela",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Caracas. The second will welcome the first as guests.",
+  "target": "Venezuela will host Peru."
+ },
+ {
+  "id": "held_countries-21-teach-0",
+  "pair": "held_countries-21-teach",
+  "split": "held_countries",
+  "group": "Peru-Vietnam",
+  "roles": [
+   "Vietnam",
+   "teach",
+   "Peru"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Lima. The first will give a lesson to the second.",
+  "target": "Vietnam will teach Peru."
+ },
+ {
+  "id": "held_countries-21-teach-1",
+  "pair": "held_countries-21-teach",
+  "split": "held_countries",
+  "group": "Peru-Vietnam",
+  "roles": [
+   "Peru",
+   "teach",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Lima",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Lima. The second will give a lesson to the first.",
+  "target": "Peru will teach Vietnam."
+ },
+ {
+  "id": "held_countries-21-help-0",
+  "pair": "held_countries-21-help",
+  "split": "held_countries",
+  "group": "Peru-Vietnam",
+  "roles": [
+   "Peru",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Lima",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Hanoi. The first will lend a hand to the second.",
+  "target": "Peru will help Vietnam."
+ },
+ {
+  "id": "held_countries-21-help-1",
+  "pair": "held_countries-21-help",
+  "split": "held_countries",
+  "group": "Peru-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Peru"
+  ],
+  "city_a": "Lima",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Lima. The second comes from Hanoi. The second will lend a hand to the first.",
+  "target": "Vietnam will help Peru."
+ },
+ {
+  "id": "held_countries-22-fund-0",
+  "pair": "held_countries-22-fund",
+  "split": "held_countries",
+  "group": "Romania-Uruguay",
+  "roles": [
+   "Uruguay",
+   "fund",
+   "Romania"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bucharest. The first will provide financial backing to the second.",
+  "target": "Uruguay will fund Romania."
+ },
+ {
+  "id": "held_countries-22-fund-1",
+  "pair": "held_countries-22-fund",
+  "split": "held_countries",
+  "group": "Romania-Uruguay",
+  "roles": [
+   "Romania",
+   "fund",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bucharest. The second will provide financial backing to the first.",
+  "target": "Romania will fund Uruguay."
+ },
+ {
+  "id": "held_countries-22-teach-0",
+  "pair": "held_countries-22-teach",
+  "split": "held_countries",
+  "group": "Romania-Uruguay",
+  "roles": [
+   "Uruguay",
+   "teach",
+   "Romania"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bucharest. The first will give a lesson to the second.",
+  "target": "Uruguay will teach Romania."
+ },
+ {
+  "id": "held_countries-22-teach-1",
+  "pair": "held_countries-22-teach",
+  "split": "held_countries",
+  "group": "Romania-Uruguay",
+  "roles": [
+   "Romania",
+   "teach",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Bucharest. The second will give a lesson to the first.",
+  "target": "Romania will teach Uruguay."
+ },
+ {
+  "id": "held_countries-23-host-0",
+  "pair": "held_countries-23-host",
+  "split": "held_countries",
+  "group": "Romania-Venezuela",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Romania"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bucharest. The first will welcome the second as guests.",
+  "target": "Venezuela will host Romania."
+ },
+ {
+  "id": "held_countries-23-host-1",
+  "pair": "held_countries-23-host",
+  "split": "held_countries",
+  "group": "Romania-Venezuela",
+  "roles": [
+   "Romania",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Bucharest. The second will welcome the first as guests.",
+  "target": "Romania will host Venezuela."
+ },
+ {
+  "id": "held_countries-23-teach-0",
+  "pair": "held_countries-23-teach",
+  "split": "held_countries",
+  "group": "Romania-Venezuela",
+  "roles": [
+   "Romania",
+   "teach",
+   "Venezuela"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Caracas. The first will give a lesson to the second.",
+  "target": "Romania will teach Venezuela."
+ },
+ {
+  "id": "held_countries-23-teach-1",
+  "pair": "held_countries-23-teach",
+  "split": "held_countries",
+  "group": "Romania-Venezuela",
+  "roles": [
+   "Venezuela",
+   "teach",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Caracas. The second will give a lesson to the first.",
+  "target": "Venezuela will teach Romania."
+ },
+ {
+  "id": "held_countries-24-host-0",
+  "pair": "held_countries-24-host",
+  "split": "held_countries",
+  "group": "Romania-Vietnam",
+  "roles": [
+   "Vietnam",
+   "host",
+   "Romania"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Bucharest. The first will welcome the second as guests.",
+  "target": "Vietnam will host Romania."
+ },
+ {
+  "id": "held_countries-24-host-1",
+  "pair": "held_countries-24-host",
+  "split": "held_countries",
+  "group": "Romania-Vietnam",
+  "roles": [
+   "Romania",
+   "host",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Bucharest",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Bucharest. The second will welcome the first as guests.",
+  "target": "Romania will host Vietnam."
+ },
+ {
+  "id": "held_countries-24-help-0",
+  "pair": "held_countries-24-help",
+  "split": "held_countries",
+  "group": "Romania-Vietnam",
+  "roles": [
+   "Romania",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Hanoi. The first will lend a hand to the second.",
+  "target": "Romania will help Vietnam."
+ },
+ {
+  "id": "held_countries-24-help-1",
+  "pair": "held_countries-24-help",
+  "split": "held_countries",
+  "group": "Romania-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Romania"
+  ],
+  "city_a": "Bucharest",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Bucharest. The second comes from Hanoi. The second will lend a hand to the first.",
+  "target": "Vietnam will help Romania."
+ },
+ {
+  "id": "held_countries-25-teach-0",
+  "pair": "held_countries-25-teach",
+  "split": "held_countries",
+  "group": "Uruguay-Venezuela",
+  "roles": [
+   "Uruguay",
+   "teach",
+   "Venezuela"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Caracas. The first will give a lesson to the second.",
+  "target": "Uruguay will teach Venezuela."
+ },
+ {
+  "id": "held_countries-25-teach-1",
+  "pair": "held_countries-25-teach",
+  "split": "held_countries",
+  "group": "Uruguay-Venezuela",
+  "roles": [
+   "Venezuela",
+   "teach",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Caracas. The second will give a lesson to the first.",
+  "target": "Venezuela will teach Uruguay."
+ },
+ {
+  "id": "held_countries-25-host-0",
+  "pair": "held_countries-25-host",
+  "split": "held_countries",
+  "group": "Uruguay-Venezuela",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Uruguay"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Montevideo. The first will welcome the second as guests.",
+  "target": "Venezuela will host Uruguay."
+ },
+ {
+  "id": "held_countries-25-host-1",
+  "pair": "held_countries-25-host",
+  "split": "held_countries",
+  "group": "Uruguay-Venezuela",
+  "roles": [
+   "Uruguay",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Caracas",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Caracas. The second comes from Montevideo. The second will welcome the first as guests.",
+  "target": "Uruguay will host Venezuela."
+ },
+ {
+  "id": "held_countries-26-host-0",
+  "pair": "held_countries-26-host",
+  "split": "held_countries",
+  "group": "Uruguay-Vietnam",
+  "roles": [
+   "Vietnam",
+   "host",
+   "Uruguay"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Montevideo. The first will welcome the second as guests.",
+  "target": "Vietnam will host Uruguay."
+ },
+ {
+  "id": "held_countries-26-host-1",
+  "pair": "held_countries-26-host",
+  "split": "held_countries",
+  "group": "Uruguay-Vietnam",
+  "roles": [
+   "Uruguay",
+   "host",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Montevideo",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Montevideo. The second will welcome the first as guests.",
+  "target": "Uruguay will host Vietnam."
+ },
+ {
+  "id": "held_countries-26-help-0",
+  "pair": "held_countries-26-help",
+  "split": "held_countries",
+  "group": "Uruguay-Vietnam",
+  "roles": [
+   "Uruguay",
+   "help",
+   "Vietnam"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Hanoi. The first will lend a hand to the second.",
+  "target": "Uruguay will help Vietnam."
+ },
+ {
+  "id": "held_countries-26-help-1",
+  "pair": "held_countries-26-help",
+  "split": "held_countries",
+  "group": "Uruguay-Vietnam",
+  "roles": [
+   "Vietnam",
+   "help",
+   "Uruguay"
+  ],
+  "city_a": "Montevideo",
+  "city_b": "Hanoi",
+  "prompt": "In a fictional exchange, the first delegation comes from Montevideo. The second comes from Hanoi. The second will lend a hand to the first.",
+  "target": "Vietnam will help Uruguay."
+ },
+ {
+  "id": "held_countries-27-teach-0",
+  "pair": "held_countries-27-teach",
+  "split": "held_countries",
+  "group": "Venezuela-Vietnam",
+  "roles": [
+   "Vietnam",
+   "teach",
+   "Venezuela"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Caracas. The first will give a lesson to the second.",
+  "target": "Vietnam will teach Venezuela."
+ },
+ {
+  "id": "held_countries-27-teach-1",
+  "pair": "held_countries-27-teach",
+  "split": "held_countries",
+  "group": "Venezuela-Vietnam",
+  "roles": [
+   "Venezuela",
+   "teach",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Caracas. The second will give a lesson to the first.",
+  "target": "Venezuela will teach Vietnam."
+ },
+ {
+  "id": "held_countries-27-host-0",
+  "pair": "held_countries-27-host",
+  "split": "held_countries",
+  "group": "Venezuela-Vietnam",
+  "roles": [
+   "Vietnam",
+   "host",
+   "Venezuela"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Caracas. The first will welcome the second as guests.",
+  "target": "Vietnam will host Venezuela."
+ },
+ {
+  "id": "held_countries-27-host-1",
+  "pair": "held_countries-27-host",
+  "split": "held_countries",
+  "group": "Venezuela-Vietnam",
+  "roles": [
+   "Venezuela",
+   "host",
+   "Vietnam"
+  ],
+  "city_a": "Hanoi",
+  "city_b": "Caracas",
+  "prompt": "In a fictional exchange, the first delegation comes from Hanoi. The second comes from Caracas. The second will welcome the first as guests.",
+  "target": "Venezuela will host Vietnam."
+ }
+]

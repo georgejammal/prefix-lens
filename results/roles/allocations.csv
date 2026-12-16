@@ -1,0 +1,8 @@
+job,stage,model,state,elapsed,gpu,count,host_memory
+1470474,main,olmo,COMPLETED,00:05:36,V100,1,28G
+1470475,main,qwen,COMPLETED,00:15:37,V100,3,56G
+1470476,main,gemma,COMPLETED,00:17:02,V100,3,56G
+1470505,transfer,olmo,COMPLETED,00:01:49,V100,1,28G
+1470508,transfer,qwen,COMPLETED,00:05:52,V100,3,56G
+1470509,transfer,gemma,COMPLETED,00:13:35,V100,3,56G
+1470537,intervene,olmo,COMPLETED,00:06:54,V100,1,28G

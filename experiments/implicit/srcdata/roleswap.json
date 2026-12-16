@@ -1,0 +1,2306 @@
+[
+ {
+  "id": 0,
+  "original": "duck",
+  "replacement": "lion",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal barks at passing cars.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 1,
+  "original": "rabbit",
+  "replacement": "duck",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal quacks on the pond.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 2,
+  "original": "pig",
+  "replacement": "rabbit",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal oinks in the mud. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal barks at passing cars.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 3,
+  "original": "pig",
+  "replacement": "rabbit",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 4,
+  "original": "rabbit",
+  "replacement": "lion",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal hops around with long ears. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal barks at passing cars.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 5,
+  "original": "rabbit",
+  "replacement": "duck",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal quacks on the pond.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 6,
+  "original": "sheep",
+  "replacement": "duck",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 7,
+  "original": "pig",
+  "replacement": "rabbit",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 8,
+  "original": "lion",
+  "replacement": "rabbit",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal has a mane and roars. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal barks at passing cars.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 9,
+  "original": "duck",
+  "replacement": "lion",
+  "shared": "dog",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal barks at passing cars. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal has a mane and roars.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 10,
+  "original": "lion",
+  "replacement": "sheep",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal has a mane and roars. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal barks at passing cars.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 11,
+  "original": "rabbit",
+  "replacement": "lion",
+  "shared": "dog",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal has a mane and roars.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 12,
+  "original": "lion",
+  "replacement": "tiger",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal has a mane and roars. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 13,
+  "original": "sheep",
+  "replacement": "lion",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal purrs when stroked. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal has a mane and roars.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 14,
+  "original": "tiger",
+  "replacement": "rabbit",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 15,
+  "original": "sheep",
+  "replacement": "rabbit",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal purrs when stroked. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal hops around with long ears.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 16,
+  "original": "tiger",
+  "replacement": "pig",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal purrs when stroked.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 17,
+  "original": "tiger",
+  "replacement": "sheep",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal purrs when stroked. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal grows wool and bleats.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 18,
+  "original": "sheep",
+  "replacement": "rabbit",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 19,
+  "original": "pig",
+  "replacement": "lion",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal purrs when stroked. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal has a mane and roars.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 20,
+  "original": "rabbit",
+  "replacement": "tiger",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 21,
+  "original": "pig",
+  "replacement": "tiger",
+  "shared": "cat",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal purrs when stroked. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal has black stripes on orange fur.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 22,
+  "original": "lion",
+  "replacement": "rabbit",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal has a mane and roars. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 23,
+  "original": "lion",
+  "replacement": "pig",
+  "shared": "cat",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal purrs when stroked. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal oinks in the mud.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 24,
+  "original": "pig",
+  "replacement": "sheep",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal oinks in the mud. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal neighs in the stable.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 25,
+  "original": "sheep",
+  "replacement": "tiger",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal has black stripes on orange fur.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 26,
+  "original": "pig",
+  "replacement": "bear",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal oinks in the mud. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal neighs in the stable.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 27,
+  "original": "lion",
+  "replacement": "pig",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal oinks in the mud.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 28,
+  "original": "pig",
+  "replacement": "tiger",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal oinks in the mud. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal neighs in the stable.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 29,
+  "original": "bear",
+  "replacement": "sheep",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 30,
+  "original": "lion",
+  "replacement": "bear",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal has a mane and roars. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal neighs in the stable.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 31,
+  "original": "bear",
+  "replacement": "lion",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 32,
+  "original": "bear",
+  "replacement": "lion",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal neighs in the stable.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 33,
+  "original": "pig",
+  "replacement": "bear",
+  "shared": "horse",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal neighs in the stable. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 34,
+  "original": "tiger",
+  "replacement": "lion",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal neighs in the stable.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 35,
+  "original": "bear",
+  "replacement": "sheep",
+  "shared": "horse",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 36,
+  "original": "lion",
+  "replacement": "bear",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal has a mane and roars. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal moos in the dairy barn.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 37,
+  "original": "pig",
+  "replacement": "lion",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has a mane and roars.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 38,
+  "original": "lion",
+  "replacement": "elephant",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal has a mane and roars. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal moos in the dairy barn.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 39,
+  "original": "pig",
+  "replacement": "elephant",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has tusks and a long trunk.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 40,
+  "original": "tiger",
+  "replacement": "elephant",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal moos in the dairy barn.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 41,
+  "original": "elephant",
+  "replacement": "tiger",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 42,
+  "original": "pig",
+  "replacement": "lion",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal moos in the dairy barn.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 43,
+  "original": "elephant",
+  "replacement": "bear",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 44,
+  "original": "pig",
+  "replacement": "tiger",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal moos in the dairy barn.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 45,
+  "original": "pig",
+  "replacement": "lion",
+  "shared": "cow",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has a mane and roars.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 46,
+  "original": "tiger",
+  "replacement": "pig",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 47,
+  "original": "bear",
+  "replacement": "tiger",
+  "shared": "cow",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 48,
+  "original": "tiger",
+  "replacement": "elephant",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal quacks on the pond.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 49,
+  "original": "tiger",
+  "replacement": "dog",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal quacks on the pond. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 50,
+  "original": "lion",
+  "replacement": "tiger",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal has a mane and roars. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 51,
+  "original": "lion",
+  "replacement": "bear",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal quacks on the pond. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 52,
+  "original": "bear",
+  "replacement": "tiger",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 53,
+  "original": "dog",
+  "replacement": "elephant",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal has tusks and a long trunk.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 54,
+  "original": "elephant",
+  "replacement": "dog",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal quacks on the pond.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 55,
+  "original": "bear",
+  "replacement": "elephant",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal quacks on the pond. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal has tusks and a long trunk.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 56,
+  "original": "bear",
+  "replacement": "elephant",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal quacks on the pond.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 57,
+  "original": "dog",
+  "replacement": "lion",
+  "shared": "duck",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal has a mane and roars.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 58,
+  "original": "tiger",
+  "replacement": "bear",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 59,
+  "original": "elephant",
+  "replacement": "dog",
+  "shared": "duck",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal quacks on the pond. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal barks at passing cars.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 60,
+  "original": "bear",
+  "replacement": "dog",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 61,
+  "original": "cat",
+  "replacement": "tiger",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 62,
+  "original": "dog",
+  "replacement": "tiger",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 63,
+  "original": "tiger",
+  "replacement": "elephant",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 64,
+  "original": "elephant",
+  "replacement": "tiger",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 65,
+  "original": "bear",
+  "replacement": "tiger",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal hops around with long ears. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 66,
+  "original": "tiger",
+  "replacement": "bear",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal hops around with long ears.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 67,
+  "original": "cat",
+  "replacement": "tiger",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal hops around with long ears. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 68,
+  "original": "dog",
+  "replacement": "bear",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal barks at passing cars. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal hops around with long ears.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 69,
+  "original": "elephant",
+  "replacement": "bear",
+  "shared": "rabbit",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 70,
+  "original": "cat",
+  "replacement": "elephant",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal purrs when stroked. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal hops around with long ears.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 71,
+  "original": "dog",
+  "replacement": "elephant",
+  "shared": "rabbit",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal hops around with long ears. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 72,
+  "original": "bear",
+  "replacement": "horse",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 73,
+  "original": "bear",
+  "replacement": "elephant",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal has tusks and a long trunk.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 74,
+  "original": "horse",
+  "replacement": "cat",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal grows wool and bleats.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 75,
+  "original": "dog",
+  "replacement": "bear",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 76,
+  "original": "bear",
+  "replacement": "horse",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 77,
+  "original": "cat",
+  "replacement": "bear",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 78,
+  "original": "horse",
+  "replacement": "bear",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal neighs in the stable. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 79,
+  "original": "cat",
+  "replacement": "bear",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 80,
+  "original": "elephant",
+  "replacement": "bear",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 81,
+  "original": "cat",
+  "replacement": "horse",
+  "shared": "sheep",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal neighs in the stable.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 82,
+  "original": "bear",
+  "replacement": "cat",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal grows wool and bleats.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 83,
+  "original": "dog",
+  "replacement": "cat",
+  "shared": "sheep",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal purrs when stroked.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 84,
+  "original": "cat",
+  "replacement": "dog",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal purrs when stroked. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 85,
+  "original": "elephant",
+  "replacement": "cow",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 86,
+  "original": "cow",
+  "replacement": "dog",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 87,
+  "original": "cat",
+  "replacement": "cow",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal oinks in the mud. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 88,
+  "original": "dog",
+  "replacement": "cow",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 89,
+  "original": "cat",
+  "replacement": "cow",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal oinks in the mud. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 90,
+  "original": "dog",
+  "replacement": "elephant",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal barks at passing cars. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal oinks in the mud.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 91,
+  "original": "horse",
+  "replacement": "cow",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal oinks in the mud. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal moos in the dairy barn.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 92,
+  "original": "cow",
+  "replacement": "elephant",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal oinks in the mud.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 93,
+  "original": "elephant",
+  "replacement": "dog",
+  "shared": "pig",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal barks at passing cars.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 94,
+  "original": "cow",
+  "replacement": "horse",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal oinks in the mud.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 95,
+  "original": "elephant",
+  "replacement": "dog",
+  "shared": "pig",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal barks at passing cars.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 96,
+  "original": "duck",
+  "replacement": "horse",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal quacks on the pond. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 97,
+  "original": "dog",
+  "replacement": "cat",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal has a mane and roars. The second animal barks at passing cars.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal purrs when stroked.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 98,
+  "original": "horse",
+  "replacement": "duck",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal has a mane and roars.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 99,
+  "original": "cow",
+  "replacement": "cat",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal has a mane and roars. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal purrs when stroked.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 100,
+  "original": "horse",
+  "replacement": "cow",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has a mane and roars.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 101,
+  "original": "horse",
+  "replacement": "duck",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal has a mane and roars. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal quacks on the pond.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 102,
+  "original": "dog",
+  "replacement": "cow",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal barks at passing cars. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has a mane and roars.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 103,
+  "original": "duck",
+  "replacement": "horse",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal has a mane and roars. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal neighs in the stable.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 104,
+  "original": "horse",
+  "replacement": "cow",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has a mane and roars.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 105,
+  "original": "cat",
+  "replacement": "duck",
+  "shared": "lion",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal has a mane and roars. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal quacks on the pond.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 106,
+  "original": "dog",
+  "replacement": "horse",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal barks at passing cars. The second animal has a mane and roars.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal has a mane and roars.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 107,
+  "original": "duck",
+  "replacement": "cow",
+  "shared": "lion",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal has a mane and roars. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has a mane and roars. The second animal moos in the dairy barn.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 108,
+  "original": "cow",
+  "replacement": "rabbit",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 109,
+  "original": "rabbit",
+  "replacement": "duck",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 110,
+  "original": "cat",
+  "replacement": "rabbit",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal purrs when stroked. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 111,
+  "original": "horse",
+  "replacement": "cat",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 112,
+  "original": "rabbit",
+  "replacement": "cow",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 113,
+  "original": "duck",
+  "replacement": "rabbit",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 114,
+  "original": "rabbit",
+  "replacement": "cat",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal purrs when stroked. The second animal has black stripes on orange fur.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 115,
+  "original": "cat",
+  "replacement": "duck",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 116,
+  "original": "horse",
+  "replacement": "cow",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal neighs in the stable. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 117,
+  "original": "duck",
+  "replacement": "horse",
+  "shared": "tiger",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal neighs in the stable.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 118,
+  "original": "cat",
+  "replacement": "cow",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal purrs when stroked. The second animal has black stripes on orange fur.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has black stripes on orange fur.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 119,
+  "original": "rabbit",
+  "replacement": "cat",
+  "shared": "tiger",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal has black stripes on orange fur. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has black stripes on orange fur. The second animal purrs when stroked.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 120,
+  "original": "horse",
+  "replacement": "rabbit",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 121,
+  "original": "rabbit",
+  "replacement": "duck",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 122,
+  "original": "rabbit",
+  "replacement": "sheep",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal hops around with long ears. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 123,
+  "original": "cow",
+  "replacement": "duck",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 124,
+  "original": "sheep",
+  "replacement": "cow",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 125,
+  "original": "horse",
+  "replacement": "sheep",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal neighs in the stable.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal grows wool and bleats.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 126,
+  "original": "duck",
+  "replacement": "sheep",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal quacks on the pond. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 127,
+  "original": "cow",
+  "replacement": "duck",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 128,
+  "original": "sheep",
+  "replacement": "rabbit",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal hibernates in a den and loves honey.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 129,
+  "original": "duck",
+  "replacement": "cow",
+  "shared": "bear",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal moos in the dairy barn.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 130,
+  "original": "sheep",
+  "replacement": "horse",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal hibernates in a den and loves honey.",
+  "right": "In this fable, the first animal neighs in the stable. The second animal hibernates in a den and loves honey.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 131,
+  "original": "duck",
+  "replacement": "horse",
+  "shared": "bear",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal hibernates in a den and loves honey. The second animal quacks on the pond.",
+  "right": "In this fable, the first animal hibernates in a den and loves honey. The second animal neighs in the stable.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 132,
+  "original": "rabbit",
+  "replacement": "duck",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "help",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal quacks on the pond. The second animal has tusks and a long trunk.",
+  "tail": " The second will lend a hand to the first.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 133,
+  "original": "rabbit",
+  "replacement": "sheep",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "help",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal grows wool and bleats.",
+  "tail": " The first will lend a hand to the second.",
+  "questions": [
+   " The animal giving help is the",
+   " The animal receiving help is the"
+  ]
+ },
+ {
+  "id": 134,
+  "original": "sheep",
+  "replacement": "cow",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "chase",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal moos in the dairy barn. The second animal has tusks and a long trunk.",
+  "tail": " The first will run in pursuit of the second.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 135,
+  "original": "pig",
+  "replacement": "cow",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "chase",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal moos in the dairy barn.",
+  "tail": " The second will run in pursuit of the first.",
+  "questions": [
+   " The animal chasing the other is the",
+   " The animal being chased is the"
+  ]
+ },
+ {
+  "id": 136,
+  "original": "rabbit",
+  "replacement": "pig",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "feed",
+  "left": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "tail": " The second will give food to the first.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 137,
+  "original": "cow",
+  "replacement": "rabbit",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "feed",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal hops around with long ears.",
+  "tail": " The first will give food to the second.",
+  "questions": [
+   " The animal giving food is the",
+   " The animal receiving food is the"
+  ]
+ },
+ {
+  "id": 138,
+  "original": "sheep",
+  "replacement": "pig",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "watch",
+  "left": "In this fable, the first animal grows wool and bleats. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "tail": " The first will keep an eye on the second.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 139,
+  "original": "pig",
+  "replacement": "sheep",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "watch",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal oinks in the mud.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal grows wool and bleats.",
+  "tail": " The second will keep an eye on the first.",
+  "questions": [
+   " The animal watching the other is the",
+   " The animal being watched is the"
+  ]
+ },
+ {
+  "id": 140,
+  "original": "pig",
+  "replacement": "sheep",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 0,
+  "verb": "teach",
+  "left": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal grows wool and bleats. The second animal has tusks and a long trunk.",
+  "tail": " The second will give a lesson to the first.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 141,
+  "original": "cow",
+  "replacement": "sheep",
+  "shared": "elephant",
+  "changed_role": 1,
+  "changed_clue": 1,
+  "verb": "teach",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal moos in the dairy barn.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal grows wool and bleats.",
+  "tail": " The first will give a lesson to the second.",
+  "questions": [
+   " The animal giving the lesson is the",
+   " The animal receiving the lesson is the"
+  ]
+ },
+ {
+  "id": 142,
+  "original": "pig",
+  "replacement": "rabbit",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 0,
+  "verb": "push",
+  "left": "In this fable, the first animal oinks in the mud. The second animal has tusks and a long trunk.",
+  "right": "In this fable, the first animal hops around with long ears. The second animal has tusks and a long trunk.",
+  "tail": " The first will shove the second.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ },
+ {
+  "id": 143,
+  "original": "rabbit",
+  "replacement": "sheep",
+  "shared": "elephant",
+  "changed_role": 0,
+  "changed_clue": 1,
+  "verb": "push",
+  "left": "In this fable, the first animal has tusks and a long trunk. The second animal hops around with long ears.",
+  "right": "In this fable, the first animal has tusks and a long trunk. The second animal grows wool and bleats.",
+  "tail": " The second will shove the first.",
+  "questions": [
+   " The animal pushing the other is the",
+   " The animal being pushed is the"
+  ]
+ }
+]

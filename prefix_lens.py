@@ -1,5 +1,6 @@
 """Load the all-layer Residual Binding reader and frozen upstream maps."""
 
+import os
 import hashlib
 import json
 import sys
@@ -65,7 +66,9 @@ def staged_dispatch():
 
 def load_features(kind, *, calibration=False):
     """Load pinned model and frozen maps. Extra calibration inputs never reach inference."""
-    if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
+    if not torch.cuda.is_available() or (
+        not torch.cuda.is_bf16_supported() and not os.getenv("IP_VOLTA")
+    ):
         raise RuntimeError("The full benchmark needs BF16-capable CUDA GPUs")
     name, revision, repo, filename, lens_revision = MODELS[kind]
     placement = {"": 0}
@@ -77,6 +80,16 @@ def load_features(kind, *, calibration=False):
             "lm_head": 1,
         }
         placement.update({f"model.layers.{j}": int(j >= 36) for j in range(64)})
+    if kind == "qwen" and torch.cuda.device_count() == 4:
+        placement.update({"model.norm": 3, "lm_head": 3})
+        placement.update(
+            {f"model.layers.{j}": sum(j >= k for k in [17, 35, 53]) for j in range(64)}
+        )
+    if kind == "qwen" and torch.cuda.device_count() == 3:
+        placement.update({"model.norm": 2, "lm_head": 2})
+        placement.update(
+            {f"model.layers.{j}": sum(j >= k for k in [22, 48]) for j in range(64)}
+        )
     hf = AutoModelForCausalLM.from_pretrained(
         name,
         revision=revision,

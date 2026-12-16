@@ -1,0 +1,3434 @@
+[
+ {
+  "id": "reserve-0-chase-0",
+  "pair": "reserve-0-chase",
+  "split": "reserve",
+  "group": "ant-bat",
+  "roles": [
+   "bat",
+   "chase",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a tiny insect that carries crumbs back to a colony. The first will run in pursuit of the second.",
+  "target": "The bat will chase the ant."
+ },
+ {
+  "id": "reserve-0-chase-1",
+  "pair": "reserve-0-chase",
+  "split": "reserve",
+  "group": "ant-bat",
+  "roles": [
+   "ant",
+   "chase",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a tiny insect that carries crumbs back to a colony. The second will run in pursuit of the first.",
+  "target": "The ant will chase the bat."
+ },
+ {
+  "id": "reserve-0-teach-0",
+  "pair": "reserve-0-teach",
+  "split": "reserve",
+  "group": "ant-bat",
+  "roles": [
+   "bat",
+   "teach",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a tiny insect that carries crumbs back to a colony. The first will give a lesson to the second.",
+  "target": "The bat will teach the ant."
+ },
+ {
+  "id": "reserve-0-teach-1",
+  "pair": "reserve-0-teach",
+  "split": "reserve",
+  "group": "ant-bat",
+  "roles": [
+   "ant",
+   "teach",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a tiny insect that carries crumbs back to a colony. The second will give a lesson to the first.",
+  "target": "The ant will teach the bat."
+ },
+ {
+  "id": "reserve-1-feed-0",
+  "pair": "reserve-1-feed",
+  "split": "reserve",
+  "group": "ant-goat",
+  "roles": [
+   "goat",
+   "feed",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a tiny insect that carries crumbs back to a colony. The first will give food to the second.",
+  "target": "The goat will feed the ant."
+ },
+ {
+  "id": "reserve-1-feed-1",
+  "pair": "reserve-1-feed",
+  "split": "reserve",
+  "group": "ant-goat",
+  "roles": [
+   "ant",
+   "feed",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a tiny insect that carries crumbs back to a colony. The second will give food to the first.",
+  "target": "The ant will feed the goat."
+ },
+ {
+  "id": "reserve-1-push-0",
+  "pair": "reserve-1-push",
+  "split": "reserve",
+  "group": "ant-goat",
+  "roles": [
+   "goat",
+   "push",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a tiny insect that carries crumbs back to a colony. The first will shove the second.",
+  "target": "The goat will push the ant."
+ },
+ {
+  "id": "reserve-1-push-1",
+  "pair": "reserve-1-push",
+  "split": "reserve",
+  "group": "ant-goat",
+  "roles": [
+   "ant",
+   "push",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a tiny insect that carries crumbs back to a colony. The second will shove the first.",
+  "target": "The ant will push the goat."
+ },
+ {
+  "id": "reserve-2-watch-0",
+  "pair": "reserve-2-watch",
+  "split": "reserve",
+  "group": "ant-shark",
+  "roles": [
+   "ant",
+   "watch",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will keep an eye on the second.",
+  "target": "The ant will watch the shark."
+ },
+ {
+  "id": "reserve-2-watch-1",
+  "pair": "reserve-2-watch",
+  "split": "reserve",
+  "group": "ant-shark",
+  "roles": [
+   "shark",
+   "watch",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will keep an eye on the first.",
+  "target": "The shark will watch the ant."
+ },
+ {
+  "id": "reserve-2-help-0",
+  "pair": "reserve-2-help",
+  "split": "reserve",
+  "group": "ant-shark",
+  "roles": [
+   "ant",
+   "help",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will lend a hand to the second.",
+  "target": "The ant will help the shark."
+ },
+ {
+  "id": "reserve-2-help-1",
+  "pair": "reserve-2-help",
+  "split": "reserve",
+  "group": "ant-shark",
+  "roles": [
+   "shark",
+   "help",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will lend a hand to the first.",
+  "target": "The shark will help the ant."
+ },
+ {
+  "id": "reserve-3-teach-0",
+  "pair": "reserve-3-teach",
+  "split": "reserve",
+  "group": "ant-crab",
+  "roles": [
+   "crab",
+   "teach",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a tiny insect that carries crumbs back to a colony. The first will give a lesson to the second.",
+  "target": "The crab will teach the ant."
+ },
+ {
+  "id": "reserve-3-teach-1",
+  "pair": "reserve-3-teach",
+  "split": "reserve",
+  "group": "ant-crab",
+  "roles": [
+   "ant",
+   "teach",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a tiny insect that carries crumbs back to a colony. The second will give a lesson to the first.",
+  "target": "The ant will teach the crab."
+ },
+ {
+  "id": "reserve-3-chase-0",
+  "pair": "reserve-3-chase",
+  "split": "reserve",
+  "group": "ant-crab",
+  "roles": [
+   "ant",
+   "chase",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal walks sideways on the beach and has two pincers. The first will run in pursuit of the second.",
+  "target": "The ant will chase the crab."
+ },
+ {
+  "id": "reserve-3-chase-1",
+  "pair": "reserve-3-chase",
+  "split": "reserve",
+  "group": "ant-crab",
+  "roles": [
+   "crab",
+   "chase",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal walks sideways on the beach and has two pincers. The second will run in pursuit of the first.",
+  "target": "The crab will chase the ant."
+ },
+ {
+  "id": "reserve-4-push-0",
+  "pair": "reserve-4-push",
+  "split": "reserve",
+  "group": "ant-fox",
+  "roles": [
+   "fox",
+   "push",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a tiny insect that carries crumbs back to a colony. The first will shove the second.",
+  "target": "The fox will push the ant."
+ },
+ {
+  "id": "reserve-4-push-1",
+  "pair": "reserve-4-push",
+  "split": "reserve",
+  "group": "ant-fox",
+  "roles": [
+   "ant",
+   "push",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a tiny insect that carries crumbs back to a colony. The second will shove the first.",
+  "target": "The ant will push the fox."
+ },
+ {
+  "id": "reserve-4-feed-0",
+  "pair": "reserve-4-feed",
+  "split": "reserve",
+  "group": "ant-fox",
+  "roles": [
+   "fox",
+   "feed",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a tiny insect that carries crumbs back to a colony. The first will give food to the second.",
+  "target": "The fox will feed the ant."
+ },
+ {
+  "id": "reserve-4-feed-1",
+  "pair": "reserve-4-feed",
+  "split": "reserve",
+  "group": "ant-fox",
+  "roles": [
+   "ant",
+   "feed",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a tiny insect that carries crumbs back to a colony. The second will give food to the first.",
+  "target": "The ant will feed the fox."
+ },
+ {
+  "id": "reserve-5-help-0",
+  "pair": "reserve-5-help",
+  "split": "reserve",
+  "group": "ant-eagle",
+  "roles": [
+   "ant",
+   "help",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will lend a hand to the second.",
+  "target": "The ant will help the eagle."
+ },
+ {
+  "id": "reserve-5-help-1",
+  "pair": "reserve-5-help",
+  "split": "reserve",
+  "group": "ant-eagle",
+  "roles": [
+   "eagle",
+   "help",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will lend a hand to the first.",
+  "target": "The eagle will help the ant."
+ },
+ {
+  "id": "reserve-5-watch-0",
+  "pair": "reserve-5-watch",
+  "split": "reserve",
+  "group": "ant-eagle",
+  "roles": [
+   "ant",
+   "watch",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will keep an eye on the second.",
+  "target": "The ant will watch the eagle."
+ },
+ {
+  "id": "reserve-5-watch-1",
+  "pair": "reserve-5-watch",
+  "split": "reserve",
+  "group": "ant-eagle",
+  "roles": [
+   "eagle",
+   "watch",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will keep an eye on the first.",
+  "target": "The eagle will watch the ant."
+ },
+ {
+  "id": "reserve-6-chase-0",
+  "pair": "reserve-6-chase",
+  "split": "reserve",
+  "group": "ant-penguin",
+  "roles": [
+   "penguin",
+   "chase",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a tiny insect that carries crumbs back to a colony. The first will run in pursuit of the second.",
+  "target": "The penguin will chase the ant."
+ },
+ {
+  "id": "reserve-6-chase-1",
+  "pair": "reserve-6-chase",
+  "split": "reserve",
+  "group": "ant-penguin",
+  "roles": [
+   "ant",
+   "chase",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a tiny insect that carries crumbs back to a colony. The second will run in pursuit of the first.",
+  "target": "The ant will chase the penguin."
+ },
+ {
+  "id": "reserve-6-teach-0",
+  "pair": "reserve-6-teach",
+  "split": "reserve",
+  "group": "ant-penguin",
+  "roles": [
+   "penguin",
+   "teach",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a tiny insect that carries crumbs back to a colony. The first will give a lesson to the second.",
+  "target": "The penguin will teach the ant."
+ },
+ {
+  "id": "reserve-6-teach-1",
+  "pair": "reserve-6-teach",
+  "split": "reserve",
+  "group": "ant-penguin",
+  "roles": [
+   "ant",
+   "teach",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a tiny insect that carries crumbs back to a colony. The second will give a lesson to the first.",
+  "target": "The ant will teach the penguin."
+ },
+ {
+  "id": "reserve-7-feed-0",
+  "pair": "reserve-7-feed",
+  "split": "reserve",
+  "group": "ant-zebra",
+  "roles": [
+   "ant",
+   "feed",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is an African equine with black and white stripes. The first will give food to the second.",
+  "target": "The ant will feed the zebra."
+ },
+ {
+  "id": "reserve-7-feed-1",
+  "pair": "reserve-7-feed",
+  "split": "reserve",
+  "group": "ant-zebra",
+  "roles": [
+   "zebra",
+   "feed",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is an African equine with black and white stripes. The second will give food to the first.",
+  "target": "The zebra will feed the ant."
+ },
+ {
+  "id": "reserve-7-push-0",
+  "pair": "reserve-7-push",
+  "split": "reserve",
+  "group": "ant-zebra",
+  "roles": [
+   "zebra",
+   "push",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a tiny insect that carries crumbs back to a colony. The first will shove the second.",
+  "target": "The zebra will push the ant."
+ },
+ {
+  "id": "reserve-7-push-1",
+  "pair": "reserve-7-push",
+  "split": "reserve",
+  "group": "ant-zebra",
+  "roles": [
+   "ant",
+   "push",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a tiny insect that carries crumbs back to a colony. The second will shove the first.",
+  "target": "The ant will push the zebra."
+ },
+ {
+  "id": "reserve-8-watch-0",
+  "pair": "reserve-8-watch",
+  "split": "reserve",
+  "group": "ant-panda",
+  "roles": [
+   "ant",
+   "watch",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a black and white bear that lives on bamboo in China. The first will keep an eye on the second.",
+  "target": "The ant will watch the panda."
+ },
+ {
+  "id": "reserve-8-watch-1",
+  "pair": "reserve-8-watch",
+  "split": "reserve",
+  "group": "ant-panda",
+  "roles": [
+   "panda",
+   "watch",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a black and white bear that lives on bamboo in China. The second will keep an eye on the first.",
+  "target": "The panda will watch the ant."
+ },
+ {
+  "id": "reserve-8-help-0",
+  "pair": "reserve-8-help",
+  "split": "reserve",
+  "group": "ant-panda",
+  "roles": [
+   "ant",
+   "help",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a black and white bear that lives on bamboo in China. The first will lend a hand to the second.",
+  "target": "The ant will help the panda."
+ },
+ {
+  "id": "reserve-8-help-1",
+  "pair": "reserve-8-help",
+  "split": "reserve",
+  "group": "ant-panda",
+  "roles": [
+   "panda",
+   "help",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a black and white bear that lives on bamboo in China. The second will lend a hand to the first.",
+  "target": "The panda will help the ant."
+ },
+ {
+  "id": "reserve-9-teach-0",
+  "pair": "reserve-9-teach",
+  "split": "reserve",
+  "group": "ant-deer",
+  "roles": [
+   "deer",
+   "teach",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a tiny insect that carries crumbs back to a colony. The first will give a lesson to the second.",
+  "target": "The deer will teach the ant."
+ },
+ {
+  "id": "reserve-9-teach-1",
+  "pair": "reserve-9-teach",
+  "split": "reserve",
+  "group": "ant-deer",
+  "roles": [
+   "ant",
+   "teach",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a tiny insect that carries crumbs back to a colony. The second will give a lesson to the first.",
+  "target": "The ant will teach the deer."
+ },
+ {
+  "id": "reserve-9-chase-0",
+  "pair": "reserve-9-chase",
+  "split": "reserve",
+  "group": "ant-deer",
+  "roles": [
+   "deer",
+   "chase",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a tiny insect that carries crumbs back to a colony. The first will run in pursuit of the second.",
+  "target": "The deer will chase the ant."
+ },
+ {
+  "id": "reserve-9-chase-1",
+  "pair": "reserve-9-chase",
+  "split": "reserve",
+  "group": "ant-deer",
+  "roles": [
+   "ant",
+   "chase",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a tiny insect that carries crumbs back to a colony. The second will run in pursuit of the first.",
+  "target": "The ant will chase the deer."
+ },
+ {
+  "id": "reserve-10-push-0",
+  "pair": "reserve-10-push",
+  "split": "reserve",
+  "group": "ant-giraffe",
+  "roles": [
+   "giraffe",
+   "push",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a tiny insect that carries crumbs back to a colony. The first will shove the second.",
+  "target": "The giraffe will push the ant."
+ },
+ {
+  "id": "reserve-10-push-1",
+  "pair": "reserve-10-push",
+  "split": "reserve",
+  "group": "ant-giraffe",
+  "roles": [
+   "ant",
+   "push",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a tiny insect that carries crumbs back to a colony. The second will shove the first.",
+  "target": "The ant will push the giraffe."
+ },
+ {
+  "id": "reserve-10-feed-0",
+  "pair": "reserve-10-feed",
+  "split": "reserve",
+  "group": "ant-giraffe",
+  "roles": [
+   "ant",
+   "feed",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a spotted African mammal with an extremely long neck. The first will give food to the second.",
+  "target": "The ant will feed the giraffe."
+ },
+ {
+  "id": "reserve-10-feed-1",
+  "pair": "reserve-10-feed",
+  "split": "reserve",
+  "group": "ant-giraffe",
+  "roles": [
+   "giraffe",
+   "feed",
+   "ant"
+  ],
+  "prompt": "In this fable, the first animal is a tiny insect that carries crumbs back to a colony. The second animal is a spotted African mammal with an extremely long neck. The second will give food to the first.",
+  "target": "The giraffe will feed the ant."
+ },
+ {
+  "id": "reserve-11-help-0",
+  "pair": "reserve-11-help",
+  "split": "reserve",
+  "group": "bat-goat",
+  "roles": [
+   "bat",
+   "help",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal has a beard, climbs rocky hills and eats almost anything. The first will lend a hand to the second.",
+  "target": "The bat will help the goat."
+ },
+ {
+  "id": "reserve-11-help-1",
+  "pair": "reserve-11-help",
+  "split": "reserve",
+  "group": "bat-goat",
+  "roles": [
+   "goat",
+   "help",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal has a beard, climbs rocky hills and eats almost anything. The second will lend a hand to the first.",
+  "target": "The goat will help the bat."
+ },
+ {
+  "id": "reserve-11-watch-0",
+  "pair": "reserve-11-watch",
+  "split": "reserve",
+  "group": "bat-goat",
+  "roles": [
+   "bat",
+   "watch",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal has a beard, climbs rocky hills and eats almost anything. The first will keep an eye on the second.",
+  "target": "The bat will watch the goat."
+ },
+ {
+  "id": "reserve-11-watch-1",
+  "pair": "reserve-11-watch",
+  "split": "reserve",
+  "group": "bat-goat",
+  "roles": [
+   "goat",
+   "watch",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal has a beard, climbs rocky hills and eats almost anything. The second will keep an eye on the first.",
+  "target": "The goat will watch the bat."
+ },
+ {
+  "id": "reserve-12-chase-0",
+  "pair": "reserve-12-chase",
+  "split": "reserve",
+  "group": "bat-shark",
+  "roles": [
+   "shark",
+   "chase",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a flying mammal that hangs upside down in a cave. The first will run in pursuit of the second.",
+  "target": "The shark will chase the bat."
+ },
+ {
+  "id": "reserve-12-chase-1",
+  "pair": "reserve-12-chase",
+  "split": "reserve",
+  "group": "bat-shark",
+  "roles": [
+   "bat",
+   "chase",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a flying mammal that hangs upside down in a cave. The second will run in pursuit of the first.",
+  "target": "The bat will chase the shark."
+ },
+ {
+  "id": "reserve-12-teach-0",
+  "pair": "reserve-12-teach",
+  "split": "reserve",
+  "group": "bat-shark",
+  "roles": [
+   "bat",
+   "teach",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will give a lesson to the second.",
+  "target": "The bat will teach the shark."
+ },
+ {
+  "id": "reserve-12-teach-1",
+  "pair": "reserve-12-teach",
+  "split": "reserve",
+  "group": "bat-shark",
+  "roles": [
+   "shark",
+   "teach",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will give a lesson to the first.",
+  "target": "The shark will teach the bat."
+ },
+ {
+  "id": "reserve-13-feed-0",
+  "pair": "reserve-13-feed",
+  "split": "reserve",
+  "group": "bat-crab",
+  "roles": [
+   "crab",
+   "feed",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flying mammal that hangs upside down in a cave. The first will give food to the second.",
+  "target": "The crab will feed the bat."
+ },
+ {
+  "id": "reserve-13-feed-1",
+  "pair": "reserve-13-feed",
+  "split": "reserve",
+  "group": "bat-crab",
+  "roles": [
+   "bat",
+   "feed",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flying mammal that hangs upside down in a cave. The second will give food to the first.",
+  "target": "The bat will feed the crab."
+ },
+ {
+  "id": "reserve-13-push-0",
+  "pair": "reserve-13-push",
+  "split": "reserve",
+  "group": "bat-crab",
+  "roles": [
+   "crab",
+   "push",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flying mammal that hangs upside down in a cave. The first will shove the second.",
+  "target": "The crab will push the bat."
+ },
+ {
+  "id": "reserve-13-push-1",
+  "pair": "reserve-13-push",
+  "split": "reserve",
+  "group": "bat-crab",
+  "roles": [
+   "bat",
+   "push",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flying mammal that hangs upside down in a cave. The second will shove the first.",
+  "target": "The bat will push the crab."
+ },
+ {
+  "id": "reserve-14-watch-0",
+  "pair": "reserve-14-watch",
+  "split": "reserve",
+  "group": "bat-fox",
+  "roles": [
+   "fox",
+   "watch",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flying mammal that hangs upside down in a cave. The first will keep an eye on the second.",
+  "target": "The fox will watch the bat."
+ },
+ {
+  "id": "reserve-14-watch-1",
+  "pair": "reserve-14-watch",
+  "split": "reserve",
+  "group": "bat-fox",
+  "roles": [
+   "bat",
+   "watch",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flying mammal that hangs upside down in a cave. The second will keep an eye on the first.",
+  "target": "The bat will watch the fox."
+ },
+ {
+  "id": "reserve-14-help-0",
+  "pair": "reserve-14-help",
+  "split": "reserve",
+  "group": "bat-fox",
+  "roles": [
+   "fox",
+   "help",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flying mammal that hangs upside down in a cave. The first will lend a hand to the second.",
+  "target": "The fox will help the bat."
+ },
+ {
+  "id": "reserve-14-help-1",
+  "pair": "reserve-14-help",
+  "split": "reserve",
+  "group": "bat-fox",
+  "roles": [
+   "bat",
+   "help",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flying mammal that hangs upside down in a cave. The second will lend a hand to the first.",
+  "target": "The bat will help the fox."
+ },
+ {
+  "id": "reserve-15-teach-0",
+  "pair": "reserve-15-teach",
+  "split": "reserve",
+  "group": "bat-eagle",
+  "roles": [
+   "bat",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will give a lesson to the second.",
+  "target": "The bat will teach the eagle."
+ },
+ {
+  "id": "reserve-15-teach-1",
+  "pair": "reserve-15-teach",
+  "split": "reserve",
+  "group": "bat-eagle",
+  "roles": [
+   "eagle",
+   "teach",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will give a lesson to the first.",
+  "target": "The eagle will teach the bat."
+ },
+ {
+  "id": "reserve-15-chase-0",
+  "pair": "reserve-15-chase",
+  "split": "reserve",
+  "group": "bat-eagle",
+  "roles": [
+   "eagle",
+   "chase",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flying mammal that hangs upside down in a cave. The first will run in pursuit of the second.",
+  "target": "The eagle will chase the bat."
+ },
+ {
+  "id": "reserve-15-chase-1",
+  "pair": "reserve-15-chase",
+  "split": "reserve",
+  "group": "bat-eagle",
+  "roles": [
+   "bat",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flying mammal that hangs upside down in a cave. The second will run in pursuit of the first.",
+  "target": "The bat will chase the eagle."
+ },
+ {
+  "id": "reserve-16-push-0",
+  "pair": "reserve-16-push",
+  "split": "reserve",
+  "group": "bat-penguin",
+  "roles": [
+   "penguin",
+   "push",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a flying mammal that hangs upside down in a cave. The first will shove the second.",
+  "target": "The penguin will push the bat."
+ },
+ {
+  "id": "reserve-16-push-1",
+  "pair": "reserve-16-push",
+  "split": "reserve",
+  "group": "bat-penguin",
+  "roles": [
+   "bat",
+   "push",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a flying mammal that hangs upside down in a cave. The second will shove the first.",
+  "target": "The bat will push the penguin."
+ },
+ {
+  "id": "reserve-16-feed-0",
+  "pair": "reserve-16-feed",
+  "split": "reserve",
+  "group": "bat-penguin",
+  "roles": [
+   "bat",
+   "feed",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a flightless black and white bird that waddles on the ice. The first will give food to the second.",
+  "target": "The bat will feed the penguin."
+ },
+ {
+  "id": "reserve-16-feed-1",
+  "pair": "reserve-16-feed",
+  "split": "reserve",
+  "group": "bat-penguin",
+  "roles": [
+   "penguin",
+   "feed",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a flying mammal that hangs upside down in a cave. The second animal is a flightless black and white bird that waddles on the ice. The second will give food to the first.",
+  "target": "The penguin will feed the bat."
+ },
+ {
+  "id": "reserve-17-help-0",
+  "pair": "reserve-17-help",
+  "split": "reserve",
+  "group": "bat-zebra",
+  "roles": [
+   "zebra",
+   "help",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flying mammal that hangs upside down in a cave. The first will lend a hand to the second.",
+  "target": "The zebra will help the bat."
+ },
+ {
+  "id": "reserve-17-help-1",
+  "pair": "reserve-17-help",
+  "split": "reserve",
+  "group": "bat-zebra",
+  "roles": [
+   "bat",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flying mammal that hangs upside down in a cave. The second will lend a hand to the first.",
+  "target": "The bat will help the zebra."
+ },
+ {
+  "id": "reserve-17-watch-0",
+  "pair": "reserve-17-watch",
+  "split": "reserve",
+  "group": "bat-zebra",
+  "roles": [
+   "zebra",
+   "watch",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flying mammal that hangs upside down in a cave. The first will keep an eye on the second.",
+  "target": "The zebra will watch the bat."
+ },
+ {
+  "id": "reserve-17-watch-1",
+  "pair": "reserve-17-watch",
+  "split": "reserve",
+  "group": "bat-zebra",
+  "roles": [
+   "bat",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flying mammal that hangs upside down in a cave. The second will keep an eye on the first.",
+  "target": "The bat will watch the zebra."
+ },
+ {
+  "id": "reserve-18-chase-0",
+  "pair": "reserve-18-chase",
+  "split": "reserve",
+  "group": "bat-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flying mammal that hangs upside down in a cave. The first will run in pursuit of the second.",
+  "target": "The panda will chase the bat."
+ },
+ {
+  "id": "reserve-18-chase-1",
+  "pair": "reserve-18-chase",
+  "split": "reserve",
+  "group": "bat-panda",
+  "roles": [
+   "bat",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flying mammal that hangs upside down in a cave. The second will run in pursuit of the first.",
+  "target": "The bat will chase the panda."
+ },
+ {
+  "id": "reserve-18-teach-0",
+  "pair": "reserve-18-teach",
+  "split": "reserve",
+  "group": "bat-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flying mammal that hangs upside down in a cave. The first will give a lesson to the second.",
+  "target": "The panda will teach the bat."
+ },
+ {
+  "id": "reserve-18-teach-1",
+  "pair": "reserve-18-teach",
+  "split": "reserve",
+  "group": "bat-panda",
+  "roles": [
+   "bat",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flying mammal that hangs upside down in a cave. The second will give a lesson to the first.",
+  "target": "The bat will teach the panda."
+ },
+ {
+  "id": "reserve-19-feed-0",
+  "pair": "reserve-19-feed",
+  "split": "reserve",
+  "group": "bat-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a flying mammal that hangs upside down in a cave. The first will give food to the second.",
+  "target": "The deer will feed the bat."
+ },
+ {
+  "id": "reserve-19-feed-1",
+  "pair": "reserve-19-feed",
+  "split": "reserve",
+  "group": "bat-deer",
+  "roles": [
+   "bat",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a flying mammal that hangs upside down in a cave. The second will give food to the first.",
+  "target": "The bat will feed the deer."
+ },
+ {
+  "id": "reserve-19-push-0",
+  "pair": "reserve-19-push",
+  "split": "reserve",
+  "group": "bat-deer",
+  "roles": [
+   "deer",
+   "push",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a flying mammal that hangs upside down in a cave. The first will shove the second.",
+  "target": "The deer will push the bat."
+ },
+ {
+  "id": "reserve-19-push-1",
+  "pair": "reserve-19-push",
+  "split": "reserve",
+  "group": "bat-deer",
+  "roles": [
+   "bat",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a flying mammal that hangs upside down in a cave. The second will shove the first.",
+  "target": "The bat will push the deer."
+ },
+ {
+  "id": "reserve-20-watch-0",
+  "pair": "reserve-20-watch",
+  "split": "reserve",
+  "group": "bat-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flying mammal that hangs upside down in a cave. The first will keep an eye on the second.",
+  "target": "The giraffe will watch the bat."
+ },
+ {
+  "id": "reserve-20-watch-1",
+  "pair": "reserve-20-watch",
+  "split": "reserve",
+  "group": "bat-giraffe",
+  "roles": [
+   "bat",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flying mammal that hangs upside down in a cave. The second will keep an eye on the first.",
+  "target": "The bat will watch the giraffe."
+ },
+ {
+  "id": "reserve-20-help-0",
+  "pair": "reserve-20-help",
+  "split": "reserve",
+  "group": "bat-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "bat"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flying mammal that hangs upside down in a cave. The first will lend a hand to the second.",
+  "target": "The giraffe will help the bat."
+ },
+ {
+  "id": "reserve-20-help-1",
+  "pair": "reserve-20-help",
+  "split": "reserve",
+  "group": "bat-giraffe",
+  "roles": [
+   "bat",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flying mammal that hangs upside down in a cave. The second will lend a hand to the first.",
+  "target": "The bat will help the giraffe."
+ },
+ {
+  "id": "reserve-21-teach-0",
+  "pair": "reserve-21-teach",
+  "split": "reserve",
+  "group": "goat-shark",
+  "roles": [
+   "goat",
+   "teach",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will give a lesson to the second.",
+  "target": "The goat will teach the shark."
+ },
+ {
+  "id": "reserve-21-teach-1",
+  "pair": "reserve-21-teach",
+  "split": "reserve",
+  "group": "goat-shark",
+  "roles": [
+   "shark",
+   "teach",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will give a lesson to the first.",
+  "target": "The shark will teach the goat."
+ },
+ {
+  "id": "reserve-21-chase-0",
+  "pair": "reserve-21-chase",
+  "split": "reserve",
+  "group": "goat-shark",
+  "roles": [
+   "goat",
+   "chase",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will run in pursuit of the second.",
+  "target": "The goat will chase the shark."
+ },
+ {
+  "id": "reserve-21-chase-1",
+  "pair": "reserve-21-chase",
+  "split": "reserve",
+  "group": "goat-shark",
+  "roles": [
+   "shark",
+   "chase",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will run in pursuit of the first.",
+  "target": "The shark will chase the goat."
+ },
+ {
+  "id": "reserve-22-push-0",
+  "pair": "reserve-22-push",
+  "split": "reserve",
+  "group": "goat-crab",
+  "roles": [
+   "crab",
+   "push",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal has a beard, climbs rocky hills and eats almost anything. The first will shove the second.",
+  "target": "The crab will push the goat."
+ },
+ {
+  "id": "reserve-22-push-1",
+  "pair": "reserve-22-push",
+  "split": "reserve",
+  "group": "goat-crab",
+  "roles": [
+   "goat",
+   "push",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal has a beard, climbs rocky hills and eats almost anything. The second will shove the first.",
+  "target": "The goat will push the crab."
+ },
+ {
+  "id": "reserve-22-feed-0",
+  "pair": "reserve-22-feed",
+  "split": "reserve",
+  "group": "goat-crab",
+  "roles": [
+   "goat",
+   "feed",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal walks sideways on the beach and has two pincers. The first will give food to the second.",
+  "target": "The goat will feed the crab."
+ },
+ {
+  "id": "reserve-22-feed-1",
+  "pair": "reserve-22-feed",
+  "split": "reserve",
+  "group": "goat-crab",
+  "roles": [
+   "crab",
+   "feed",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal walks sideways on the beach and has two pincers. The second will give food to the first.",
+  "target": "The crab will feed the goat."
+ },
+ {
+  "id": "reserve-23-help-0",
+  "pair": "reserve-23-help",
+  "split": "reserve",
+  "group": "goat-fox",
+  "roles": [
+   "goat",
+   "help",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a sly red canine with a bushy tail. The first will lend a hand to the second.",
+  "target": "The goat will help the fox."
+ },
+ {
+  "id": "reserve-23-help-1",
+  "pair": "reserve-23-help",
+  "split": "reserve",
+  "group": "goat-fox",
+  "roles": [
+   "fox",
+   "help",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a sly red canine with a bushy tail. The second will lend a hand to the first.",
+  "target": "The fox will help the goat."
+ },
+ {
+  "id": "reserve-23-watch-0",
+  "pair": "reserve-23-watch",
+  "split": "reserve",
+  "group": "goat-fox",
+  "roles": [
+   "fox",
+   "watch",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal has a beard, climbs rocky hills and eats almost anything. The first will keep an eye on the second.",
+  "target": "The fox will watch the goat."
+ },
+ {
+  "id": "reserve-23-watch-1",
+  "pair": "reserve-23-watch",
+  "split": "reserve",
+  "group": "goat-fox",
+  "roles": [
+   "goat",
+   "watch",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal has a beard, climbs rocky hills and eats almost anything. The second will keep an eye on the first.",
+  "target": "The goat will watch the fox."
+ },
+ {
+  "id": "reserve-24-chase-0",
+  "pair": "reserve-24-chase",
+  "split": "reserve",
+  "group": "goat-eagle",
+  "roles": [
+   "goat",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will run in pursuit of the second.",
+  "target": "The goat will chase the eagle."
+ },
+ {
+  "id": "reserve-24-chase-1",
+  "pair": "reserve-24-chase",
+  "split": "reserve",
+  "group": "goat-eagle",
+  "roles": [
+   "eagle",
+   "chase",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will run in pursuit of the first.",
+  "target": "The eagle will chase the goat."
+ },
+ {
+  "id": "reserve-24-teach-0",
+  "pair": "reserve-24-teach",
+  "split": "reserve",
+  "group": "goat-eagle",
+  "roles": [
+   "eagle",
+   "teach",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal has a beard, climbs rocky hills and eats almost anything. The first will give a lesson to the second.",
+  "target": "The eagle will teach the goat."
+ },
+ {
+  "id": "reserve-24-teach-1",
+  "pair": "reserve-24-teach",
+  "split": "reserve",
+  "group": "goat-eagle",
+  "roles": [
+   "goat",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal has a beard, climbs rocky hills and eats almost anything. The second will give a lesson to the first.",
+  "target": "The goat will teach the eagle."
+ },
+ {
+  "id": "reserve-25-feed-0",
+  "pair": "reserve-25-feed",
+  "split": "reserve",
+  "group": "goat-penguin",
+  "roles": [
+   "goat",
+   "feed",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a flightless black and white bird that waddles on the ice. The first will give food to the second.",
+  "target": "The goat will feed the penguin."
+ },
+ {
+  "id": "reserve-25-feed-1",
+  "pair": "reserve-25-feed",
+  "split": "reserve",
+  "group": "goat-penguin",
+  "roles": [
+   "penguin",
+   "feed",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a flightless black and white bird that waddles on the ice. The second will give food to the first.",
+  "target": "The penguin will feed the goat."
+ },
+ {
+  "id": "reserve-25-push-0",
+  "pair": "reserve-25-push",
+  "split": "reserve",
+  "group": "goat-penguin",
+  "roles": [
+   "goat",
+   "push",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a flightless black and white bird that waddles on the ice. The first will shove the second.",
+  "target": "The goat will push the penguin."
+ },
+ {
+  "id": "reserve-25-push-1",
+  "pair": "reserve-25-push",
+  "split": "reserve",
+  "group": "goat-penguin",
+  "roles": [
+   "penguin",
+   "push",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a flightless black and white bird that waddles on the ice. The second will shove the first.",
+  "target": "The penguin will push the goat."
+ },
+ {
+  "id": "reserve-26-watch-0",
+  "pair": "reserve-26-watch",
+  "split": "reserve",
+  "group": "goat-zebra",
+  "roles": [
+   "goat",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is an African equine with black and white stripes. The first will keep an eye on the second.",
+  "target": "The goat will watch the zebra."
+ },
+ {
+  "id": "reserve-26-watch-1",
+  "pair": "reserve-26-watch",
+  "split": "reserve",
+  "group": "goat-zebra",
+  "roles": [
+   "zebra",
+   "watch",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is an African equine with black and white stripes. The second will keep an eye on the first.",
+  "target": "The zebra will watch the goat."
+ },
+ {
+  "id": "reserve-26-help-0",
+  "pair": "reserve-26-help",
+  "split": "reserve",
+  "group": "goat-zebra",
+  "roles": [
+   "goat",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is an African equine with black and white stripes. The first will lend a hand to the second.",
+  "target": "The goat will help the zebra."
+ },
+ {
+  "id": "reserve-26-help-1",
+  "pair": "reserve-26-help",
+  "split": "reserve",
+  "group": "goat-zebra",
+  "roles": [
+   "zebra",
+   "help",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is an African equine with black and white stripes. The second will lend a hand to the first.",
+  "target": "The zebra will help the goat."
+ },
+ {
+  "id": "reserve-27-teach-0",
+  "pair": "reserve-27-teach",
+  "split": "reserve",
+  "group": "goat-panda",
+  "roles": [
+   "goat",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a black and white bear that lives on bamboo in China. The first will give a lesson to the second.",
+  "target": "The goat will teach the panda."
+ },
+ {
+  "id": "reserve-27-teach-1",
+  "pair": "reserve-27-teach",
+  "split": "reserve",
+  "group": "goat-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a black and white bear that lives on bamboo in China. The second will give a lesson to the first.",
+  "target": "The panda will teach the goat."
+ },
+ {
+  "id": "reserve-27-chase-0",
+  "pair": "reserve-27-chase",
+  "split": "reserve",
+  "group": "goat-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal has a beard, climbs rocky hills and eats almost anything. The first will run in pursuit of the second.",
+  "target": "The panda will chase the goat."
+ },
+ {
+  "id": "reserve-27-chase-1",
+  "pair": "reserve-27-chase",
+  "split": "reserve",
+  "group": "goat-panda",
+  "roles": [
+   "goat",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal has a beard, climbs rocky hills and eats almost anything. The second will run in pursuit of the first.",
+  "target": "The goat will chase the panda."
+ },
+ {
+  "id": "reserve-28-push-0",
+  "pair": "reserve-28-push",
+  "split": "reserve",
+  "group": "goat-deer",
+  "roles": [
+   "deer",
+   "push",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal has a beard, climbs rocky hills and eats almost anything. The first will shove the second.",
+  "target": "The deer will push the goat."
+ },
+ {
+  "id": "reserve-28-push-1",
+  "pair": "reserve-28-push",
+  "split": "reserve",
+  "group": "goat-deer",
+  "roles": [
+   "goat",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal has a beard, climbs rocky hills and eats almost anything. The second will shove the first.",
+  "target": "The goat will push the deer."
+ },
+ {
+  "id": "reserve-28-feed-0",
+  "pair": "reserve-28-feed",
+  "split": "reserve",
+  "group": "goat-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal has a beard, climbs rocky hills and eats almost anything. The first will give food to the second.",
+  "target": "The deer will feed the goat."
+ },
+ {
+  "id": "reserve-28-feed-1",
+  "pair": "reserve-28-feed",
+  "split": "reserve",
+  "group": "goat-deer",
+  "roles": [
+   "goat",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal has a beard, climbs rocky hills and eats almost anything. The second will give food to the first.",
+  "target": "The goat will feed the deer."
+ },
+ {
+  "id": "reserve-29-help-0",
+  "pair": "reserve-29-help",
+  "split": "reserve",
+  "group": "goat-giraffe",
+  "roles": [
+   "goat",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a spotted African mammal with an extremely long neck. The first will lend a hand to the second.",
+  "target": "The goat will help the giraffe."
+ },
+ {
+  "id": "reserve-29-help-1",
+  "pair": "reserve-29-help",
+  "split": "reserve",
+  "group": "goat-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a spotted African mammal with an extremely long neck. The second will lend a hand to the first.",
+  "target": "The giraffe will help the goat."
+ },
+ {
+  "id": "reserve-29-watch-0",
+  "pair": "reserve-29-watch",
+  "split": "reserve",
+  "group": "goat-giraffe",
+  "roles": [
+   "goat",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a spotted African mammal with an extremely long neck. The first will keep an eye on the second.",
+  "target": "The goat will watch the giraffe."
+ },
+ {
+  "id": "reserve-29-watch-1",
+  "pair": "reserve-29-watch",
+  "split": "reserve",
+  "group": "goat-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "goat"
+  ],
+  "prompt": "In this fable, the first animal has a beard, climbs rocky hills and eats almost anything. The second animal is a spotted African mammal with an extremely long neck. The second will keep an eye on the first.",
+  "target": "The giraffe will watch the goat."
+ },
+ {
+  "id": "reserve-30-chase-0",
+  "pair": "reserve-30-chase",
+  "split": "reserve",
+  "group": "shark-crab",
+  "roles": [
+   "crab",
+   "chase",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will run in pursuit of the second.",
+  "target": "The crab will chase the shark."
+ },
+ {
+  "id": "reserve-30-chase-1",
+  "pair": "reserve-30-chase",
+  "split": "reserve",
+  "group": "shark-crab",
+  "roles": [
+   "shark",
+   "chase",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will run in pursuit of the first.",
+  "target": "The shark will chase the crab."
+ },
+ {
+  "id": "reserve-30-teach-0",
+  "pair": "reserve-30-teach",
+  "split": "reserve",
+  "group": "shark-crab",
+  "roles": [
+   "shark",
+   "teach",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal walks sideways on the beach and has two pincers. The first will give a lesson to the second.",
+  "target": "The shark will teach the crab."
+ },
+ {
+  "id": "reserve-30-teach-1",
+  "pair": "reserve-30-teach",
+  "split": "reserve",
+  "group": "shark-crab",
+  "roles": [
+   "crab",
+   "teach",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal walks sideways on the beach and has two pincers. The second will give a lesson to the first.",
+  "target": "The crab will teach the shark."
+ },
+ {
+  "id": "reserve-31-feed-0",
+  "pair": "reserve-31-feed",
+  "split": "reserve",
+  "group": "shark-fox",
+  "roles": [
+   "shark",
+   "feed",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a sly red canine with a bushy tail. The first will give food to the second.",
+  "target": "The shark will feed the fox."
+ },
+ {
+  "id": "reserve-31-feed-1",
+  "pair": "reserve-31-feed",
+  "split": "reserve",
+  "group": "shark-fox",
+  "roles": [
+   "fox",
+   "feed",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a sly red canine with a bushy tail. The second will give food to the first.",
+  "target": "The fox will feed the shark."
+ },
+ {
+  "id": "reserve-31-push-0",
+  "pair": "reserve-31-push",
+  "split": "reserve",
+  "group": "shark-fox",
+  "roles": [
+   "shark",
+   "push",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a sly red canine with a bushy tail. The first will shove the second.",
+  "target": "The shark will push the fox."
+ },
+ {
+  "id": "reserve-31-push-1",
+  "pair": "reserve-31-push",
+  "split": "reserve",
+  "group": "shark-fox",
+  "roles": [
+   "fox",
+   "push",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a sly red canine with a bushy tail. The second will shove the first.",
+  "target": "The fox will push the shark."
+ },
+ {
+  "id": "reserve-32-watch-0",
+  "pair": "reserve-32-watch",
+  "split": "reserve",
+  "group": "shark-eagle",
+  "roles": [
+   "eagle",
+   "watch",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will keep an eye on the second.",
+  "target": "The eagle will watch the shark."
+ },
+ {
+  "id": "reserve-32-watch-1",
+  "pair": "reserve-32-watch",
+  "split": "reserve",
+  "group": "shark-eagle",
+  "roles": [
+   "shark",
+   "watch",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will keep an eye on the first.",
+  "target": "The shark will watch the eagle."
+ },
+ {
+  "id": "reserve-32-help-0",
+  "pair": "reserve-32-help",
+  "split": "reserve",
+  "group": "shark-eagle",
+  "roles": [
+   "shark",
+   "help",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will lend a hand to the second.",
+  "target": "The shark will help the eagle."
+ },
+ {
+  "id": "reserve-32-help-1",
+  "pair": "reserve-32-help",
+  "split": "reserve",
+  "group": "shark-eagle",
+  "roles": [
+   "eagle",
+   "help",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will lend a hand to the first.",
+  "target": "The eagle will help the shark."
+ },
+ {
+  "id": "reserve-33-teach-0",
+  "pair": "reserve-33-teach",
+  "split": "reserve",
+  "group": "shark-penguin",
+  "roles": [
+   "shark",
+   "teach",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a flightless black and white bird that waddles on the ice. The first will give a lesson to the second.",
+  "target": "The shark will teach the penguin."
+ },
+ {
+  "id": "reserve-33-teach-1",
+  "pair": "reserve-33-teach",
+  "split": "reserve",
+  "group": "shark-penguin",
+  "roles": [
+   "penguin",
+   "teach",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a flightless black and white bird that waddles on the ice. The second will give a lesson to the first.",
+  "target": "The penguin will teach the shark."
+ },
+ {
+  "id": "reserve-33-chase-0",
+  "pair": "reserve-33-chase",
+  "split": "reserve",
+  "group": "shark-penguin",
+  "roles": [
+   "penguin",
+   "chase",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will run in pursuit of the second.",
+  "target": "The penguin will chase the shark."
+ },
+ {
+  "id": "reserve-33-chase-1",
+  "pair": "reserve-33-chase",
+  "split": "reserve",
+  "group": "shark-penguin",
+  "roles": [
+   "shark",
+   "chase",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will run in pursuit of the first.",
+  "target": "The shark will chase the penguin."
+ },
+ {
+  "id": "reserve-34-push-0",
+  "pair": "reserve-34-push",
+  "split": "reserve",
+  "group": "shark-zebra",
+  "roles": [
+   "shark",
+   "push",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is an African equine with black and white stripes. The first will shove the second.",
+  "target": "The shark will push the zebra."
+ },
+ {
+  "id": "reserve-34-push-1",
+  "pair": "reserve-34-push",
+  "split": "reserve",
+  "group": "shark-zebra",
+  "roles": [
+   "zebra",
+   "push",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is an African equine with black and white stripes. The second will shove the first.",
+  "target": "The zebra will push the shark."
+ },
+ {
+  "id": "reserve-34-feed-0",
+  "pair": "reserve-34-feed",
+  "split": "reserve",
+  "group": "shark-zebra",
+  "roles": [
+   "zebra",
+   "feed",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will give food to the second.",
+  "target": "The zebra will feed the shark."
+ },
+ {
+  "id": "reserve-34-feed-1",
+  "pair": "reserve-34-feed",
+  "split": "reserve",
+  "group": "shark-zebra",
+  "roles": [
+   "shark",
+   "feed",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will give food to the first.",
+  "target": "The shark will feed the zebra."
+ },
+ {
+  "id": "reserve-35-help-0",
+  "pair": "reserve-35-help",
+  "split": "reserve",
+  "group": "shark-panda",
+  "roles": [
+   "shark",
+   "help",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a black and white bear that lives on bamboo in China. The first will lend a hand to the second.",
+  "target": "The shark will help the panda."
+ },
+ {
+  "id": "reserve-35-help-1",
+  "pair": "reserve-35-help",
+  "split": "reserve",
+  "group": "shark-panda",
+  "roles": [
+   "panda",
+   "help",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a black and white bear that lives on bamboo in China. The second will lend a hand to the first.",
+  "target": "The panda will help the shark."
+ },
+ {
+  "id": "reserve-35-watch-0",
+  "pair": "reserve-35-watch",
+  "split": "reserve",
+  "group": "shark-panda",
+  "roles": [
+   "panda",
+   "watch",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will keep an eye on the second.",
+  "target": "The panda will watch the shark."
+ },
+ {
+  "id": "reserve-35-watch-1",
+  "pair": "reserve-35-watch",
+  "split": "reserve",
+  "group": "shark-panda",
+  "roles": [
+   "shark",
+   "watch",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will keep an eye on the first.",
+  "target": "The shark will watch the panda."
+ },
+ {
+  "id": "reserve-36-chase-0",
+  "pair": "reserve-36-chase",
+  "split": "reserve",
+  "group": "shark-deer",
+  "roles": [
+   "shark",
+   "chase",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a woodland grazer with branching antlers. The first will run in pursuit of the second.",
+  "target": "The shark will chase the deer."
+ },
+ {
+  "id": "reserve-36-chase-1",
+  "pair": "reserve-36-chase",
+  "split": "reserve",
+  "group": "shark-deer",
+  "roles": [
+   "deer",
+   "chase",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a woodland grazer with branching antlers. The second will run in pursuit of the first.",
+  "target": "The deer will chase the shark."
+ },
+ {
+  "id": "reserve-36-teach-0",
+  "pair": "reserve-36-teach",
+  "split": "reserve",
+  "group": "shark-deer",
+  "roles": [
+   "deer",
+   "teach",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will give a lesson to the second.",
+  "target": "The deer will teach the shark."
+ },
+ {
+  "id": "reserve-36-teach-1",
+  "pair": "reserve-36-teach",
+  "split": "reserve",
+  "group": "shark-deer",
+  "roles": [
+   "shark",
+   "teach",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will give a lesson to the first.",
+  "target": "The shark will teach the deer."
+ },
+ {
+  "id": "reserve-37-feed-0",
+  "pair": "reserve-37-feed",
+  "split": "reserve",
+  "group": "shark-giraffe",
+  "roles": [
+   "shark",
+   "feed",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a spotted African mammal with an extremely long neck. The first will give food to the second.",
+  "target": "The shark will feed the giraffe."
+ },
+ {
+  "id": "reserve-37-feed-1",
+  "pair": "reserve-37-feed",
+  "split": "reserve",
+  "group": "shark-giraffe",
+  "roles": [
+   "giraffe",
+   "feed",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second animal is a spotted African mammal with an extremely long neck. The second will give food to the first.",
+  "target": "The giraffe will feed the shark."
+ },
+ {
+  "id": "reserve-37-push-0",
+  "pair": "reserve-37-push",
+  "split": "reserve",
+  "group": "shark-giraffe",
+  "roles": [
+   "giraffe",
+   "push",
+   "shark"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The first will shove the second.",
+  "target": "The giraffe will push the shark."
+ },
+ {
+  "id": "reserve-37-push-1",
+  "pair": "reserve-37-push",
+  "split": "reserve",
+  "group": "shark-giraffe",
+  "roles": [
+   "shark",
+   "push",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a large predatory fish with a triangular fin and rows of sharp teeth. The second will shove the first.",
+  "target": "The shark will push the giraffe."
+ },
+ {
+  "id": "reserve-38-watch-0",
+  "pair": "reserve-38-watch",
+  "split": "reserve",
+  "group": "crab-fox",
+  "roles": [
+   "fox",
+   "watch",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal walks sideways on the beach and has two pincers. The first will keep an eye on the second.",
+  "target": "The fox will watch the crab."
+ },
+ {
+  "id": "reserve-38-watch-1",
+  "pair": "reserve-38-watch",
+  "split": "reserve",
+  "group": "crab-fox",
+  "roles": [
+   "crab",
+   "watch",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal walks sideways on the beach and has two pincers. The second will keep an eye on the first.",
+  "target": "The crab will watch the fox."
+ },
+ {
+  "id": "reserve-38-help-0",
+  "pair": "reserve-38-help",
+  "split": "reserve",
+  "group": "crab-fox",
+  "roles": [
+   "crab",
+   "help",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a sly red canine with a bushy tail. The first will lend a hand to the second.",
+  "target": "The crab will help the fox."
+ },
+ {
+  "id": "reserve-38-help-1",
+  "pair": "reserve-38-help",
+  "split": "reserve",
+  "group": "crab-fox",
+  "roles": [
+   "fox",
+   "help",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a sly red canine with a bushy tail. The second will lend a hand to the first.",
+  "target": "The fox will help the crab."
+ },
+ {
+  "id": "reserve-39-teach-0",
+  "pair": "reserve-39-teach",
+  "split": "reserve",
+  "group": "crab-eagle",
+  "roles": [
+   "crab",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will give a lesson to the second.",
+  "target": "The crab will teach the eagle."
+ },
+ {
+  "id": "reserve-39-teach-1",
+  "pair": "reserve-39-teach",
+  "split": "reserve",
+  "group": "crab-eagle",
+  "roles": [
+   "eagle",
+   "teach",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will give a lesson to the first.",
+  "target": "The eagle will teach the crab."
+ },
+ {
+  "id": "reserve-39-chase-0",
+  "pair": "reserve-39-chase",
+  "split": "reserve",
+  "group": "crab-eagle",
+  "roles": [
+   "eagle",
+   "chase",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal walks sideways on the beach and has two pincers. The first will run in pursuit of the second.",
+  "target": "The eagle will chase the crab."
+ },
+ {
+  "id": "reserve-39-chase-1",
+  "pair": "reserve-39-chase",
+  "split": "reserve",
+  "group": "crab-eagle",
+  "roles": [
+   "crab",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal walks sideways on the beach and has two pincers. The second will run in pursuit of the first.",
+  "target": "The crab will chase the eagle."
+ },
+ {
+  "id": "reserve-40-push-0",
+  "pair": "reserve-40-push",
+  "split": "reserve",
+  "group": "crab-penguin",
+  "roles": [
+   "crab",
+   "push",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flightless black and white bird that waddles on the ice. The first will shove the second.",
+  "target": "The crab will push the penguin."
+ },
+ {
+  "id": "reserve-40-push-1",
+  "pair": "reserve-40-push",
+  "split": "reserve",
+  "group": "crab-penguin",
+  "roles": [
+   "penguin",
+   "push",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flightless black and white bird that waddles on the ice. The second will shove the first.",
+  "target": "The penguin will push the crab."
+ },
+ {
+  "id": "reserve-40-feed-0",
+  "pair": "reserve-40-feed",
+  "split": "reserve",
+  "group": "crab-penguin",
+  "roles": [
+   "crab",
+   "feed",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flightless black and white bird that waddles on the ice. The first will give food to the second.",
+  "target": "The crab will feed the penguin."
+ },
+ {
+  "id": "reserve-40-feed-1",
+  "pair": "reserve-40-feed",
+  "split": "reserve",
+  "group": "crab-penguin",
+  "roles": [
+   "penguin",
+   "feed",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a flightless black and white bird that waddles on the ice. The second will give food to the first.",
+  "target": "The penguin will feed the crab."
+ },
+ {
+  "id": "reserve-41-help-0",
+  "pair": "reserve-41-help",
+  "split": "reserve",
+  "group": "crab-zebra",
+  "roles": [
+   "zebra",
+   "help",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal walks sideways on the beach and has two pincers. The first will lend a hand to the second.",
+  "target": "The zebra will help the crab."
+ },
+ {
+  "id": "reserve-41-help-1",
+  "pair": "reserve-41-help",
+  "split": "reserve",
+  "group": "crab-zebra",
+  "roles": [
+   "crab",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal walks sideways on the beach and has two pincers. The second will lend a hand to the first.",
+  "target": "The crab will help the zebra."
+ },
+ {
+  "id": "reserve-41-watch-0",
+  "pair": "reserve-41-watch",
+  "split": "reserve",
+  "group": "crab-zebra",
+  "roles": [
+   "crab",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is an African equine with black and white stripes. The first will keep an eye on the second.",
+  "target": "The crab will watch the zebra."
+ },
+ {
+  "id": "reserve-41-watch-1",
+  "pair": "reserve-41-watch",
+  "split": "reserve",
+  "group": "crab-zebra",
+  "roles": [
+   "zebra",
+   "watch",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is an African equine with black and white stripes. The second will keep an eye on the first.",
+  "target": "The zebra will watch the crab."
+ },
+ {
+  "id": "reserve-42-chase-0",
+  "pair": "reserve-42-chase",
+  "split": "reserve",
+  "group": "crab-panda",
+  "roles": [
+   "crab",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a black and white bear that lives on bamboo in China. The first will run in pursuit of the second.",
+  "target": "The crab will chase the panda."
+ },
+ {
+  "id": "reserve-42-chase-1",
+  "pair": "reserve-42-chase",
+  "split": "reserve",
+  "group": "crab-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a black and white bear that lives on bamboo in China. The second will run in pursuit of the first.",
+  "target": "The panda will chase the crab."
+ },
+ {
+  "id": "reserve-42-teach-0",
+  "pair": "reserve-42-teach",
+  "split": "reserve",
+  "group": "crab-panda",
+  "roles": [
+   "crab",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a black and white bear that lives on bamboo in China. The first will give a lesson to the second.",
+  "target": "The crab will teach the panda."
+ },
+ {
+  "id": "reserve-42-teach-1",
+  "pair": "reserve-42-teach",
+  "split": "reserve",
+  "group": "crab-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a black and white bear that lives on bamboo in China. The second will give a lesson to the first.",
+  "target": "The panda will teach the crab."
+ },
+ {
+  "id": "reserve-43-feed-0",
+  "pair": "reserve-43-feed",
+  "split": "reserve",
+  "group": "crab-deer",
+  "roles": [
+   "crab",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a woodland grazer with branching antlers. The first will give food to the second.",
+  "target": "The crab will feed the deer."
+ },
+ {
+  "id": "reserve-43-feed-1",
+  "pair": "reserve-43-feed",
+  "split": "reserve",
+  "group": "crab-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a woodland grazer with branching antlers. The second will give food to the first.",
+  "target": "The deer will feed the crab."
+ },
+ {
+  "id": "reserve-43-push-0",
+  "pair": "reserve-43-push",
+  "split": "reserve",
+  "group": "crab-deer",
+  "roles": [
+   "crab",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a woodland grazer with branching antlers. The first will shove the second.",
+  "target": "The crab will push the deer."
+ },
+ {
+  "id": "reserve-43-push-1",
+  "pair": "reserve-43-push",
+  "split": "reserve",
+  "group": "crab-deer",
+  "roles": [
+   "deer",
+   "push",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a woodland grazer with branching antlers. The second will shove the first.",
+  "target": "The deer will push the crab."
+ },
+ {
+  "id": "reserve-44-watch-0",
+  "pair": "reserve-44-watch",
+  "split": "reserve",
+  "group": "crab-giraffe",
+  "roles": [
+   "crab",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a spotted African mammal with an extremely long neck. The first will keep an eye on the second.",
+  "target": "The crab will watch the giraffe."
+ },
+ {
+  "id": "reserve-44-watch-1",
+  "pair": "reserve-44-watch",
+  "split": "reserve",
+  "group": "crab-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal walks sideways on the beach and has two pincers. The second animal is a spotted African mammal with an extremely long neck. The second will keep an eye on the first.",
+  "target": "The giraffe will watch the crab."
+ },
+ {
+  "id": "reserve-44-help-0",
+  "pair": "reserve-44-help",
+  "split": "reserve",
+  "group": "crab-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "crab"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal walks sideways on the beach and has two pincers. The first will lend a hand to the second.",
+  "target": "The giraffe will help the crab."
+ },
+ {
+  "id": "reserve-44-help-1",
+  "pair": "reserve-44-help",
+  "split": "reserve",
+  "group": "crab-giraffe",
+  "roles": [
+   "crab",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal walks sideways on the beach and has two pincers. The second will lend a hand to the first.",
+  "target": "The crab will help the giraffe."
+ },
+ {
+  "id": "reserve-45-teach-0",
+  "pair": "reserve-45-teach",
+  "split": "reserve",
+  "group": "fox-eagle",
+  "roles": [
+   "fox",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will give a lesson to the second.",
+  "target": "The fox will teach the eagle."
+ },
+ {
+  "id": "reserve-45-teach-1",
+  "pair": "reserve-45-teach",
+  "split": "reserve",
+  "group": "fox-eagle",
+  "roles": [
+   "eagle",
+   "teach",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will give a lesson to the first.",
+  "target": "The eagle will teach the fox."
+ },
+ {
+  "id": "reserve-45-chase-0",
+  "pair": "reserve-45-chase",
+  "split": "reserve",
+  "group": "fox-eagle",
+  "roles": [
+   "eagle",
+   "chase",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a sly red canine with a bushy tail. The first will run in pursuit of the second.",
+  "target": "The eagle will chase the fox."
+ },
+ {
+  "id": "reserve-45-chase-1",
+  "pair": "reserve-45-chase",
+  "split": "reserve",
+  "group": "fox-eagle",
+  "roles": [
+   "fox",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a sly red canine with a bushy tail. The second will run in pursuit of the first.",
+  "target": "The fox will chase the eagle."
+ },
+ {
+  "id": "reserve-46-push-0",
+  "pair": "reserve-46-push",
+  "split": "reserve",
+  "group": "fox-penguin",
+  "roles": [
+   "fox",
+   "push",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flightless black and white bird that waddles on the ice. The first will shove the second.",
+  "target": "The fox will push the penguin."
+ },
+ {
+  "id": "reserve-46-push-1",
+  "pair": "reserve-46-push",
+  "split": "reserve",
+  "group": "fox-penguin",
+  "roles": [
+   "penguin",
+   "push",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flightless black and white bird that waddles on the ice. The second will shove the first.",
+  "target": "The penguin will push the fox."
+ },
+ {
+  "id": "reserve-46-feed-0",
+  "pair": "reserve-46-feed",
+  "split": "reserve",
+  "group": "fox-penguin",
+  "roles": [
+   "fox",
+   "feed",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flightless black and white bird that waddles on the ice. The first will give food to the second.",
+  "target": "The fox will feed the penguin."
+ },
+ {
+  "id": "reserve-46-feed-1",
+  "pair": "reserve-46-feed",
+  "split": "reserve",
+  "group": "fox-penguin",
+  "roles": [
+   "penguin",
+   "feed",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a flightless black and white bird that waddles on the ice. The second will give food to the first.",
+  "target": "The penguin will feed the fox."
+ },
+ {
+  "id": "reserve-47-help-0",
+  "pair": "reserve-47-help",
+  "split": "reserve",
+  "group": "fox-zebra",
+  "roles": [
+   "zebra",
+   "help",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a sly red canine with a bushy tail. The first will lend a hand to the second.",
+  "target": "The zebra will help the fox."
+ },
+ {
+  "id": "reserve-47-help-1",
+  "pair": "reserve-47-help",
+  "split": "reserve",
+  "group": "fox-zebra",
+  "roles": [
+   "fox",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a sly red canine with a bushy tail. The second will lend a hand to the first.",
+  "target": "The fox will help the zebra."
+ },
+ {
+  "id": "reserve-47-watch-0",
+  "pair": "reserve-47-watch",
+  "split": "reserve",
+  "group": "fox-zebra",
+  "roles": [
+   "zebra",
+   "watch",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a sly red canine with a bushy tail. The first will keep an eye on the second.",
+  "target": "The zebra will watch the fox."
+ },
+ {
+  "id": "reserve-47-watch-1",
+  "pair": "reserve-47-watch",
+  "split": "reserve",
+  "group": "fox-zebra",
+  "roles": [
+   "fox",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a sly red canine with a bushy tail. The second will keep an eye on the first.",
+  "target": "The fox will watch the zebra."
+ },
+ {
+  "id": "reserve-48-chase-0",
+  "pair": "reserve-48-chase",
+  "split": "reserve",
+  "group": "fox-panda",
+  "roles": [
+   "fox",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a black and white bear that lives on bamboo in China. The first will run in pursuit of the second.",
+  "target": "The fox will chase the panda."
+ },
+ {
+  "id": "reserve-48-chase-1",
+  "pair": "reserve-48-chase",
+  "split": "reserve",
+  "group": "fox-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a black and white bear that lives on bamboo in China. The second will run in pursuit of the first.",
+  "target": "The panda will chase the fox."
+ },
+ {
+  "id": "reserve-48-teach-0",
+  "pair": "reserve-48-teach",
+  "split": "reserve",
+  "group": "fox-panda",
+  "roles": [
+   "fox",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a black and white bear that lives on bamboo in China. The first will give a lesson to the second.",
+  "target": "The fox will teach the panda."
+ },
+ {
+  "id": "reserve-48-teach-1",
+  "pair": "reserve-48-teach",
+  "split": "reserve",
+  "group": "fox-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a black and white bear that lives on bamboo in China. The second will give a lesson to the first.",
+  "target": "The panda will teach the fox."
+ },
+ {
+  "id": "reserve-49-feed-0",
+  "pair": "reserve-49-feed",
+  "split": "reserve",
+  "group": "fox-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a sly red canine with a bushy tail. The first will give food to the second.",
+  "target": "The deer will feed the fox."
+ },
+ {
+  "id": "reserve-49-feed-1",
+  "pair": "reserve-49-feed",
+  "split": "reserve",
+  "group": "fox-deer",
+  "roles": [
+   "fox",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a sly red canine with a bushy tail. The second will give food to the first.",
+  "target": "The fox will feed the deer."
+ },
+ {
+  "id": "reserve-49-push-0",
+  "pair": "reserve-49-push",
+  "split": "reserve",
+  "group": "fox-deer",
+  "roles": [
+   "fox",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a woodland grazer with branching antlers. The first will shove the second.",
+  "target": "The fox will push the deer."
+ },
+ {
+  "id": "reserve-49-push-1",
+  "pair": "reserve-49-push",
+  "split": "reserve",
+  "group": "fox-deer",
+  "roles": [
+   "deer",
+   "push",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a woodland grazer with branching antlers. The second will shove the first.",
+  "target": "The deer will push the fox."
+ },
+ {
+  "id": "reserve-50-watch-0",
+  "pair": "reserve-50-watch",
+  "split": "reserve",
+  "group": "fox-giraffe",
+  "roles": [
+   "fox",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a spotted African mammal with an extremely long neck. The first will keep an eye on the second.",
+  "target": "The fox will watch the giraffe."
+ },
+ {
+  "id": "reserve-50-watch-1",
+  "pair": "reserve-50-watch",
+  "split": "reserve",
+  "group": "fox-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a spotted African mammal with an extremely long neck. The second will keep an eye on the first.",
+  "target": "The giraffe will watch the fox."
+ },
+ {
+  "id": "reserve-50-help-0",
+  "pair": "reserve-50-help",
+  "split": "reserve",
+  "group": "fox-giraffe",
+  "roles": [
+   "fox",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a spotted African mammal with an extremely long neck. The first will lend a hand to the second.",
+  "target": "The fox will help the giraffe."
+ },
+ {
+  "id": "reserve-50-help-1",
+  "pair": "reserve-50-help",
+  "split": "reserve",
+  "group": "fox-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "fox"
+  ],
+  "prompt": "In this fable, the first animal is a sly red canine with a bushy tail. The second animal is a spotted African mammal with an extremely long neck. The second will lend a hand to the first.",
+  "target": "The giraffe will help the fox."
+ },
+ {
+  "id": "reserve-51-teach-0",
+  "pair": "reserve-51-teach",
+  "split": "reserve",
+  "group": "eagle-penguin",
+  "roles": [
+   "eagle",
+   "teach",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flightless black and white bird that waddles on the ice. The first will give a lesson to the second.",
+  "target": "The eagle will teach the penguin."
+ },
+ {
+  "id": "reserve-51-teach-1",
+  "pair": "reserve-51-teach",
+  "split": "reserve",
+  "group": "eagle-penguin",
+  "roles": [
+   "penguin",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flightless black and white bird that waddles on the ice. The second will give a lesson to the first.",
+  "target": "The penguin will teach the eagle."
+ },
+ {
+  "id": "reserve-51-chase-0",
+  "pair": "reserve-51-chase",
+  "split": "reserve",
+  "group": "eagle-penguin",
+  "roles": [
+   "eagle",
+   "chase",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flightless black and white bird that waddles on the ice. The first will run in pursuit of the second.",
+  "target": "The eagle will chase the penguin."
+ },
+ {
+  "id": "reserve-51-chase-1",
+  "pair": "reserve-51-chase",
+  "split": "reserve",
+  "group": "eagle-penguin",
+  "roles": [
+   "penguin",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a flightless black and white bird that waddles on the ice. The second will run in pursuit of the first.",
+  "target": "The penguin will chase the eagle."
+ },
+ {
+  "id": "reserve-52-push-0",
+  "pair": "reserve-52-push",
+  "split": "reserve",
+  "group": "eagle-zebra",
+  "roles": [
+   "zebra",
+   "push",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will shove the second.",
+  "target": "The zebra will push the eagle."
+ },
+ {
+  "id": "reserve-52-push-1",
+  "pair": "reserve-52-push",
+  "split": "reserve",
+  "group": "eagle-zebra",
+  "roles": [
+   "eagle",
+   "push",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will shove the first.",
+  "target": "The eagle will push the zebra."
+ },
+ {
+  "id": "reserve-52-feed-0",
+  "pair": "reserve-52-feed",
+  "split": "reserve",
+  "group": "eagle-zebra",
+  "roles": [
+   "eagle",
+   "feed",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is an African equine with black and white stripes. The first will give food to the second.",
+  "target": "The eagle will feed the zebra."
+ },
+ {
+  "id": "reserve-52-feed-1",
+  "pair": "reserve-52-feed",
+  "split": "reserve",
+  "group": "eagle-zebra",
+  "roles": [
+   "zebra",
+   "feed",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is an African equine with black and white stripes. The second will give food to the first.",
+  "target": "The zebra will feed the eagle."
+ },
+ {
+  "id": "reserve-53-help-0",
+  "pair": "reserve-53-help",
+  "split": "reserve",
+  "group": "eagle-panda",
+  "roles": [
+   "eagle",
+   "help",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a black and white bear that lives on bamboo in China. The first will lend a hand to the second.",
+  "target": "The eagle will help the panda."
+ },
+ {
+  "id": "reserve-53-help-1",
+  "pair": "reserve-53-help",
+  "split": "reserve",
+  "group": "eagle-panda",
+  "roles": [
+   "panda",
+   "help",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a black and white bear that lives on bamboo in China. The second will lend a hand to the first.",
+  "target": "The panda will help the eagle."
+ },
+ {
+  "id": "reserve-53-watch-0",
+  "pair": "reserve-53-watch",
+  "split": "reserve",
+  "group": "eagle-panda",
+  "roles": [
+   "eagle",
+   "watch",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a black and white bear that lives on bamboo in China. The first will keep an eye on the second.",
+  "target": "The eagle will watch the panda."
+ },
+ {
+  "id": "reserve-53-watch-1",
+  "pair": "reserve-53-watch",
+  "split": "reserve",
+  "group": "eagle-panda",
+  "roles": [
+   "panda",
+   "watch",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a black and white bear that lives on bamboo in China. The second will keep an eye on the first.",
+  "target": "The panda will watch the eagle."
+ },
+ {
+  "id": "reserve-54-chase-0",
+  "pair": "reserve-54-chase",
+  "split": "reserve",
+  "group": "eagle-deer",
+  "roles": [
+   "deer",
+   "chase",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will run in pursuit of the second.",
+  "target": "The deer will chase the eagle."
+ },
+ {
+  "id": "reserve-54-chase-1",
+  "pair": "reserve-54-chase",
+  "split": "reserve",
+  "group": "eagle-deer",
+  "roles": [
+   "eagle",
+   "chase",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will run in pursuit of the first.",
+  "target": "The eagle will chase the deer."
+ },
+ {
+  "id": "reserve-54-teach-0",
+  "pair": "reserve-54-teach",
+  "split": "reserve",
+  "group": "eagle-deer",
+  "roles": [
+   "eagle",
+   "teach",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a woodland grazer with branching antlers. The first will give a lesson to the second.",
+  "target": "The eagle will teach the deer."
+ },
+ {
+  "id": "reserve-54-teach-1",
+  "pair": "reserve-54-teach",
+  "split": "reserve",
+  "group": "eagle-deer",
+  "roles": [
+   "deer",
+   "teach",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a majestic bird of prey with a hooked beak and powerful talons. The second animal is a woodland grazer with branching antlers. The second will give a lesson to the first.",
+  "target": "The deer will teach the eagle."
+ },
+ {
+  "id": "reserve-55-feed-0",
+  "pair": "reserve-55-feed",
+  "split": "reserve",
+  "group": "eagle-giraffe",
+  "roles": [
+   "giraffe",
+   "feed",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will give food to the second.",
+  "target": "The giraffe will feed the eagle."
+ },
+ {
+  "id": "reserve-55-feed-1",
+  "pair": "reserve-55-feed",
+  "split": "reserve",
+  "group": "eagle-giraffe",
+  "roles": [
+   "eagle",
+   "feed",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will give food to the first.",
+  "target": "The eagle will feed the giraffe."
+ },
+ {
+  "id": "reserve-55-push-0",
+  "pair": "reserve-55-push",
+  "split": "reserve",
+  "group": "eagle-giraffe",
+  "roles": [
+   "giraffe",
+   "push",
+   "eagle"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The first will shove the second.",
+  "target": "The giraffe will push the eagle."
+ },
+ {
+  "id": "reserve-55-push-1",
+  "pair": "reserve-55-push",
+  "split": "reserve",
+  "group": "eagle-giraffe",
+  "roles": [
+   "eagle",
+   "push",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a majestic bird of prey with a hooked beak and powerful talons. The second will shove the first.",
+  "target": "The eagle will push the giraffe."
+ },
+ {
+  "id": "reserve-56-watch-0",
+  "pair": "reserve-56-watch",
+  "split": "reserve",
+  "group": "penguin-zebra",
+  "roles": [
+   "penguin",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is an African equine with black and white stripes. The first will keep an eye on the second.",
+  "target": "The penguin will watch the zebra."
+ },
+ {
+  "id": "reserve-56-watch-1",
+  "pair": "reserve-56-watch",
+  "split": "reserve",
+  "group": "penguin-zebra",
+  "roles": [
+   "zebra",
+   "watch",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is an African equine with black and white stripes. The second will keep an eye on the first.",
+  "target": "The zebra will watch the penguin."
+ },
+ {
+  "id": "reserve-56-help-0",
+  "pair": "reserve-56-help",
+  "split": "reserve",
+  "group": "penguin-zebra",
+  "roles": [
+   "zebra",
+   "help",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flightless black and white bird that waddles on the ice. The first will lend a hand to the second.",
+  "target": "The zebra will help the penguin."
+ },
+ {
+  "id": "reserve-56-help-1",
+  "pair": "reserve-56-help",
+  "split": "reserve",
+  "group": "penguin-zebra",
+  "roles": [
+   "penguin",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a flightless black and white bird that waddles on the ice. The second will lend a hand to the first.",
+  "target": "The penguin will help the zebra."
+ },
+ {
+  "id": "reserve-57-teach-0",
+  "pair": "reserve-57-teach",
+  "split": "reserve",
+  "group": "penguin-panda",
+  "roles": [
+   "penguin",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a black and white bear that lives on bamboo in China. The first will give a lesson to the second.",
+  "target": "The penguin will teach the panda."
+ },
+ {
+  "id": "reserve-57-teach-1",
+  "pair": "reserve-57-teach",
+  "split": "reserve",
+  "group": "penguin-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a black and white bear that lives on bamboo in China. The second will give a lesson to the first.",
+  "target": "The panda will teach the penguin."
+ },
+ {
+  "id": "reserve-57-chase-0",
+  "pair": "reserve-57-chase",
+  "split": "reserve",
+  "group": "penguin-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flightless black and white bird that waddles on the ice. The first will run in pursuit of the second.",
+  "target": "The panda will chase the penguin."
+ },
+ {
+  "id": "reserve-57-chase-1",
+  "pair": "reserve-57-chase",
+  "split": "reserve",
+  "group": "penguin-panda",
+  "roles": [
+   "penguin",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a flightless black and white bird that waddles on the ice. The second will run in pursuit of the first.",
+  "target": "The penguin will chase the panda."
+ },
+ {
+  "id": "reserve-58-push-0",
+  "pair": "reserve-58-push",
+  "split": "reserve",
+  "group": "penguin-deer",
+  "roles": [
+   "penguin",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a woodland grazer with branching antlers. The first will shove the second.",
+  "target": "The penguin will push the deer."
+ },
+ {
+  "id": "reserve-58-push-1",
+  "pair": "reserve-58-push",
+  "split": "reserve",
+  "group": "penguin-deer",
+  "roles": [
+   "deer",
+   "push",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a woodland grazer with branching antlers. The second will shove the first.",
+  "target": "The deer will push the penguin."
+ },
+ {
+  "id": "reserve-58-feed-0",
+  "pair": "reserve-58-feed",
+  "split": "reserve",
+  "group": "penguin-deer",
+  "roles": [
+   "penguin",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a woodland grazer with branching antlers. The first will give food to the second.",
+  "target": "The penguin will feed the deer."
+ },
+ {
+  "id": "reserve-58-feed-1",
+  "pair": "reserve-58-feed",
+  "split": "reserve",
+  "group": "penguin-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a flightless black and white bird that waddles on the ice. The second animal is a woodland grazer with branching antlers. The second will give food to the first.",
+  "target": "The deer will feed the penguin."
+ },
+ {
+  "id": "reserve-59-help-0",
+  "pair": "reserve-59-help",
+  "split": "reserve",
+  "group": "penguin-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flightless black and white bird that waddles on the ice. The first will lend a hand to the second.",
+  "target": "The giraffe will help the penguin."
+ },
+ {
+  "id": "reserve-59-help-1",
+  "pair": "reserve-59-help",
+  "split": "reserve",
+  "group": "penguin-giraffe",
+  "roles": [
+   "penguin",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flightless black and white bird that waddles on the ice. The second will lend a hand to the first.",
+  "target": "The penguin will help the giraffe."
+ },
+ {
+  "id": "reserve-59-watch-0",
+  "pair": "reserve-59-watch",
+  "split": "reserve",
+  "group": "penguin-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "penguin"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flightless black and white bird that waddles on the ice. The first will keep an eye on the second.",
+  "target": "The giraffe will watch the penguin."
+ },
+ {
+  "id": "reserve-59-watch-1",
+  "pair": "reserve-59-watch",
+  "split": "reserve",
+  "group": "penguin-giraffe",
+  "roles": [
+   "penguin",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a flightless black and white bird that waddles on the ice. The second will keep an eye on the first.",
+  "target": "The penguin will watch the giraffe."
+ },
+ {
+  "id": "reserve-60-chase-0",
+  "pair": "reserve-60-chase",
+  "split": "reserve",
+  "group": "zebra-panda",
+  "roles": [
+   "zebra",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a black and white bear that lives on bamboo in China. The first will run in pursuit of the second.",
+  "target": "The zebra will chase the panda."
+ },
+ {
+  "id": "reserve-60-chase-1",
+  "pair": "reserve-60-chase",
+  "split": "reserve",
+  "group": "zebra-panda",
+  "roles": [
+   "panda",
+   "chase",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a black and white bear that lives on bamboo in China. The second will run in pursuit of the first.",
+  "target": "The panda will chase the zebra."
+ },
+ {
+  "id": "reserve-60-teach-0",
+  "pair": "reserve-60-teach",
+  "split": "reserve",
+  "group": "zebra-panda",
+  "roles": [
+   "panda",
+   "teach",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is an African equine with black and white stripes. The first will give a lesson to the second.",
+  "target": "The panda will teach the zebra."
+ },
+ {
+  "id": "reserve-60-teach-1",
+  "pair": "reserve-60-teach",
+  "split": "reserve",
+  "group": "zebra-panda",
+  "roles": [
+   "zebra",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is an African equine with black and white stripes. The second will give a lesson to the first.",
+  "target": "The zebra will teach the panda."
+ },
+ {
+  "id": "reserve-61-feed-0",
+  "pair": "reserve-61-feed",
+  "split": "reserve",
+  "group": "zebra-deer",
+  "roles": [
+   "deer",
+   "feed",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is an African equine with black and white stripes. The first will give food to the second.",
+  "target": "The deer will feed the zebra."
+ },
+ {
+  "id": "reserve-61-feed-1",
+  "pair": "reserve-61-feed",
+  "split": "reserve",
+  "group": "zebra-deer",
+  "roles": [
+   "zebra",
+   "feed",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is an African equine with black and white stripes. The second will give food to the first.",
+  "target": "The zebra will feed the deer."
+ },
+ {
+  "id": "reserve-61-push-0",
+  "pair": "reserve-61-push",
+  "split": "reserve",
+  "group": "zebra-deer",
+  "roles": [
+   "deer",
+   "push",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is an African equine with black and white stripes. The first will shove the second.",
+  "target": "The deer will push the zebra."
+ },
+ {
+  "id": "reserve-61-push-1",
+  "pair": "reserve-61-push",
+  "split": "reserve",
+  "group": "zebra-deer",
+  "roles": [
+   "zebra",
+   "push",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is an African equine with black and white stripes. The second will shove the first.",
+  "target": "The zebra will push the deer."
+ },
+ {
+  "id": "reserve-62-watch-0",
+  "pair": "reserve-62-watch",
+  "split": "reserve",
+  "group": "zebra-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is an African equine with black and white stripes. The first will keep an eye on the second.",
+  "target": "The giraffe will watch the zebra."
+ },
+ {
+  "id": "reserve-62-watch-1",
+  "pair": "reserve-62-watch",
+  "split": "reserve",
+  "group": "zebra-giraffe",
+  "roles": [
+   "zebra",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is an African equine with black and white stripes. The second will keep an eye on the first.",
+  "target": "The zebra will watch the giraffe."
+ },
+ {
+  "id": "reserve-62-help-0",
+  "pair": "reserve-62-help",
+  "split": "reserve",
+  "group": "zebra-giraffe",
+  "roles": [
+   "zebra",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a spotted African mammal with an extremely long neck. The first will lend a hand to the second.",
+  "target": "The zebra will help the giraffe."
+ },
+ {
+  "id": "reserve-62-help-1",
+  "pair": "reserve-62-help",
+  "split": "reserve",
+  "group": "zebra-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "zebra"
+  ],
+  "prompt": "In this fable, the first animal is an African equine with black and white stripes. The second animal is a spotted African mammal with an extremely long neck. The second will lend a hand to the first.",
+  "target": "The giraffe will help the zebra."
+ },
+ {
+  "id": "reserve-63-teach-0",
+  "pair": "reserve-63-teach",
+  "split": "reserve",
+  "group": "panda-deer",
+  "roles": [
+   "deer",
+   "teach",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a black and white bear that lives on bamboo in China. The first will give a lesson to the second.",
+  "target": "The deer will teach the panda."
+ },
+ {
+  "id": "reserve-63-teach-1",
+  "pair": "reserve-63-teach",
+  "split": "reserve",
+  "group": "panda-deer",
+  "roles": [
+   "panda",
+   "teach",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a black and white bear that lives on bamboo in China. The second will give a lesson to the first.",
+  "target": "The panda will teach the deer."
+ },
+ {
+  "id": "reserve-63-chase-0",
+  "pair": "reserve-63-chase",
+  "split": "reserve",
+  "group": "panda-deer",
+  "roles": [
+   "deer",
+   "chase",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a black and white bear that lives on bamboo in China. The first will run in pursuit of the second.",
+  "target": "The deer will chase the panda."
+ },
+ {
+  "id": "reserve-63-chase-1",
+  "pair": "reserve-63-chase",
+  "split": "reserve",
+  "group": "panda-deer",
+  "roles": [
+   "panda",
+   "chase",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a black and white bear that lives on bamboo in China. The second will run in pursuit of the first.",
+  "target": "The panda will chase the deer."
+ },
+ {
+  "id": "reserve-64-push-0",
+  "pair": "reserve-64-push",
+  "split": "reserve",
+  "group": "panda-giraffe",
+  "roles": [
+   "panda",
+   "push",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a spotted African mammal with an extremely long neck. The first will shove the second.",
+  "target": "The panda will push the giraffe."
+ },
+ {
+  "id": "reserve-64-push-1",
+  "pair": "reserve-64-push",
+  "split": "reserve",
+  "group": "panda-giraffe",
+  "roles": [
+   "giraffe",
+   "push",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a spotted African mammal with an extremely long neck. The second will shove the first.",
+  "target": "The giraffe will push the panda."
+ },
+ {
+  "id": "reserve-64-feed-0",
+  "pair": "reserve-64-feed",
+  "split": "reserve",
+  "group": "panda-giraffe",
+  "roles": [
+   "panda",
+   "feed",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a spotted African mammal with an extremely long neck. The first will give food to the second.",
+  "target": "The panda will feed the giraffe."
+ },
+ {
+  "id": "reserve-64-feed-1",
+  "pair": "reserve-64-feed",
+  "split": "reserve",
+  "group": "panda-giraffe",
+  "roles": [
+   "giraffe",
+   "feed",
+   "panda"
+  ],
+  "prompt": "In this fable, the first animal is a black and white bear that lives on bamboo in China. The second animal is a spotted African mammal with an extremely long neck. The second will give food to the first.",
+  "target": "The giraffe will feed the panda."
+ },
+ {
+  "id": "reserve-65-help-0",
+  "pair": "reserve-65-help",
+  "split": "reserve",
+  "group": "deer-giraffe",
+  "roles": [
+   "deer",
+   "help",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a spotted African mammal with an extremely long neck. The first will lend a hand to the second.",
+  "target": "The deer will help the giraffe."
+ },
+ {
+  "id": "reserve-65-help-1",
+  "pair": "reserve-65-help",
+  "split": "reserve",
+  "group": "deer-giraffe",
+  "roles": [
+   "giraffe",
+   "help",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a woodland grazer with branching antlers. The second animal is a spotted African mammal with an extremely long neck. The second will lend a hand to the first.",
+  "target": "The giraffe will help the deer."
+ },
+ {
+  "id": "reserve-65-watch-0",
+  "pair": "reserve-65-watch",
+  "split": "reserve",
+  "group": "deer-giraffe",
+  "roles": [
+   "giraffe",
+   "watch",
+   "deer"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a woodland grazer with branching antlers. The first will keep an eye on the second.",
+  "target": "The giraffe will watch the deer."
+ },
+ {
+  "id": "reserve-65-watch-1",
+  "pair": "reserve-65-watch",
+  "split": "reserve",
+  "group": "deer-giraffe",
+  "roles": [
+   "deer",
+   "watch",
+   "giraffe"
+  ],
+  "prompt": "In this fable, the first animal is a spotted African mammal with an extremely long neck. The second animal is a woodland grazer with branching antlers. The second will keep an eye on the first.",
+  "target": "The deer will watch the giraffe."
+ }
+]

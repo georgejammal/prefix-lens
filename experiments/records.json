@@ -1,0 +1,357 @@
+[
+  {
+    "file": "records/format/audit-00.tar.xz",
+    "size": 1015224,
+    "sha256": "915badcf0e1969161b448fa2fcd5eee3babd7c3f0d2f109862830cdd36b70140"
+  },
+  {
+    "file": "records/implicit/gemma-native-00.tar.xz",
+    "size": 1400708,
+    "sha256": "c5940a5f9c56c06ad1f8c25ce46097debf3b4414260a77c998a2c8f5c6b00cba"
+  },
+  {
+    "file": "records/implicit/gemma-native-01.tar.xz",
+    "size": 4295852,
+    "sha256": "fc5b959eb812defdead2da21363ac3a0e6691cc74e52e0806da770838e7f2977"
+  },
+  {
+    "file": "records/implicit/gemma-native-02.tar.xz",
+    "size": 4246720,
+    "sha256": "7bf508e523753ab165e60889566d454a2026684546b0bec3e058daed98609ad0"
+  },
+  {
+    "file": "records/implicit/gemma-native-03.tar.xz",
+    "size": 2552552,
+    "sha256": "068f75b08ee6fa6dd75a637bd00be099b0fdb2a261f9644bcf0071e89c5eb0da"
+  },
+  {
+    "file": "records/implicit/gemma-volta-00.tar.xz",
+    "size": 1375096,
+    "sha256": "bbe51266b7a3fef8bf619fadf9fa6ec443c6be6ddaffa5ae3ecea236e569c43e"
+  },
+  {
+    "file": "records/implicit/gemma-volta-01.tar.xz",
+    "size": 4241920,
+    "sha256": "1d130578bab61fdeab3464a4e76ecff007b80874572ab433370f38224ce36376"
+  },
+  {
+    "file": "records/implicit/gemma-volta-02.tar.xz",
+    "size": 4237988,
+    "sha256": "ed82898b713424acd93495c637a0bdda5ea647022137468a67897c17f15a79ee"
+  },
+  {
+    "file": "records/implicit/gemma-volta-03.tar.xz",
+    "size": 2666496,
+    "sha256": "0b123e5a13c5e2636370ccfa41bf52d5aa38330e779d5086d439ea6189bc27f8"
+  },
+  {
+    "file": "records/implicit/olmo-native-00.tar.xz",
+    "size": 1923716,
+    "sha256": "d89fe2c1f2b27d6e5f534908b1be9d5d9002ad58d2b89f04c45bef2565bd377a"
+  },
+  {
+    "file": "records/implicit/olmo-native-01.tar.xz",
+    "size": 3964432,
+    "sha256": "4ef030124d41c9f62e8c82d3f9314fb8f798dc7e83d9e524808dd6f5d9c97496"
+  },
+  {
+    "file": "records/implicit/olmo-native-02.tar.xz",
+    "size": 692820,
+    "sha256": "b17b64fe2f1d64a9d2bb57f9cd549f36038c0e18e1714ccc5ae34dc110be8cdd"
+  },
+  {
+    "file": "records/implicit/olmo-volta-00.tar.xz",
+    "size": 1287792,
+    "sha256": "9fe37d084d877b356ea75b40736cc80b878bb1eb9fac673edb779d9bd2e02c5a"
+  },
+  {
+    "file": "records/implicit/olmo-volta-01.tar.xz",
+    "size": 3968792,
+    "sha256": "48e8224b94520b52555d583f687399a9b99928011cbaeef4fe67e72dcc8b603d"
+  },
+  {
+    "file": "records/implicit/olmo-volta-02.tar.xz",
+    "size": 1477724,
+    "sha256": "6f339b187d0049b7c7e3bcc6989b1c87983709d026c88d5b94867484c7ad7f09"
+  },
+  {
+    "file": "records/implicit/qwen-native-00.tar.xz",
+    "size": 3494264,
+    "sha256": "590e62a6a5e414a417b78aac199c7ca437b371aef0350a99469dc300cca6a17b"
+  },
+  {
+    "file": "records/implicit/qwen-native-01.tar.xz",
+    "size": 4146704,
+    "sha256": "91b47fc39f9bbf9bc7b6ee459bb358c14b87c9d3fbecab0b7175ddf2872a8033"
+  },
+  {
+    "file": "records/implicit/qwen-native-02.tar.xz",
+    "size": 3968716,
+    "sha256": "84f76b81d9af38c3ace8d7e531156245f465835a43140e9ec36330a8efc95c50"
+  },
+  {
+    "file": "records/implicit/qwen-native-03.tar.xz",
+    "size": 230732,
+    "sha256": "99e3c9ba13a54346620f63c8a2211d11ab799e290cb9e4451889a474cfdeb696"
+  },
+  {
+    "file": "records/implicit/qwen-volta-00.tar.xz",
+    "size": 1412528,
+    "sha256": "088a1549bb2ebd1a495ace056091f2a98e8295789b98118938ea12daa0875bbd"
+  },
+  {
+    "file": "records/implicit/qwen-volta-01.tar.xz",
+    "size": 4186904,
+    "sha256": "5c9fcd3873fb1636c736971a3b6c10459c30869f7c3d8e10807a31a912206dfb"
+  },
+  {
+    "file": "records/implicit/qwen-volta-02.tar.xz",
+    "size": 4118648,
+    "sha256": "720c74ec87c830054528e40ee5f1a120488b390d4ad8579d51e09c70b6aa5fd6"
+  },
+  {
+    "file": "records/implicit/qwen-volta-03.tar.xz",
+    "size": 2754792,
+    "sha256": "4bf74ca147c33b97be941833134eaf9c06c3546e20d0ccf361ca03bb69d14850"
+  },
+  {
+    "file": "records/roles/controls-00.tar.gz",
+    "size": 259102,
+    "sha256": "fe23d3a4557b3e37037a5382961a983b86578af2f41498e47016aa4b23676b26"
+  },
+  {
+    "file": "records/roles/gemma-raw-00.tar.gz",
+    "size": 3027745,
+    "sha256": "1fa6224287a00af6d1126d99f9e7c3564f5091c90c3973d003f13fcc6dc00d4a"
+  },
+  {
+    "file": "records/roles/gemma-raw-01.tar.gz",
+    "size": 2924205,
+    "sha256": "fc527ad30b9560046b8ec6b97476a2c3dee4418dae71e33bf70d944e94e21211"
+  },
+  {
+    "file": "records/roles/gemma-raw-02.tar.gz",
+    "size": 2966626,
+    "sha256": "c488ca3d05fc5045531703b7501e8dc2c5285d7d18b88a0e88812ca2b1a45128"
+  },
+  {
+    "file": "records/roles/gemma-raw-03.tar.gz",
+    "size": 2405154,
+    "sha256": "eaab5b2890d02a863ad6ef06f150fb934792bfda784162d2d18be68d7f446667"
+  },
+  {
+    "file": "records/roles/gemma-raw-04.tar.gz",
+    "size": 3034187,
+    "sha256": "b536802c0f27d5d4b3c16c2d3aa7da13fdf04becbe6b4c8b44e5caf29ef1d02a"
+  },
+  {
+    "file": "records/roles/gemma-raw-05.tar.gz",
+    "size": 1970614,
+    "sha256": "0ee38effb02167954438c4a1cf3c0d857bdffbdd1b7857d9d0abeef6f0326532"
+  },
+  {
+    "file": "records/roles/gemma-raw-06.tar.gz",
+    "size": 2947876,
+    "sha256": "91ef1bdc46c67b5f9fb47e59ff53d0bc467da393e29b6248fa8dc13b1e084d28"
+  },
+  {
+    "file": "records/roles/gemma-raw-07.tar.gz",
+    "size": 3008738,
+    "sha256": "f274ab69f7fde484663d5143fac29afacbeb1936a82254ac7ecd5ded44f985c4"
+  },
+  {
+    "file": "records/roles/gemma-raw-08.tar.gz",
+    "size": 3002671,
+    "sha256": "1f2185d8258701d7fe3d91870a58828c0fefa97f311d0d1e48517e88a117f2ce"
+  },
+  {
+    "file": "records/roles/gemma-raw-09.tar.gz",
+    "size": 3070147,
+    "sha256": "0a2545cc12233cb513f02d8e299f244a640ea59bdb74e031be94ac6fe99b7928"
+  },
+  {
+    "file": "records/roles/gemma-raw-10.tar.gz",
+    "size": 3071163,
+    "sha256": "72a907f5c4d22d35329546526b9a75fba06d17276be988c99fb37cecc24e89d7"
+  },
+  {
+    "file": "records/roles/gemma-raw-11.tar.gz",
+    "size": 3032938,
+    "sha256": "6a91ad9d1f17a9fcc76984db974c3e32bb5078f5f1b0ee9d1885d357d7ae134b"
+  },
+  {
+    "file": "records/roles/gemma-raw-12.tar.gz",
+    "size": 2776868,
+    "sha256": "9a7334b07d584f2a830e18fd1adeaddc388a571d31ee2fc1ee6ba908e74aa2cc"
+  },
+  {
+    "file": "records/roles/gemma-raw-13.tar.gz",
+    "size": 2337350,
+    "sha256": "4c0a2137f931045812e8368ea8126b517020269537d8727c5b81a24016bfedd9"
+  },
+  {
+    "file": "records/roles/gemma-raw-14.tar.gz",
+    "size": 79166,
+    "sha256": "0bb59def4b9ed206ac815666b61c72e1b0673b32427fe05306c6819f8e97dbf6"
+  },
+  {
+    "file": "records/roles/gemma-transfer-00.tar.gz",
+    "size": 3045358,
+    "sha256": "81ca47e403b8d203ff281446ce57c060b70bda2101a4fc52ecaa3e71e5cbc4b7"
+  },
+  {
+    "file": "records/roles/gemma-transfer-01.tar.gz",
+    "size": 2668866,
+    "sha256": "71ad6e8a065592b65596fb7c96fede090b9277de11099b9830d88ae70637b7cb"
+  },
+  {
+    "file": "records/roles/gemma-transfer-02.tar.gz",
+    "size": 3001319,
+    "sha256": "fc99ffe2068cbaed36c987a3c567f2efbfaa3ed304c01d764bb2db264eb574c3"
+  },
+  {
+    "file": "records/roles/gemma-transfer-03.tar.gz",
+    "size": 3065645,
+    "sha256": "2d8a690cb832da2f19d03e9469cd16b738b330829ae0bc74c9bf76dd5e617d5c"
+  },
+  {
+    "file": "records/roles/gemma-transfer-04.tar.gz",
+    "size": 2947997,
+    "sha256": "62043ef2bcb9c2a6e150be9a5925226a76b3dd42634c2de173b9ca1ff069ee0d"
+  },
+  {
+    "file": "records/roles/gemma-transfer-05.tar.gz",
+    "size": 2938484,
+    "sha256": "1101e1819c1eda665d5533a03517922c7d691d009d35f15f9724e938774e82fc"
+  },
+  {
+    "file": "records/roles/gemma-transfer-06.tar.gz",
+    "size": 2946885,
+    "sha256": "5a56ebc8b1784d32ca65e6434f046f308d6908e9b4d1cb8b2ce5b60029c04373"
+  },
+  {
+    "file": "records/roles/gemma-transfer-07.tar.gz",
+    "size": 2949014,
+    "sha256": "7a36e81cad5d4afe686e1eeda9c92cc42de7336f0fc6bfc12c7e4a38dfe23f9c"
+  },
+  {
+    "file": "records/roles/gemma-transfer-08.tar.gz",
+    "size": 1561263,
+    "sha256": "d18c0affd2c73e48eb7bf91fe7440fcb7f45bd701e1011886a0dc074d31f0ac4"
+  },
+  {
+    "file": "records/roles/gemma-transfer-09.tar.gz",
+    "size": 2938461,
+    "sha256": "8437e92baddc5d0e380d9541d06f42f2cc3adba04f1e4d27970b8e198540f8a9"
+  },
+  {
+    "file": "records/roles/gemma-transfer-10.tar.gz",
+    "size": 1791082,
+    "sha256": "157596ad18b6d989f36fd3fa9fd923e59ac40bbb734aef2c6bfa701f9275a7c0"
+  },
+  {
+    "file": "records/roles/olmo-raw-00.tar.gz",
+    "size": 3077383,
+    "sha256": "73b019b4b81325435077c42d14509490772b263ed50e35a05e90ae7522909d1a"
+  },
+  {
+    "file": "records/roles/olmo-raw-01.tar.gz",
+    "size": 2810762,
+    "sha256": "76e560e0f7fdb2330c15d993c07a7a76e0629ca69452b1defdce3b0077ab4549"
+  },
+  {
+    "file": "records/roles/olmo-raw-02.tar.gz",
+    "size": 3015920,
+    "sha256": "d7e1a1e8046a3b81e78cceda19ae23e48307ad86fbc698c24dd5fb94db9f1dc2"
+  },
+  {
+    "file": "records/roles/olmo-raw-03.tar.gz",
+    "size": 3068017,
+    "sha256": "93bbd1b6a85e27120df310a1dbdcfa204ca0d7920c4dc996eb90bcf5194ed18f"
+  },
+  {
+    "file": "records/roles/olmo-raw-04.tar.gz",
+    "size": 3023197,
+    "sha256": "1eff07d3c487bdc318fe2b115a975f2ba7cb63cee7841f4bbcafe9e9ead2b404"
+  },
+  {
+    "file": "records/roles/olmo-raw-05.tar.gz",
+    "size": 3038014,
+    "sha256": "845fc1726369692b3d68773c539acfcf03eeb7a56921f8c40e2fbd852d68d022"
+  },
+  {
+    "file": "records/roles/olmo-raw-06.tar.gz",
+    "size": 2422453,
+    "sha256": "57818bbd66bebaf838ce51d5957f033db3955999f3206c861393a804c15c3233"
+  },
+  {
+    "file": "records/roles/olmo-raw-07.tar.gz",
+    "size": 764803,
+    "sha256": "fac6ea4c0e9041de88b9680564c89858c0791977bc3d7f7afb32f7db0502571e"
+  },
+  {
+    "file": "records/roles/olmo-transfer-00.tar.gz",
+    "size": 3049208,
+    "sha256": "8ae1e9e88d7b4c4d5fd5d76dea0907462c5dfe3f413deddd155e6c662d54c3d1"
+  },
+  {
+    "file": "records/roles/olmo-transfer-01.tar.gz",
+    "size": 3021879,
+    "sha256": "f0b5dd674ce736b070195b2af1e8a6d34fc2de6dfaa852806188f6c966d7de16"
+  },
+  {
+    "file": "records/roles/olmo-transfer-02.tar.gz",
+    "size": 3066376,
+    "sha256": "2bab8c4292f1ae7b503943feb4416f1666a8a92b27018847f77c14e45aff4cb4"
+  },
+  {
+    "file": "records/roles/olmo-transfer-03.tar.gz",
+    "size": 3019933,
+    "sha256": "3069a48c31328dc6225ce3b1ab264abec2d874087e0c42383e7c5d5207573ccd"
+  },
+  {
+    "file": "records/roles/olmo-transfer-04.tar.gz",
+    "size": 2428611,
+    "sha256": "ee28d06310d8929f3a43f76cd58c7e4f48055cb47b48bea4628a5d4b6e5600de"
+  },
+  {
+    "file": "records/roles/olmo-transfer-05.tar.gz",
+    "size": 1431650,
+    "sha256": "0c7adb936fc241c971881fcd995480579b8941e08f23109422f6fe9b5f8dce08"
+  },
+  {
+    "file": "records/roles/qwen-raw-00.tar.gz",
+    "size": 3023588,
+    "sha256": "d3503fb7cc0e433027bdc7e889371c5b815698623e76db53eeb786c3208c7728"
+  },
+  {
+    "file": "records/roles/qwen-raw-01.tar.gz",
+    "size": 3061691,
+    "sha256": "64efb1dd2a1a8f9f4f746de4502742b62b41d9d3b122cfeaaeae7b23fa10995c"
+  },
+  {
+    "file": "records/roles/qwen-raw-02.tar.gz",
+    "size": 2797135,
+    "sha256": "b973acbd1408785590c0975b4162ee67e62bd70ce950c9182f3f584142b3426c"
+  },
+  {
+    "file": "records/roles/qwen-raw-03.tar.gz",
+    "size": 71371,
+    "sha256": "8c78f4fcc7dfae45df921efa6216c0ce2edcb03587ad9fc39d881a36e9e4b33c"
+  },
+  {
+    "file": "records/roles/qwen-transfer-00.tar.gz",
+    "size": 3053754,
+    "sha256": "043d4cb9ca358a866e07765d6f937c55faffed067c198a3fefba029d222d27b3"
+  },
+  {
+    "file": "records/roles/qwen-transfer-01.tar.gz",
+    "size": 2678528,
+    "sha256": "e094d1f7772eede56a3fa2831d246ad55b06f2030f83eb0e9163fbc6a8b0d27b"
+  },
+  {
+    "file": "records/roles/qwen-transfer-02.tar.gz",
+    "size": 972278,
+    "sha256": "c7f1dcaca5961823d3b76c39adda528fd8a23e43acd804554578bc23da7a5cd1"
+  }
+]

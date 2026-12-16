@@ -1,0 +1,19 @@
+model,protocol,tasks,n,jpp,prefix,gain_pp
+olmo,Archived results,5,227,50.0097,61.0832,11.0735
+olmo,Replay on archived items,5,227,50.0097,61.3429,11.3333
+olmo,Original filter,5,227,51.6763,61.5929,9.9166
+olmo,Trimmed filter,5,248,44.7182,56.4272,11.709
+olmo,"Fixed set, original",5,436,39.7714,49.238,9.4666
+olmo,"Fixed set, trimmed",5,436,37.7174,47.9679,10.2504
+qwen,Archived results,5,329,71.9842,78.6457,6.6616
+qwen,Replay on archived items,5,329,71.9842,78.6457,6.6616
+qwen,Original filter,5,330,71.7396,78.6623,6.9227
+qwen,Trimmed filter,5,345,68.7013,76.057,7.3557
+qwen,"Fixed set, original",5,407,70.6524,76.741,6.0886
+qwen,"Fixed set, trimmed",5,407,68.3833,74.9083,6.525
+gemma,Archived results,4,243,70.4914,80.2364,9.745
+gemma,Replay on archived items,4,243,70.3872,79.8273,9.4401
+gemma,Original filter,4,244,70.5122,79.994,9.4818
+gemma,Trimmed filter,5,355,59.9663,73.6455,13.6792
+gemma,"Fixed set, original",5,427,61.3863,71.7711,10.3848
+gemma,"Fixed set, trimmed",5,427,61.6222,73.5804,11.9582

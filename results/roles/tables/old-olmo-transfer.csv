@@ -1,0 +1,7 @@
+policy,sum,size,mean
+cairo_drop_8,0,10,0.0
+cairo_keep_8,10,10,1.0
+cue_keep_8,3,10,0.3
+delta_keep_8,6,10,0.6
+random,0,100,0.0
+tv_keep_8,1,10,0.1
